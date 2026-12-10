@@ -427,6 +427,9 @@ function planSvg(date) {
   const evs = arealEvents(date);
   const cnt = (id) => evs.filter((e) => (e.kind === 'match' ? e.m.pitch : e.place) === id).length;
   const photo = !!A.podklad;
+  // na leteckej snímke výrez tesne okolo areálu (vyrez = [x, y, šírka, výška] v súradniciach plánu); značky sa zmenšia s výrezom
+  const vb = photo && A.vyrez ? A.vyrez : [0, 0, 1000, 680];
+  const z = Math.max(0.6, vb[2] / 1000);
   const stripes = (w, h, a, b) => { let s = ''; const n = Math.max(4, Math.round(w / 40)); for (let i = 0; i < n; i++) s += `<rect x="${-w / 2 + (i * w) / n}" y="${-h / 2}" width="${w / n + .5}" height="${h}" fill="${i % 2 ? a : b}"/>`; return s; };
   const lines = (w, h, big) => {
     const i = 7, W = w - 2 * i, H = h - 2 * i, st = 'fill="none" stroke="#fff" stroke-width="2.6" opacity=".9"';
@@ -444,8 +447,8 @@ function planSvg(date) {
     if (photo && p.body?.length > 2) {
       const pts = p.body.map((q) => q.join(',')).join(' ');
       cx = p.body.reduce((s, q) => s + q[0], 0) / p.body.length; cy = p.body.reduce((s, q) => s + q[1], 0) / p.body.length;
-      const top = p.body.reduce((m, q) => (q[1] - q[0] * 0.3 < m[1] - m[0] * 0.3 ? q : m));
-      [bx, by] = [top[0] - cx, top[1] - cy];
+      // odznak počtu hneď vedľa čísla ihriska, aby bolo jasné, ku ktorému patrí
+      [bx, by] = [46 * z, -24 * z];
       shape = `<g class="pitch-press"><polygon class="pitch-bg" points="${pts}" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.85)" stroke-width="3"/><polygon class="sel" points="${pts}" fill="rgba(210,35,26,.16)" stroke="#d2231a" stroke-width="6"/></g>`;
     } else {
       [bx, by] = rot(p.w / 2 - 4, -p.h / 2 + 4, p.rot);
@@ -457,8 +460,8 @@ function planSvg(date) {
     }
     return `<g class="pitch" role="button" tabindex="0" data-act="pitch" data-id="${p.id}" aria-pressed="${UI.pitch === p.id}" aria-label="Ihrisko ${p.cislo}: ${esc(p.nazov)}, ${esc(p.povrch)} – ${n ? pl(n, 'udalosť', 'udalosti', 'udalostí') : 'voľné'} ${fmtD(date)}">
   ${shape}
-  <circle cx="${cx}" cy="${cy}" r="30" fill="#121317" stroke="#fff" stroke-width="3.5" pointer-events="none"/><text class="pitch-n" x="${cx}" y="${cy + 11}" text-anchor="middle">${p.cislo}</text>
-  ${n ? `<g pointer-events="none"><rect x="${cx + bx - 30}" y="${cy + by - 20}" width="60" height="40" rx="20" fill="#d2231a" stroke="#fff" stroke-width="3.5"/><text class="pitch-c" x="${cx + bx}" y="${cy + by + 8}" text-anchor="middle">${n}×</text></g>` : ''}
+  <circle cx="${cx}" cy="${cy}" r="${30 * z}" fill="#121317" stroke="#fff" stroke-width="${3.5 * z}" pointer-events="none"/><text class="pitch-n" x="${cx}" y="${cy + 11 * z}" text-anchor="middle" style="font-size:${32 * z}px">${p.cislo}</text>
+  ${n ? `<g pointer-events="none"><rect x="${cx + bx - 30 * z}" y="${cy + by - 20 * z}" width="${60 * z}" height="${40 * z}" rx="${20 * z}" fill="#d2231a" stroke="#fff" stroke-width="${3.5 * z}"/><text class="pitch-c" x="${cx + bx}" y="${cy + by + 8 * z}" text-anchor="middle" style="font-size:${24 * z}px">${n}×</text></g>` : ''}
 </g>`;
   }).join('');
   const blds = photo ? '' : (A.budovy || []).map((b) => `<g transform="translate(${b.x} ${b.y}) rotate(${b.rot || 0})" aria-hidden="true"><rect x="${-b.w / 2}" y="${-b.h / 2}" width="${b.w}" height="${b.h}" rx="6" fill="#f7f6f2" stroke="#c9c6be" stroke-width="2"/><text y="8" text-anchor="middle" class="bld">${esc(b.nazov)}</text></g>`).join('');
@@ -468,7 +471,7 @@ function planSvg(date) {
     <path d="M30 0 C 40 120 30 200 20 330 S 40 600 230 680" fill="none" stroke="#cdc9bd" stroke-width="30" stroke-linecap="round"/>
     <path d="M30 0 C 40 120 30 200 20 330 S 40 600 230 680" fill="none" stroke="#efeee9" stroke-width="22" stroke-linecap="round"/>
     ${[[940, 110, 36], [975, 185, 30], [905, 50, 32], [985, 40, 26], [820, 30, 28], [980, 255, 22], [890, 175, 20], [760, 260, 16]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#7f9b6a" opacity=".85"/>`).join('')}`;
-  return `<svg viewBox="0 0 1000 680" role="group" aria-label="Plán areálu v Častkovciach – 5 ihrísk, ${fmtDL(date)}">${bg}${blds}${pitches}</svg>`;
+  return `<svg viewBox="${vb.join(' ')}" role="group" aria-label="Plán areálu v Častkovciach – 5 ihrísk, ${fmtDL(date)}">${bg}${blds}${pitches}</svg>`;
 }
 function viewAreal() {
   const date = UI.date || TODAY;
@@ -488,7 +491,7 @@ function viewAreal() {
   return `<div class="page-head"><p class="kicker">Areál Častkovce · 5 ihrísk</p><h1 class="disp" tabindex="-1">${esc(fmtDL(date))}</h1><p>Ťuknite na ihrisko a uvidíte, kto a kedy na ňom v tento deň je.</p></div>
 <div class="dates" role="group" aria-label="Deň">${strip.map((d) => `<button class="date${hasEv(d) ? ' has' : ''}" type="button" data-act="date" data-d="${d}" aria-pressed="${d === date}" aria-label="${fmtDL(d)}${hasEv(d) ? ', niečo sa deje' : ''}"><small>${d === TODAY ? 'dnes' : DNI_K[dt(d).getDay()]}</small><b>${dt(d).getDate()}</b><i></i></button>`).join('')}</div>
 <div class="date-pick"><label class="sr" for="date-any">Iný dátum</label><input class="input" type="date" id="date-any" data-act-change="date-any" value="${date}">${nextHome ? `<button class="btn btn--ghost btn--sm" type="button" data-act="date" data-d="${nextHome}">Najbližší zápas doma · ${fmtD(nextHome)}</button>` : ''}</div>
-<div class="plan">${planSvg(date)}<span class="plan-cap">${D.areal.podklad ? 'Záber z dronu' : 'Schematický plán · záber z dronu doplníme'}</span></div>
+<div class="plan">${planSvg(date)}<span class="plan-cap">${D.areal.podklad ? esc(D.areal.podkladPopis || 'Letecký pohľad') : 'Schematický plán'}</span></div>
 <div class="pitches">${D.areal.ihriska.map((p) => pitchRow(pitch(p.id))).join('')}</div>
 ${unassigned.length ? `<section class="card"><h2 class="h3" style="margin-bottom:6px">Doma, ihrisko neurčené</h2><p class="muted small" style="margin:0 0 10px">Sportnet pri týchto zápasoch ihrisko zatiaľ neuvádza.</p>${unassigned.map((e) => evRow(e, { showTeam: true })).join('')}</section>` : ''}`;
 }

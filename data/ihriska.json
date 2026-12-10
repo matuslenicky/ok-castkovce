@@ -1,6 +1,6 @@
 {
-  "_pozn": "5 ihrísk areálu v Častkovciach pre kanál rodičov (Areál). Názvy sú pracovné podľa dronovej fotky stadion-dron – upresniť podľa záberu od Čava. Plán má súradnice 0–1000 × 0–680 (x, y = stred, w, h, rot = otočenie v stupňoch). Keď príde záber z dronu: dať ho do src/img/areal-dron.webp, vyplniť 'podklad' a každému ihrisku 'body' = obrys ako zoznam [x, y] v tých istých súradniciach (plán sa potom kreslí na fotke).",
-  "podklad": null,
+  "_pozn": "5 ihrísk areálu v Častkovciach pre kanál rodičov (Areál). Podklad = ortofoto ZBGIS (img/areal-orto.webp, © GKÚ Bratislava, NLC, CC BY 4.0) v súradniciach plánu 0–1000 × 0–680; body = obrys ihriska na podklade. Ihrisko 5 je zatiaľ hala vedľa umelej trávy (upresní klub). Keď príde záber z dronu od Čava: nahradiť podklad a obkresliť body znova. Bez podkladu (null) sa kreslí schematický plán podľa x, y, w, h, rot.",
+  "podklad": "img/areal-orto.webp",
   "ihriska": [
     {
       "id": "hlavne",
@@ -15,6 +15,24 @@
       "rot": -3,
       "sportnet": [
         "Futbalový štadión Častkovce"
+      ],
+      "body": [
+        [
+          424,
+          163
+        ],
+        [
+          570,
+          226
+        ],
+        [
+          535,
+          310
+        ],
+        [
+          389,
+          247
+        ]
       ]
     },
     {
@@ -27,7 +45,25 @@
       "y": 370,
       "w": 300,
       "h": 160,
-      "rot": 12
+      "rot": 12,
+      "body": [
+        [
+          577,
+          230
+        ],
+        [
+          728,
+          291
+        ],
+        [
+          705,
+          404
+        ],
+        [
+          530,
+          345
+        ]
+      ]
     },
     {
       "id": "umela",
@@ -42,6 +78,24 @@
       "rot": 18,
       "sportnet": [
         "Futbalový štadión Častkovce - UT"
+      ],
+      "body": [
+        [
+          566,
+          396
+        ],
+        [
+          709,
+          451
+        ],
+        [
+          681,
+          544
+        ],
+        [
+          539,
+          490
+        ]
       ]
     },
     {
@@ -54,19 +108,55 @@
       "y": 225,
       "w": 150,
       "h": 90,
-      "rot": -8
+      "rot": -8,
+      "body": [
+        [
+          432,
+          100
+        ],
+        [
+          482,
+          103
+        ],
+        [
+          476,
+          155
+        ],
+        [
+          425,
+          148
+        ]
+      ]
     },
     {
       "id": "ihrisko5",
       "cislo": 5,
       "nazov": "Ihrisko 5",
       "povrch": "upresní sa",
-      "popis": "upresní záber z dronu",
+      "popis": "hala vedľa umelej trávy – upresní klub",
       "x": 130,
       "y": 405,
       "w": 160,
       "h": 100,
-      "rot": 15
+      "rot": 15,
+      "body": [
+        [
+          511,
+          394
+        ],
+        [
+          548,
+          405
+        ],
+        [
+          530,
+          476
+        ],
+        [
+          490,
+          458
+        ]
+      ]
     }
   ],
   "budovy": [
@@ -86,5 +176,12 @@
       "h": 50,
       "rot": 0
     }
+  ],
+  "podkladPopis": "Ortofoto © GKÚ Bratislava, NLC",
+  "vyrez": [
+    330,
+    74,
+    470,
+    480
   ]
 }
