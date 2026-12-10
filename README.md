@@ -40,4 +40,6 @@ a **členské** (platobné údaje, maily 5 dní pred 15. a v deň splatnosti). Z
   `data/mesta.json` (zaujímavosti o obciach), `data/rodicia.json` (IBAN, sumy podľa kategórie – zatiaľ `null`).
 - Ostrá verzia: `supabase/rodicia.sql` (tabuľky + RLS + Storage + pg_cron), `supabase/functions/clenske-pripomienky`
   (nasadiť s `--no-verify-jwt`, tajomstvá RESEND_API_KEY, MAIL_FROM, SITE_URL, CRON_SECRET). Maily idú len keď sú vyplnené IBAN aj suma.
+- **Výjazdy** (3D mapa): `src/rodicia/mapa.js` + MapLibre GL 6 vo `src/rodicia/vendor/` (BSD-3, vlastná kópia kvôli CSP). Terén Terrain Tiles (AWS), podklad OpenFreeMap (OSM), ortofoto ZBGIS (© GKÚ Bratislava, NLC, CC BY 4.0). `node scripts/vyjazdy.mjs` → `data/trasy.json` (OSRM), `data/tabulky.json` (Sportnet), `media/stadiony/*.jpg`; `python -I scripts/stadiony-foto.py` → `src/img/stadiony/`. Ručné spresnenie polohy ihrísk a zoznam nepresných: `data/ihriska-oprava.json`.
+- Nasadenie: `node scripts/deploy.mjs` z vetvy `rodicia`; nasadenie z `main` (aj nočný robot) priečinok `rodicia/` na gh-pages nemaže.
 - Test iného dňa: `/rodicia/?dnes=2027-03-06`.

@@ -383,3 +383,93 @@ a.tag { min-height: 30px; padding: 0 10px; color: var(--ink); text-decoration: n
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
   .btn:active, .chip:active, .tab:active, .fab:active, .opp:active, .pl:active, .date:active, .icon-btn:active { transform: none; }
 }
+
+/* ---------- výjazdy: 3D mapa + poradie výjazdov ---------- */
+.vy { display: grid; gap: 16px; }
+.vy-map { position: relative; margin: 0 -16px; height: min(58vh, 520px); min-height: 320px; background: #dfe3d6; overflow: hidden; }
+.map-gl { position: absolute; inset: 0; }
+.vy-map .map-gl { width: 100%; height: 100%; }
+.map-off { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 24px; color: var(--muted); text-align: center; }
+.map-back { position: absolute; left: 12px; top: 12px; z-index: 3; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px 0 10px; border-radius: 999px; background: rgba(255, 255, 255, .9); -webkit-backdrop-filter: blur(16px) saturate(180%); backdrop-filter: blur(16px) saturate(180%); box-shadow: var(--shadow); color: var(--ink); font-weight: 700; font-size: 15px; text-decoration: none; transition: transform .1s var(--ease); }
+.map-back:active { transform: scale(.96); }
+.map-back svg { width: 20px; height: 20px; }
+@media (prefers-reduced-transparency: reduce) { .map-back { background: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; } }
+@media (min-width: 600px) { .vy-map { margin: 0; border-radius: var(--r); box-shadow: var(--shadow); } }
+@media (min-width: 1180px) {
+  .main:has(.vy) { max-width: 1280px; }
+  .vy { grid-template-columns: minmax(0, 1.25fr) minmax(360px, 1fr); align-items: start; }
+  .vy-map { position: sticky; top: calc(var(--demo-h) + var(--top-h) + 16px); height: calc(100dvh - var(--demo-h) - var(--top-h) - 40px); max-height: 820px; }
+}
+/* značky nad štadiónmi: poradie výjazdu + dátum a týždeň, so špičkou nadol */
+.mk { position: relative; display: flex; align-items: center; gap: 7px; padding: 4px 10px 4px 4px; border: 0; border-radius: 999px; background: #fff; color: var(--ink); box-shadow: 0 4px 14px rgba(18, 19, 23, .22); font: 600 12px/1.1 var(--f); white-space: nowrap; cursor: pointer; transition: transform .12s var(--ease), opacity .2s; margin-bottom: 9px; }
+.mk::after { content: ''; position: absolute; left: 50%; bottom: -7px; width: 12px; height: 12px; margin-left: -6px; background: inherit; transform: rotate(45deg); border-radius: 0 0 3px 0; box-shadow: 3px 3px 6px rgba(18, 19, 23, .12); z-index: -1; }
+.mk:hover { transform: translateY(-2px); }
+.mk:active { transform: scale(.95); }
+.mk-n { display: grid; place-items: center; min-width: 28px; height: 28px; padding: 0 6px; border-radius: 999px; background: var(--navy); color: #fff; font: italic 800 17px/1 var(--f-d); }
+.mk-t b { display: block; font-size: 13px; }
+.mk-t small { display: block; color: var(--muted); font-size: 11px; }
+.mk--next .mk-n { background: var(--red); }
+.mk--next { box-shadow: 0 0 0 3px rgba(210, 35, 26, .25), 0 6px 18px rgba(18, 19, 23, .25); }
+.mk--past { background: #f3f2ee; padding: 3px; box-shadow: 0 3px 10px rgba(18, 19, 23, .18); }
+.mk--past .mk-n { min-width: 22px; height: 22px; font-size: 14px; }
+.mk--past .mk-n { background: var(--muted); }
+.mk--sel { background: var(--ink); color: #fff; z-index: 5; }
+.mk--sel .mk-t small { color: var(--muted-l); }
+.mk--dim { opacity: .45; }
+.mk:focus-visible { outline: 3px solid var(--blue-d); outline-offset: 2px; }
+.mk-home { display: flex; flex-direction: column; align-items: center; gap: 2px; pointer-events: none; }
+.mk-home img { width: 34px; height: 34px; padding: 3px; border-radius: 50%; background: #fff; box-shadow: 0 4px 12px rgba(18, 19, 23, .25); }
+.mk-home span { padding: 2px 8px; border-radius: 999px; background: var(--ink); color: #fff; font: 700 11px/1.3 var(--f); }
+.maplibregl-ctrl-attrib { font: 11px/1.4 var(--f); }
+.maplibregl-ctrl-group button { width: 36px; height: 36px; }
+@media (pointer: coarse) { .maplibregl-ctrl-group button { width: 44px; height: 44px; } }
+/* zoznam výjazdov */
+.trip-h { margin: 18px 0 10px; }
+.trip-h:first-of-type { margin-top: 4px; }
+.trip { display: grid; grid-template-columns: 112px 1fr; gap: 14px; align-items: center; padding: 10px 14px 10px 10px; margin-bottom: 10px; border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); text-decoration: none; transition: transform .1s var(--ease); touch-action: manipulation; }
+.trip:active { transform: scale(.985); }
+.trip--next { box-shadow: var(--shadow), 0 0 0 2px var(--red); }
+.trip--past { background: var(--tint); box-shadow: inset 0 0 0 1.5px var(--line-2); }
+.trip-pic { position: relative; display: grid; place-items: center; width: 112px; height: 70px; border-radius: 12px; overflow: hidden; background: var(--tint); }
+.trip-pic img { width: 100%; height: 100%; object-fit: cover; }
+.trip-pic .crest { width: 52px; height: 52px; }
+.trip-n { position: absolute; left: 6px; top: 6px; display: grid; place-items: center; min-width: 26px; height: 26px; padding: 0 6px; border-radius: 999px; background: var(--navy); color: #fff; font: italic 800 16px/1 var(--f-d); box-shadow: 0 2px 6px rgba(0, 0, 0, .3); }
+.trip--next .trip-n { background: var(--red); }
+.trip--past .trip-n { background: var(--muted); }
+.trip-b { display: grid; gap: 2px; min-width: 0; }
+.trip-w { color: var(--muted); font-size: 13.5px; font-weight: 600; }
+.trip--next .trip-w { color: var(--red-d); }
+.trip-opp { font: italic 800 19px/1.05 var(--f-d); text-transform: uppercase; overflow-wrap: anywhere; }
+.trip-s { color: var(--muted); font-size: 14px; }
+.trip-s b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.res--w { color: var(--green-t) !important; }
+.res--l { color: var(--red-d) !important; }
+.trip-past summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.trip-past summary::-webkit-details-marker { display: none; }
+.trip-past summary::after { content: ''; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); transition: transform .2s var(--ease); }
+.trip-past[open] summary::after { transform: rotate(-135deg); }
+/* detail výjazdu */
+.trip-leave { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: rgba(91, 155, 255, .14); color: #dbe7ff; font-size: 15px; }
+.trip-leave svg { width: 22px; height: 22px; flex: none; color: var(--blue); }
+.trip-leave b { color: #fff; }
+.btn--on-dark { color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .3); }
+.btn--on-dark:hover { background: rgba(255, 255, 255, .08); }
+.top-view { padding: 0; margin: 0 0 14px; overflow: hidden; }
+.top-view img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.top-view figcaption { padding: 10px 16px; color: var(--muted); font-size: 13px; }
+.pos-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 4px; }
+.pos { display: flex; gap: 10px; align-items: center; padding: 12px; border-radius: 14px; background: var(--tint); }
+.pos-n { font: italic 800 30px/1 var(--f-d); font-variant-numeric: tabular-nums; }
+.pos b { display: block; font-size: 15px; }
+.pos small { display: block; color: var(--muted); font-size: 12.5px; }
+.pos--opp .pos-n { color: var(--navy); }
+.pos--us .pos-n { color: var(--red); }
+.tab-d summary { display: inline-flex; align-items: center; min-height: 44px; cursor: pointer; }
+.tab { width: 100%; margin-top: 6px; border-collapse: collapse; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.tab th, .tab td { padding: 8px 6px; border-top: 1px solid var(--line-2); text-align: right; }
+.tab thead th { border-top: 0; color: var(--muted); font-size: 12.5px; font-weight: 600; }
+.tab th[scope="row"], .tab thead th:nth-child(2) { text-align: left; font-weight: 600; }
+.tab td:first-child { width: 28px; text-align: left; color: var(--muted); }
+.tab tr.is-opp { background: var(--blue-bg); }
+.tab tr.is-us { background: var(--red-bg); }
+@media (max-width: 379.98px) { .pos-row { grid-template-columns: 1fr; } .trip { grid-template-columns: 92px 1fr; } .trip-pic { width: 92px; height: 58px; } }

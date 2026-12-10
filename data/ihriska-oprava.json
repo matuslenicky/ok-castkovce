@@ -1,0 +1,23 @@
+{
+ "_pozn": "Ručné spresnenie polohy ihrísk súperov podľa ortofota ZBGIS (Sportnet má bod mimo ihriska). nepresne = ihrisko na zábere nenájdené: mapa ho nepribližuje na pohľad zhora a nezobrazí fotku zhora.",
+ "geo": {
+  "5e417f9d4522ef74eb97dad6": [
+   18.065941,
+   48.296824
+  ],
+  "5dcd17fcb1b161244aa1b752": [
+   18.176869,
+   47.989484
+  ]
+ },
+ "nepresne": [
+  "5dcbc3f8bc462e394c38a146",
+  "5e710210969a301fbbbf7524",
+  "5dcd1d84b1b161244aa1b7b4",
+  "5e30082894f2303d560e7dca",
+  "67d9545bff066fbb411690cd",
+  "5e41af104522ef74eb9c621e",
+  "5e417c914522ef74eb977e40",
+  "5e4190344522ef74eb994202"
+ ]
+}

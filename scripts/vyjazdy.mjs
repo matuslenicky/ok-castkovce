@@ -31,6 +31,9 @@ async function get(url, as = 'json', tries = 3) {
 const st = rd('stadiony.json', { ihriska: {}, domov: null });
 const sn = rd('sportnet.json', { matches: [], teams: {} });
 const HOME = st.domov || [17.7835948, 48.6880059];
+// ručné spresnenie polohy (data/ihriska-oprava.json) – ortofoto a trasa idú k skutočnému ihrisku
+const opr = rd('ihriska-oprava.json', { geo: {} });
+const geoOf = (id, g) => opr.geo?.[id] || g.geo;
 
 // ---- trasy ----
 const trasy = FULL ? {} : rd('trasy.json', {});
@@ -75,7 +78,7 @@ const dir = path.join(ROOT, 'media', 'stadiony');
 fs.mkdirSync(dir, { recursive: true });
 const merc = ([lo, la]) => [lo * 20037508.34 / 180, Math.log(Math.tan(Math.PI / 4 + la * Math.PI / 360)) * 6378137];
 let f = 0;
-const shots = [...Object.entries(st.ihriska).map(([id, g]) => [id, g.geo]), ['castkovce', HOME]];
+const shots = [...Object.entries(st.ihriska).map(([id, g]) => [id, geoOf(id, g)]), ['castkovce', HOME]];
 for (const [id, geo] of shots) {
   const file = path.join(dir, id + '.jpg');
   if (!geo || (!FULL && fs.existsSync(file))) continue;

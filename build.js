@@ -993,16 +993,22 @@ function writeParents() {
   const crestByOpp = {};
   for (const m of matchesOut) if (m.crest) crestByOpp[m.opp] = m.crest;
   for (const m of matchesOut) if (!m.crest && crestByOpp[m.opp]) m.crest = crestByOpp[m.opp];
+  const opr = rd('ihriska-oprava.json', { geo: {}, nepresne: [] });
+  const tabulky = rd('tabulky.json', {});
   const grounds = {};
   for (const [id, g] of Object.entries(st.ihriska)) {
     const f = mesta[g.obec] || {};
-    grounds[id] = { ...g, kapacita: g.kapacita && g.kapacita < 15000 ? g.kapacita : null, fakt: f.fakt || '', tip: f.tip || '' };
+    const presne = !opr.nepresne?.includes(id);
+    const foto = presne && fs.existsSync(path.join(SRC, 'img', 'stadiony', id + '.webp')) ? `${R}img/stadiony/${id}` : null;
+    grounds[id] = { ...g, geo: opr.geo?.[id] || g.geo, presne, foto, kapacita: g.kapacita && g.kapacita < 15000 ? g.kapacita : null, fakt: f.fakt || '', tip: f.tip || '' };
   }
   const data = {
     updated: sn.updated || null, season: sn.season || '',
     club: { name: 'OK Častkovce', email: info.email, crest: `${R}img/logo.svg`, home: st.domov || null },
     teams: teams.map((t) => ({ slug: t.slug, short: t.short, sub: t.sub || '', photo: hasPic('tim-' + t.slug) ? `${R}foto/tim-${t.slug}-${foto.obrazky['tim-' + t.slug].widths[0]}.webp` : null })),
     matches: matchesOut, grounds, areal: ar, fees: cfg.clenske || {},
+    tables: Object.fromEntries(Object.entries(tabulky).filter(([k]) => !k.startsWith('_'))), tablesAt: tabulky._stiahnute || null,
+    homeFoto: fs.existsSync(path.join(SRC, 'img', 'stadiony', 'castkovce.webp')) ? `${R}img/stadiony/castkovce` : null,
     mails: [
       { id: 'clenske-pripomienka', title: '5 dní pred splatnosťou', when: `${(cfg.clenske?.denSplatnosti || 15) - (cfg.clenske?.pripomienkaDniVopred || 5)}. v mesiaci ráno`, subject: 'Členské za {mesiac} – splatné {splatnost}' },
       { id: 'clenske-splatnost', title: 'V deň splatnosti', when: `${cfg.clenske?.denSplatnosti || 15}. v mesiaci ráno, len ak platba ešte nie je potvrdená`, subject: 'Dnes je splatné členské za {mesiac}' },
@@ -1011,6 +1017,9 @@ function writeParents() {
   };
   const dir = path.join(OUT, 'rodicia');
   fs.writeFileSync(path.join(dir, 'data.json'), JSON.stringify(data));
+  // trasy k ihriskám súperov pre 3D mapu (načíta sa až na záložke Výjazdy)
+  const trasy = rd('trasy.json', {});
+  fs.writeFileSync(path.join(dir, 'trasy.json'), JSON.stringify(trasy));
   // vyplnené ukážky mailov (vymyslený rodič a dieťa; IBAN a suma, kým ich klub nedodá, ako zvýraznený zástupný text)
   const ph = (t) => `<span style="background:#fdf3dc;color:#9a6400;border-radius:4px;padding:0 4px;">${t}</span>`;
   const c = cfg.clenske || {};
