@@ -38,8 +38,8 @@ export async function createMap(el, { home, crest, onSelect }) {
     },
   });
   map.addControl(new ml.NavigationControl({ visualizePitch: true }), 'top-right');
-  // dlaždica ortofota občas zlyhá na strane servera – načíta sa pri ďalšom pohybe mapy, nie je to chyba stránky
-  map.on('error', (e) => { if (e?.sourceId === 'orto' || /zbgisws.skgeodesy.sk/.test(e?.error?.url || e?.error?.message || '')) return; console.error(e?.error || e); });
+  // dlaždica (ortofoto, terén, podklad) občas zlyhá na strane servera alebo siete – načíta sa pri ďalšom pohybe mapy, nie je to chyba stránky
+  map.on('error', (e) => { if (e?.sourceId || e?.tile || /zbgisws.skgeodesy.sk|elevation-tiles|openfreemap/.test(String(e?.error?.url || e?.error?.message || ''))) return; console.error(e?.error || e); });
 
   let markers = [], flight = 0, ready = false, selected = null;
   const loaded = new Promise((ok) => map.on('load', ok));
