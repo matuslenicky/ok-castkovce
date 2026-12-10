@@ -1,0 +1,814 @@
+{
+ "tj-slavoj-boleraz.futbalnet.sk": {
+  "nazov": "TJ Slavoj Boleráz",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "Dospelí (B)",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "msk-senec.futbalnet.sk": {
+  "nazov": "MŠK Senec",
+  "zvaz": "Bratislavský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U14 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U12 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U08 - Prípravka (A)",
+   "U08 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "tj-kovo-belusa.futbalnet.sk": {
+  "nazov": "FK Beluša",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fkm-karlova-ves-bratislava.futbalnet.sk": {
+  "nazov": "FKM Karlova Ves Bratislava",
+  "zvaz": "Bratislavský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U14 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U12 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka",
+   "U08 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "issf_club_13503": {
+  "nazov": "FC Nitra",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "Dospelí (B)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U15 - Starší žiaci (C)",
+   "U14 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U13 - Mladší žiaci (C)",
+   "U12 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U10 - Prípravka (B)",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)",
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fc-banik-hn-prievidza-handlova.futbalnet.sk": {
+  "nazov": "FC Baník Prievidza",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U14 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U12 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "issf_club_12264": {
+  "nazov": "Futbalový klub Senica",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci",
+   "U13 - Mladší žiaci (B)",
+   "U13 - Mladší žiaci (C)",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka",
+   "U09 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fk-dac-1904-dunajska-streda.futbalnet.sk": {
+  "nazov": "FK DAC 1904 Dunajská Streda",
+  "zvaz": "",
+  "druzstva": [
+   "Dospelí (A)",
+   "Dospelí (B)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U16 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U14 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U12 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)",
+   "U08 - Prípravka (A)",
+   "U07 - Prípravka (A)",
+   "U07 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "issf_club_12860": {
+  "nazov": "FK Spartak Dubnica nad Váhom",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U14 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U12 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)",
+   "U15 - Starší žiaci"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fk-lokomotiva-trnava.futbalnet.sk": {
+  "nazov": "FK Lokomotíva Trnava",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U17 - Mladší dorast (B)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "issf_club_10094": {
+  "nazov": "MFC SPARTAK Bánovce nad Bebravou",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "issf_club_11687": {
+  "nazov": "FK Inter Bratislava",
+  "zvaz": "Bratislavský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U19 - Starší dorast (B)",
+   "U17 - Mladší dorast (A)",
+   "U17 - Mladší dorast (B)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U14 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U12 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U08 - Prípravka (A)",
+   "U15 - Starší žiaci (D)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "issf_club_8537": {
+  "nazov": "Futbalová škola Róberta Hanka",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "afc-nove-mesto-nad-vahom.futbalnet.sk": {
+  "nazov": "AFC Nové Mesto nad Váhom",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "sk-borovce.futbalnet.sk": {
+  "nazov": "ŠK Borovce",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fkm-nove-zamky.futbalnet.sk": {
+  "nazov": "FKM Nové Zámky",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U13 - Mladší žiaci (C)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)",
+   "U09 - Prípravka (C)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "ofk-dunajska-luzna.futbalnet.sk": {
+  "nazov": "OFK Dunajská Lužná",
+  "zvaz": "Bratislavský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U10 - Prípravka (A)",
+   "U10 - Prípravka (B)",
+   "U09 - Prípravka (A)",
+   "U08 - Prípravka (A)",
+   "U17 - Mladší dorast (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fc-stk-1914-samorin.futbalnet.sk": {
+  "nazov": "FC ŠTK 1914 Šamorín",
+  "zvaz": "",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U17 - Mladší dorast (B)",
+   "U15 - Starší žiaci",
+   "U14 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U12 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka",
+   "U08 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "msk-kysucke-nove-mesto.futbalnet.sk": {
+  "nazov": "MŠK Kysucké Nové Mesto",
+  "zvaz": "Stredoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U14 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U12 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U15 - Starší žiaci"
+  ],
+  "sezona": "2026/2027"
+ },
+ "spartak-myjava.futbalnet.sk": {
+  "nazov": "Spartak Myjava",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "sk-lr-crystal.futbalnet.sk": {
+  "nazov": "ŠK LR CRYSTAL",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fk-tempo-partizanske.futbalnet.sk": {
+  "nazov": "FK TEMPO Partizánske",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "cermansky-fk-nitra.futbalnet.sk": {
+  "nazov": "FK Nitra",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U19 - Starší dorast (B)",
+   "U17 - Mladší dorast (A)",
+   "U17 - Mladší dorast (B)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "psc-pezinok.futbalnet.sk": {
+  "nazov": "PŠC Pezinok",
+  "zvaz": "Bratislavský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "Dospelí (B)",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast (A)",
+   "U17 - Mladší dorast (B)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U15 - Starší žiaci (C)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U13 - Mladší žiaci (C)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U10 - Prípravka (B)",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)",
+   "U08 - Prípravka (A)",
+   "U08 - Prípravka (B)",
+   "U17 - Mladší dorast"
+  ],
+  "sezona": "2026/2027"
+ },
+ "tj-horne-saliby.futbalnet.sk": {
+  "nazov": "Futbalová Akadémia Matúšova zem Horné Saliby/Tomášikovo",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka (A)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)",
+   "U08 - Prípravka (A)",
+   "U07 - Prípravka (A)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fc-slovan-hlohovec.futbalnet.sk": {
+  "nazov": "FC Slovan Hlohovec",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka (A)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "tj-druzstevnik-zablatie.futbalnet.sk": {
+  "nazov": "ZFC 1939 Trenčín",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U19 - Starší dorast (B)",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci",
+   "U13 - Mladší žiaci (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "msk-fomat-martin.futbalnet.sk": {
+  "nazov": "MŠK FOMAT Martin",
+  "zvaz": "Stredoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "Dospelí",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U14 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U12 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)",
+   "U13 - Mladší žiaci"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fc-vion-zlate-moravce.futbalnet.sk": {
+  "nazov": "FC ViOn Zlaté Moravce - Vráble",
+  "zvaz": "",
+  "druzstva": [
+   "Dospelí (A)",
+   "Dospelí (B)",
+   "Dospelí (C)",
+   "U19 - Starší dorast (A)",
+   "U19 - Starší dorast (B)",
+   "U17 - Mladší dorast",
+   "U17 - Mladší dorast (B)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U14 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U12 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U11 - Prípravka (C)",
+   "U11 - Prípravka (D)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)",
+   "U09 - Prípravka (C)",
+   "U09 - Prípravka (D)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "msk-puchov.futbalnet.sk": {
+  "nazov": "MŠK Púchov",
+  "zvaz": "",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U19 - Starší dorast (B)",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U14 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U12 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka",
+   "U09 - Prípravka",
+   "U09 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "pfk-piestany.futbalnet.sk": {
+  "nazov": "PFK Piešťany",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U19 - Starší dorast (B)",
+   "U17 - Mladší dorast",
+   "U17 - Mladší dorast (B)",
+   "U15 - Starší žiaci",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka",
+   "U09 - Prípravka",
+   "U09 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "issf_club_9490": {
+  "nazov": "Futbalový klub Nová Dubnica",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fk-slovan-duslo-sala.futbalnet.sk": {
+  "nazov": "FK Slovan Duslo Šaľa",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "Dospelí (B)",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka",
+   "U09 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fk-raca-bratislava.futbalnet.sk": {
+  "nazov": "FK Rača Bratislava",
+  "zvaz": "Bratislavský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast (A)",
+   "U19 - Starší dorast (B)",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U15 - Starší žiaci (B)",
+   "U14 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U13 - Mladší žiaci (B)",
+   "U12 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka",
+   "U10 - Prípravka (B)",
+   "U09 - Prípravka",
+   "U09 - Prípravka (B)",
+   "U08 - Prípravka (A)",
+   "U08 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "futbal-tts-trencin.futbalnet.sk": {
+  "nazov": "FUTBAL - TTS TRENČÍN",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "U13 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U11 - Prípravka (B)",
+   "U11 - Prípravka (C)",
+   "U10 - Prípravka",
+   "U09 - Prípravka",
+   "U09 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "tj-slovan-nitra-chrenova.futbalnet.sk": {
+  "nazov": "TJ Slovan Nitra-Chrenová",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "issf_club_12858": {
+  "nazov": "KFC Komárno futbal",
+  "zvaz": "",
+  "druzstva": [
+   "Dospelí",
+   "Dospelí (B)",
+   "U19 - Starší dorast",
+   "U19 - Starší dorast (B)",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U14 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U12 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U11 - Prípravka (B)",
+   "U11 - Prípravka (C)",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "issf_club_12850": {
+  "nazov": "OFK Dynamo Malženice",
+  "zvaz": "",
+  "druzstva": [
+   "Dospelí",
+   "Dospelí (B)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka",
+   "U10 - Prípravka",
+   "U09 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "skf-sered.futbalnet.sk": {
+  "nazov": "ŠKF Sereď",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U15 - Starší žiaci (B)",
+   "U13 - Mladší žiaci (A)",
+   "U13 - Mladší žiaci (B)",
+   "U11 - Prípravka (A)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "tj-druzstevnik-velke-ludince.futbalnet.sk": {
+  "nazov": "TJ Družstevník Veľké Ludince",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast (A)",
+   "U19 - Starší dorast (B)",
+   "U15 - Starší žiaci",
+   "U11 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "as-trencin.futbalnet.sk": {
+  "nazov": "AS Trenčín",
+  "zvaz": "",
+  "druzstva": [
+   "Dospelí (A)",
+   "Dospelí (B)",
+   "U19 - Starší dorast (A)",
+   "U17 - Mladší dorast (A)",
+   "U16 - Mladší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U14 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U12 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka (A)",
+   "U09 - Prípravka (A)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "msk-thermal-velky-meder.futbalnet.sk": {
+  "nazov": "MŠK - Thermál Veľký Meder",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "Dospelí (B)",
+   "U19 - Starší dorast",
+   "U15 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U11 - Prípravka",
+   "U09 - Prípravka",
+   "U07 - Prípravka"
+  ],
+  "sezona": "2026/2027"
+ },
+ "fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk": {
+  "nazov": "FK POHRONIE Žiar nad Hronom Dolná Ždaňa",
+  "zvaz": "",
+  "druzstva": [
+   "Dospelí",
+   "U19 - Starší dorast",
+   "U17 - Mladší dorast",
+   "U15 - Starší žiaci",
+   "U14 - Starší žiaci",
+   "U13 - Mladší žiaci",
+   "U12 - Mladší žiaci",
+   "U11 - Prípravka (A)",
+   "U11 - Prípravka (B)",
+   "U10 - Prípravka",
+   "U09 - Prípravka (A)",
+   "U09 - Prípravka (B)"
+  ],
+  "sezona": "2026/2027"
+ },
+ "sk-senec.futbalnet.sk": {
+  "nazov": "ŠK 1923 Gabčíkovo",
+  "zvaz": "Západoslovenský futbalový zväz",
+  "druzstva": [
+   "Dospelí (A)",
+   "U19 - Starší dorast (A)",
+   "U15 - Starší žiaci (A)",
+   "U13 - Mladší žiaci (A)",
+   "U11 - Prípravka (A)",
+   "U09 - Prípravka (A)",
+   "U08 - Prípravka",
+   "U07 - Prípravka (A)"
+  ],
+  "sezona": "2026/2027"
+ }
+}

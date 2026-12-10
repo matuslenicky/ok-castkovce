@@ -680,3 +680,41 @@ a.tag { background: rgba(255, 255, 255, .7); box-shadow: inset 0 0 0 1px var(--l
 .dash { grid-template-columns: minmax(0, 1fr); } .dash > div { min-width: 0; } @media (max-width: 599.98px) { .cal { gap: 2px; } .cal-d { min-height: 0; font-size: 15px; } }
 @media (min-width: 1180px) { .dash { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 @media (min-width: 960px) { .shell { grid-template-columns: 124px 1fr; } .side a { font-size: 11px; letter-spacing: -.01em; } }
+
+/* ---------- roly: tréner a správca klubu ---------- */
+.tabs { grid-template-columns: repeat(var(--n, 5), 1fr); }
+.tab span { overflow: hidden; text-overflow: ellipsis; max-width: 100%; white-space: nowrap; }
+.badge { display: inline-flex; align-items: center; min-height: 22px; padding: 0 9px; border-radius: 999px; background: var(--navy-d); color: #fff; font: 600 12px/1 var(--f); letter-spacing: .01em; white-space: nowrap; }
+.msg--me .badge { background: rgba(255, 255, 255, .18); }
+.me-badge { display: none; padding: 0 10px; color: var(--navy); font: 600 13px/1 var(--f); }
+@media (min-width: 600px) { .me-badge { display: inline; } }
+.me { padding-left: 4px; }
+.msg-b { position: relative; }
+.msg-del { position: absolute; top: 4px; right: 4px; display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 10px; background: transparent; color: inherit; opacity: .45; }
+.msg-del svg { width: 16px; height: 16px; }
+.msg-del:hover, .msg-del:focus-visible { opacity: 1; background: rgba(127, 127, 127, .15); }
+.msg-b:has(.msg-del) .msg-who { padding-right: 30px; }
+.pin { margin: 0 0 12px; padding: 14px 16px; border-radius: 18px; background: rgba(255, 255, 255, .85); background-image: var(--hatch); box-shadow: inset 0 0 0 1.5px var(--red), 0 10px 24px -16px rgba(210, 35, 26, .45); }
+.pin-h { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 0 0 4px; font-size: 13.5px; color: var(--muted); }
+.pin-h svg { width: 18px; height: 18px; color: var(--red); }
+.pin-h b { color: var(--red-d); font-size: 14px; }
+.pin-h .link { margin-left: auto; font-size: 14px; min-height: 32px; }
+.pin-tg { display: inline-flex; align-items: center; gap: 6px; flex: none; min-height: 48px; padding: 0 12px; border-radius: 14px; background: rgba(255, 255, 255, .7); box-shadow: inset 0 0 0 1px var(--line); font-weight: 600; font-size: 14px; cursor: pointer; }
+.pin-tg input { width: 18px; height: 18px; margin: 0; accent-color: var(--red); }
+.role-pick, .coach-pick, .pitch-ed { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; }
+.role-pick legend, .coach-pick legend, .pitch-ed legend { margin-bottom: 8px; padding: 0; }
+.role-pick .help { margin: 8px 0 0; }
+.coach-pick { display: none; }
+form:has(#role-trener:checked) .coach-pick { display: block; }
+.kids-opt { display: none; color: var(--muted); font-weight: 500; }
+form:has(#role-trener:checked) .kids-opt, form:has(#role-spravca:checked) .kids-opt { display: inline; }
+.staff { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.staff > svg { width: 28px; height: 28px; padding: 6px; box-sizing: content-box; border-radius: 12px; background: var(--navy-d); color: #fff; flex: none; }
+.staff > svg:last-child { width: 20px; height: 20px; padding: 0; background: none; color: var(--muted); }
+.staff .grow { flex: 1; min-width: 0; }
+.staff small { display: block; color: var(--muted); font-size: 13.5px; }
+.sumy { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 0 10px; }
+.sumy .field { margin-bottom: 12px; }
+.list li .btn { flex: none; }
+.pitch-ed { padding-top: 10px; border-top: 1px solid var(--line-2); }
+.list a.li > svg { width: 20px; height: 20px; flex: none; color: var(--muted); }

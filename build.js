@@ -993,6 +993,11 @@ function writeParents() {
   const crestByOpp = {};
   for (const m of matchesOut) if (m.crest) crestByOpp[m.opp] = m.crest;
   for (const m of matchesOut) if (!m.crest && crestByOpp[m.opp]) m.crest = crestByOpp[m.opp];
+  // klub aj pri domácich zápasoch (podľa mena súpera bez B/C) – kvôli bilancii so súperom vo všetkých kategóriách
+  const base = (n) => String(n || '').replace(/s+[BC]$/, '').trim();
+  const clubByOpp = {};
+  for (const m of matchesOut) if (m.club) clubByOpp[base(m.opp)] = m.club;
+  for (const m of matchesOut) if (!m.club && clubByOpp[base(m.opp)]) m.club = clubByOpp[base(m.opp)];
   const opr = rd('ihriska-oprava.json', { geo: {}, nepresne: [] });
   const tabulky = rd('tabulky.json', {});
   const grounds = {};
@@ -1000,13 +1005,14 @@ function writeParents() {
     const f = mesta[g.obec] || {};
     const presne = !opr.nepresne?.includes(id);
     const foto = presne && fs.existsSync(path.join(SRC, 'img', 'stadiony', id + '.webp')) ? `${R}img/stadiony/${id}` : null;
-    grounds[id] = { ...g, geo: opr.geo?.[id] || g.geo, presne, foto, kapacita: g.kapacita && g.kapacita < 15000 ? g.kapacita : null, fakt: f.fakt || '', tip: f.tip || '' };
+    grounds[id] = { ...g, geo: opr.geo?.[id] || g.geo, presne, foto, kapacita: g.kapacita && g.kapacita < 15000 ? g.kapacita : null, tip: f.tip || '' };
   }
   const data = {
     updated: sn.updated || null, season: sn.season || '',
     club: { name: 'OK Častkovce', email: info.email, crest: `${R}img/logo.svg`, home: st.domov || null },
     teams: teams.map((t) => ({ slug: t.slug, short: t.short, sub: t.sub || '', photo: hasPic('tim-' + t.slug) ? `${R}foto/tim-${t.slug}-${foto.obrazky['tim-' + t.slug].widths[0]}.webp` : null })),
     matches: matchesOut, grounds, areal: ar, fees: cfg.clenske || {},
+    clubs: Object.fromEntries(Object.entries(rd('kluby.json', {})).map(([id, k]) => [id, { nazov: k.nazov, zvaz: (k.zvaz || '').replace(' futbalový zväz', ' FZ'), druzstva: k.druzstva || [], fakt: rd('kluby-fakty.json', { kluby: {} }).kluby[id] || '' }])),
     tables: Object.fromEntries(Object.entries(tabulky).filter(([k]) => !k.startsWith('_'))), tablesAt: tabulky._stiahnute || null,
     homeFoto: fs.existsSync(path.join(SRC, 'img', 'stadiony', 'castkovce.webp')) ? `${R}img/stadiony/castkovce` : null,
     mails: [

@@ -88,3 +88,23 @@ for (const [id, geo] of shots) {
   await sleep(300);
 }
 console.log(`ortofoto: ${f} nových v media/stadiony/`);
+
+// ---- kluby súperov: regionálny zväz a družstvá v aktuálnej sezóne (Sportnet) -> data/kluby.json ----
+const SEZONA = sn.season || '2026/2027';
+const kluby = FULL ? {} : rd('kluby.json', {});
+let kn = 0;
+for (const [id, k] of Object.entries(st.kluby || {})) {
+  if (kluby[id]?.sezona === SEZONA) continue;
+  try {
+    const ppo = await get(`https://api.sportnet.online/v1/ppo/${encodeURIComponent(id)}`);
+    const rel = (ppo.parent_relations || []).map((r) => r.name || '');
+    const zvaz = rel.find((n) => /^(Bratislavský|Západoslovenský|Stredoslovenský|Východoslovenský) futbalový zväz/.test(n)) || rel.find((n) => /futbalový zväz/i.test(n) && !/^Slovenský/.test(n)) || '';
+    const t = await get(`${API}/public/${encodeURIComponent(id)}/teams?limit=200`);
+    const druzstva = [...new Set((t.teams || []).filter((x) => x.season?.name === SEZONA).map((x) => x.displayName || x.name))];
+    kluby[id] = { nazov: k.nazov, zvaz, druzstva, sezona: SEZONA };
+    kn++;
+  } catch (e) { console.warn('  ! klub', k.nazov, e.message); }
+  await sleep(350);
+}
+fs.writeFileSync(path.join(ROOT, 'data', 'kluby.json'), JSON.stringify(kluby, null, 1));
+console.log(`kluby: ${kn} nových, ${Object.keys(kluby).length} spolu`);

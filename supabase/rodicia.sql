@@ -26,12 +26,30 @@ create index if not exists deti_kategoria on public.deti (kategoria);
 
 create table if not exists public.spravcovia (user_id uuid primary key references auth.users (id) on delete cascade);
 
+-- tréneri: kategórie, ktoré trénujú; v nich spravujú všetko (harmonogram, správy, schvaľovanie rodičov, info o kluboch). Schvaľuje správca.
+create table if not exists public.treneri (
+  user_id uuid not null references public.rodicia (id) on delete cascade,
+  kategoria text not null,
+  schvalene boolean not null default false,
+  primary key (user_id, kategoria)
+);
+
+-- info o kluboch súperov (zaujímavosť, tip na cestu), ktoré dopĺňa tréner alebo správca
+create table if not exists public.kluby_info (
+  klub_id text primary key,                               -- id klubu na Sportnete
+  fakt text check (char_length(fakt) <= 600),
+  tip text check (char_length(tip) <= 600),
+  upravil uuid references auth.users (id),
+  updated_at timestamptz not null default now()
+);
+
 create table if not exists public.spravy (
   id bigint generated always as identity primary key,
   kategoria text not null,
   autor uuid not null default auth.uid() references public.rodicia (id) on delete cascade,
   text text not null check (char_length(text) between 1 and 2000),
   karta jsonb,                                            -- odkaz na udalosť harmonogramu alebo balík štadióna
+  pripnute boolean not null default false,                -- oznam trénera hore v kanáli
   created_at timestamptz not null default now()
 );
 create index if not exists spravy_kat on public.spravy (kategoria, created_at desc);
@@ -85,17 +103,22 @@ create table if not exists public.maily_log (
 
 -- ---------- pomocné funkcie (security definer, aby sa v politikách nezacyklili) ----------
 create or replace function public.moje_kategorie() returns setof text language sql stable security definer set search_path = public as
-  $ select distinct kategoria from deti where rodic_id = auth.uid() and schvalene $;
+  $$ select kategoria from deti where rodic_id = auth.uid() and schvalene
+     union select kategoria from treneri where user_id = auth.uid() and schvalene $$;
+create or replace function public.trenuje(kat text) returns boolean language sql stable security definer set search_path = public as
+  $$ select exists (select 1 from treneri where user_id = auth.uid() and kategoria = kat and schvalene) $$;
 create or replace function public.je_spravca() returns boolean language sql stable security definer set search_path = public as
   $$ select exists (select 1 from spravcovia where user_id = auth.uid()) $$;
 
-create or replace function public.nastav_updated_at() returns trigger language plpgsql as $ begin new.updated_at := now(); return new; end $;
+create or replace function public.nastav_updated_at() returns trigger language plpgsql as $$ begin new.updated_at := now(); return new; end $$;
 drop trigger if exists harm_updated_at on public.harmonogram;
 create trigger harm_updated_at before update on public.harmonogram for each row execute function public.nastav_updated_at();
 
 -- (e) pomocné funkcie len pre prihlásených
 revoke execute on function public.moje_kategorie() from public, anon;
 revoke execute on function public.je_spravca() from public, anon;
+revoke execute on function public.trenuje(text) from public, anon;
+grant execute on function public.trenuje(text) to authenticated;
 grant execute on function public.moje_kategorie() to authenticated;
 grant execute on function public.je_spravca() to authenticated;
 
@@ -103,6 +126,8 @@ grant execute on function public.je_spravca() to authenticated;
 alter table public.rodicia enable row level security;
 alter table public.deti enable row level security;
 alter table public.spravcovia enable row level security;
+alter table public.treneri enable row level security;
+alter table public.kluby_info enable row level security;
 alter table public.spravy enable row level security;
 alter table public.harmonogram enable row level security;
 alter table public.clenske_nastavenie enable row level security;
@@ -127,7 +152,7 @@ drop policy if exists deti_insert on public.deti;
 create policy deti_insert on public.deti for insert to authenticated with check (rodic_id = auth.uid() and not schvalene);
 -- zmena kategórie vráti dieťa na schválenie; schvaľuje správca
 drop policy if exists deti_update on public.deti;
-create policy deti_update on public.deti for update to authenticated using (rodic_id = auth.uid() or public.je_spravca()) with check (public.je_spravca() or (rodic_id = auth.uid() and not schvalene));
+create policy deti_update on public.deti for update to authenticated using (rodic_id = auth.uid() or public.je_spravca() or public.trenuje(kategoria)) with check (public.je_spravca() or public.trenuje(kategoria) or (rodic_id = auth.uid() and not schvalene));
 drop policy if exists deti_delete on public.deti;
 create policy deti_delete on public.deti for delete to authenticated using (rodic_id = auth.uid());
 
@@ -138,18 +163,20 @@ create policy spravcovia_select on public.spravcovia for select to authenticated
 drop policy if exists spravy_select on public.spravy;
 create policy spravy_select on public.spravy for select to authenticated using (public.je_spravca() or kategoria in (select public.moje_kategorie()));
 drop policy if exists spravy_insert on public.spravy;
-create policy spravy_insert on public.spravy for insert to authenticated with check (autor = auth.uid() and (public.je_spravca() or kategoria in (select public.moje_kategorie())));
+create policy spravy_insert on public.spravy for insert to authenticated with check (autor = auth.uid() and (public.je_spravca() or kategoria in (select public.moje_kategorie())) and (not pripnute or public.je_spravca() or public.trenuje(kategoria)));
+drop policy if exists spravy_pin on public.spravy;
+create policy spravy_pin on public.spravy for update to authenticated using (public.je_spravca() or public.trenuje(kategoria)) with check (public.je_spravca() or public.trenuje(kategoria));
 drop policy if exists spravy_delete on public.spravy;
-create policy spravy_delete on public.spravy for delete to authenticated using (autor = auth.uid() or public.je_spravca());
+create policy spravy_delete on public.spravy for delete to authenticated using (autor = auth.uid() or public.je_spravca() or public.trenuje(kategoria));
 
 drop policy if exists harm_select on public.harmonogram;
 create policy harm_select on public.harmonogram for select to authenticated using (public.je_spravca() or kategoria in (select public.moje_kategorie()));
 drop policy if exists harm_insert on public.harmonogram;
 create policy harm_insert on public.harmonogram for insert to authenticated with check (autor = auth.uid() and (public.je_spravca() or kategoria in (select public.moje_kategorie())));
 drop policy if exists harm_update on public.harmonogram;
-create policy harm_update on public.harmonogram for update to authenticated using (autor = auth.uid() or public.je_spravca()) with check (public.je_spravca() or (autor = auth.uid() and kategoria in (select public.moje_kategorie())));
+create policy harm_update on public.harmonogram for update to authenticated using (autor = auth.uid() or public.je_spravca() or public.trenuje(kategoria)) with check (public.je_spravca() or public.trenuje(kategoria) or (autor = auth.uid() and kategoria in (select public.moje_kategorie())));
 drop policy if exists harm_delete on public.harmonogram;
-create policy harm_delete on public.harmonogram for delete to authenticated using (autor = auth.uid() or public.je_spravca());
+create policy harm_delete on public.harmonogram for delete to authenticated using (autor = auth.uid() or public.je_spravca() or public.trenuje(kategoria));
 
 -- členské: nastavenie a sumy číta každý prihlásený, mení správca; platby vidí rodič svojich detí, potvrdzuje správca
 drop policy if exists nast_select on public.clenske_nastavenie;
@@ -165,6 +192,18 @@ create policy platby_select on public.clenske_platby for select to authenticated
   public.je_spravca() or exists (select 1 from deti d where d.id = dieta_id and d.rodic_id = auth.uid()));
 drop policy if exists platby_write on public.clenske_platby;
 create policy platby_write on public.clenske_platby for all to authenticated using (public.je_spravca()) with check (public.je_spravca());
+-- tréneri: o kategóriu požiada každý za seba, schvaľuje a odoberá správca
+drop policy if exists treneri_select on public.treneri;
+create policy treneri_select on public.treneri for select to authenticated using (true);
+drop policy if exists treneri_insert on public.treneri;
+create policy treneri_insert on public.treneri for insert to authenticated with check (user_id = auth.uid() and not schvalene);
+drop policy if exists treneri_spravca on public.treneri;
+create policy treneri_spravca on public.treneri for all to authenticated using (public.je_spravca()) with check (public.je_spravca());
+-- info o kluboch: číta každý prihlásený, píše schválený tréner alebo správca
+drop policy if exists kluby_select on public.kluby_info;
+create policy kluby_select on public.kluby_info for select to authenticated using (true);
+drop policy if exists kluby_write on public.kluby_info;
+create policy kluby_write on public.kluby_info for all to authenticated using (public.je_spravca() or exists (select 1 from public.treneri where user_id = auth.uid() and schvalene)) with check (public.je_spravca() or exists (select 1 from public.treneri where user_id = auth.uid() and schvalene));
 -- maily_log: len služobný kľúč odosielacej funkcie (žiadna politika = rodič nevidí nič)
 
 -- ---------- fotky rodičov (Storage) ----------
@@ -186,6 +225,6 @@ create policy fotky_delete on storage.objects for delete to authenticated using 
 -- (rozšírenia pg_cron a pg_net zapnúť v Database > Extensions; <PROJEKT> a <CRON_TAJOMSTVO> doplniť)
 -- každú hodinu 6:00 – 10:00 UTC (7 – 11 h v zime); funkcia sama zistí, či je dnes 10. (pripomienka) alebo 15. (deň splatnosti),
 -- čo už odišlo, druhýkrát nepošle (maily_log) a čo zlyhalo, skúsi o hodinu znova
--- select cron.schedule('clenske-pripomienky', '0 6-10 * * *', $
+-- select cron.schedule('clenske-pripomienky', '0 6-10 * * *', $$
 --   select net.http_post(url := 'https://<PROJEKT>.supabase.co/functions/v1/clenske-pripomienky',
 --     headers := jsonb_build_object('Authorization', 'Bearer <CRON_TAJOMSTVO>', 'Content-Type', 'application/json'), body := '{}'::jsonb) $$);

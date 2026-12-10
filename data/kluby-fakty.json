@@ -1,0 +1,16 @@
+{
+  "_pozn": "Zaujímavosti o kluboch súperov pre Výjazdy v kanáli rodičov (kľúč = id klubu na Sportnete, data/stadiony.json „kluby“). Len všeobecne známe, overiteľné fakty. Kde fakt nie je, aplikácia ukáže údaje zo Sportnetu (družstvá, zväz, tabuľka, vzájomné zápasy) a tréner alebo správca môže zaujímavosť doplniť v kanáli.",
+  "kluby": {
+    "as-trencin.futbalnet.sk": "AS Trenčín sa stal majstrom Slovenska v sezónach 2014/15 a 2015/16 a v oboch rokoch vyhral aj Slovenský pohár.",
+    "issf_club_11687": "Inter Bratislava bol majstrom Slovenska v sezónach 1999/2000 a 2000/01.",
+    "fk-dac-1904-dunajska-streda.futbalnet.sk": "DAC hrá na jednom z najmodernejších štadiónov na Slovensku a v roku 1987 vyhral Československý pohár.",
+    "fc-vion-zlate-moravce.futbalnet.sk": "ViOn Zlaté Moravce vyhral v roku 2007 Slovenský pohár.",
+    "spartak-myjava.futbalnet.sk": "Spartak Myjava hral v rokoch 2012 – 2017 najvyššiu slovenskú súťaž.",
+    "fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk": "Pohronie hralo v rokoch 2019 – 2022 najvyššiu slovenskú súťaž.",
+    "issf_club_12264": "FK Senica dlhé roky hrala najvyššiu slovenskú súťaž.",
+    "issf_club_12860": "Spartak Dubnica nad Váhom hral viac sezón najvyššiu slovenskú súťaž.",
+    "skf-sered.futbalnet.sk": "ŠKF Sereď hral niekoľko sezón najvyššiu slovenskú súťaž.",
+    "issf_club_13503": "FC Nitra patrí medzi najstaršie futbalové kluby na Slovensku, založený bol v roku 1909.",
+    "msk-puchov.futbalnet.sk": "MŠK Púchov hral začiatkom 2000-tych rokov najvyššiu slovenskú súťaž."
+  }
+}
