@@ -222,7 +222,8 @@ function viewLogin() {
 </div></main>`;
 }
 function kidFields(k, i, n) {
-  const opts = D.teams.map((t) => `<option value="${t.slug}"${k.team === t.slug ? ' selected' : ''}>${esc(tLong(t.slug))}</option>`).join('');
+  // kanál je pre rodičov mládeže – A-mužstvo (dospelí) sa ako kategória dieťaťa nevyberá; staršie uložené ostane vybraté
+  const opts = D.teams.filter((t) => t.slug !== 'a-muzstvo' || k.team === t.slug).map((t) => `<option value="${t.slug}"${k.team === t.slug ? ' selected' : ''}>${esc(tLong(t.slug))}</option>`).join('');
   return `<div class="child" data-kid="${i}">
   ${n > 1 ? `<button class="icon-btn" type="button" data-act="kid-del" data-i="${i}" aria-label="Odobrať dieťa ${i + 1}">${ic('x')}</button>` : ''}
   <label class="field"><span>Meno a priezvisko dieťaťa</span><input class="input" name="kid-name-${i}" autocomplete="off" required value="${esc(k.name)}" placeholder="napr. Tomáš Novák"></label>
