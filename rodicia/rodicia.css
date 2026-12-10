@@ -292,7 +292,7 @@ a.tag { min-height: 30px; padding: 0 10px; color: var(--ink); text-decoration: n
 .plan { position: relative; margin: 0 -16px 16px; background: #dfe3d6; overflow: hidden; }
 @media (min-width: 600px) { .plan { margin: 0 0 16px; border-radius: var(--r); box-shadow: var(--shadow); } }
 .plan svg { width: 100%; height: auto; touch-action: manipulation; }
-.plan-cap { position: absolute; right: 10px; bottom: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .85); color: var(--muted); font-size: 12.5px; font-weight: 600; pointer-events: none; }
+.plan-cap { position: absolute; left: 10px; bottom: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .85); color: var(--muted); font-size: 12.5px; font-weight: 600; pointer-events: none; }
 .pitch { cursor: pointer; }
 .pitch .pitch-bg { transition: filter .15s; }
 @media (hover: hover) { .pitch:hover .pitch-bg { filter: brightness(1.08); } }
@@ -718,3 +718,4 @@ form:has(#role-trener:checked) .kids-opt, form:has(#role-spravca:checked) .kids-
 .list li .btn { flex: none; }
 .pitch-ed { padding-top: 10px; border-top: 1px solid var(--line-2); }
 .list a.li > svg { width: 20px; height: 20px; flex: none; color: var(--muted); }
+.plan svg { max-height: 76vh; margin: 0 auto; }
