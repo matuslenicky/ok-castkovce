@@ -87,7 +87,7 @@ const me = () => ({ name: S.user.name, photo: S.user.photo || null, email: S.use
 const ground = (id) => (id && D.grounds[id]) || null;
 const teamMatches = (slug) => D.matches.filter((m) => m.team === slug).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
 const nextMatch = (slug) => teamMatches(slug).find((m) => m.date >= TODAY && !m.played);
-const ourScore = (m) => { if (!m.score) return null; const [h, a] = m.score.split(':').map(Number); const o = m.home ? h : a, t = m.home ? a : h; return { o, t, r: o > t ? 'w' : o < t ? 'l' : 'd' }; };
+const ourScore = (m) => { if (!m.score || /pripravka/.test(m.team)) return null; const [h, a] = m.score.split(':').map(Number); const o = m.home ? h : a, t = m.home ? a : h; return { o, t, r: o > t ? 'w' : o < t ? 'l' : 'd' }; };
 // kedy vyraziť: výkop – čas jazdy – hodina na príchod, prezlečenie a rozcvičku; zaokrúhlené nadol na 5 minút
 const leaveAt = (m, g) => (m?.time && g?.min ? fromMin(Math.floor((toMin(m.time) - g.min - 60) / 5) * 5) : null);
 const navUrl = (g) => (g?.geo ? `https://www.google.com/maps/dir/?api=1&destination=${g.geo[1]},${g.geo[0]}` : null);
@@ -258,16 +258,18 @@ function viewSetup() {
 
 // ---- rozloženie ----
 const NAV = [['#/', 'Prehľad', 'home', '/'], ['#/kanal', 'Kanál', 'chat', 'kanal'], ['#/harmonogram', 'Harmonogram', 'cal', 'harmonogram'], ['#/areal', 'Areál', 'map', 'areal'], ['#/superi', 'Výjazdy', 'route', 'superi']];
+const SECNAME = { '/': 'Prehľad', kanal: 'Kanál', harmonogram: 'Harmonogram', areal: 'Areál', superi: 'Výjazdy', profil: 'Profil', maily: 'Maily' };
 function shell(route, body) {
   const sec = route.split('/')[1] || '/';
   const cur = (k) => (k === sec || (k === '/' && sec === '/') ? ' aria-current="page"' : '');
   return `<div class="shell">
 <header class="top"><div class="top-in">
   <a class="brand" href="#/"><img src="${esc(D.club.crest)}" alt="" width="38" height="38"><span><b>OK Častkovce</b><small>Kanál pre rodičov</small></span></a>
+  <span class="crumb" aria-hidden="true">${esc(SECNAME[sec] || '')}<b>${esc(tShort(curTeam()))}</b></span>
   <span class="sp"></span>
   <a class="me" href="#/profil" aria-label="Môj profil – ${esc(S.user.name)}"${sec === 'profil' ? ' aria-current="page"' : ''}>${avatar(S.user)}</a>
 </div></header>
-<nav class="side" aria-label="Kanál pre rodičov">${NAV.map(([h, l, i, k]) => `<a href="${h}"${cur(k)}>${ic(i)}${l}</a>`).join('')}<a href="#/profil"${cur('profil')}>${ic('users')}Profil a členské</a>
+<nav class="side" aria-label="Kanál pre rodičov">${NAV.map(([h, l, i, k]) => `<a href="${h}"${cur(k)}>${ic(i)}${l}</a>`).join('')}<a href="#/profil"${cur('profil')}>${ic('users')}Profil</a>
   <p class="side-note">Údaje zo Sportnetu: ${D.updated ? fmtDY(D.updated.slice(0, 10)) : '—'}</p></nav>
 <main class="main" id="main">${body}</main>
 <nav class="tabs" aria-label="Kanál pre rodičov">${NAV.map(([h, l, i, k]) => `<a class="tab" href="${h}"${cur(k)}>${ic(i)}<span>${l}</span></a>`).join('')}</nav>
@@ -292,20 +294,45 @@ function viewHome() {
     <dl class="facts">${m.home
       ? `<div><dt>Výkop</dt><dd>${esc(m.time || '—')}</dd></div>${m.pitch ? `<div><dt>Ihrisko</dt><dd>${pitch(m.pitch).cislo} · ${esc(pitch(m.pitch).nazov.split(' ')[0])}</dd></div>` : `<div><dt>Kolo</dt><dd>${esc(m.round || '—')}</dd></div>`}<div><dt>Kde</dt><dd>doma</dd></div>`
       : `<div><dt>Výkop</dt><dd>${esc(m.time || '—')}</dd></div><div><dt>Cesta</dt><dd>${g ? `${km(g.km)} km` : '—'}</dd></div><div><dt>Vyraziť</dt><dd>${leave || '—'}</dd></div>`}</dl>
-    <div class="card-actions">${m.home ? `<a class="btn btn--light btn--sm" href="#/areal?d=${m.date}">${ic('map')}V areáli</a>` : `${g ? `<a class="btn btn--light btn--sm" href="#/superi/${encodeURIComponent(m.ground)}?t=${k.team}">${ic('route')}Balík štadióna</a>` : ''}${navUrl(g) ? `<a class="btn btn--ghost btn--sm" style="color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3)" href="${navUrl(g)}" target="_blank" rel="noopener">${ic('nav')}Navigovať</a>` : ''}`}</div>
+    <div class="card-actions">${m.home ? `<a class="btn btn--sm" href="#/areal?d=${m.date}">${ic('map')}V areáli</a>` : `${g ? `<a class="btn btn--sm" href="#/superi/${encodeURIComponent(m.ground)}?t=${k.team}">${ic('route')}Výjazd na mape</a>` : ''}${navUrl(g) ? `<a class="btn btn--ghost btn--sm" href="${navUrl(g)}" target="_blank" rel="noopener">${ic('nav')}Navigovať</a>` : ''}`}</div>
   </section>`;
   }
   const week = events({ teams: [k.team], from: TODAY, to: addDays(TODAY, 7) }).slice(0, 4);
   const posts = S.posts.filter((p) => p.team === k.team).slice(-2).reverse();
   return `<div class="greet"><p class="kicker">${esc(fmtDL(TODAY))}</p><h1 class="disp" tabindex="-1">Ahoj, ${esc(S.user.name.split(' ')[0])}</h1></div>
 ${ks.length > 1 ? `<div class="chips" role="group" aria-label="Dieťa">${ks.map((x, i) => `<button class="chip" type="button" data-act="kid" data-i="${i}" aria-pressed="${x.id === k.id}">${esc(x.name.split(' ')[0])} · ${esc(tShort(x.team))}</button>`).join('')}</div>` : ''}
+<div class="dash"><div>
 ${matchCard}
-${feeCard(k, { compact: true })}
-<section class="card" aria-labelledby="wk"><div class="card-head"><h2 class="h3" id="wk">Najbližších 7 dní</h2><a class="link" href="#/harmonogram">Harmonogram</a></div>
+${calendarCard(k.team)}
+</div><div>
+<section class="card" aria-labelledby="wk"><div class="card-head"><h2 class="h3" id="wk">Najbližších 7 dní <span class="count">${week.length}</span></h2><a class="link" href="#/harmonogram">Harmonogram</a></div>
   ${week.length ? week.map((e) => evRow(e, { showDate: true })).join('') : '<p class="muted" style="margin:0">Nič naplánované. Tréner alebo rodičia to doplnia v harmonograme.</p>'}</section>
 <section class="card" aria-labelledby="ch"><div class="card-head"><h2 class="h3" id="ch">Kanál ${esc(tShort(k.team))}</h2><a class="link" href="#/kanal">Otvoriť</a></div>
-  ${posts.map((p) => `<div style="display:flex;gap:10px;margin-top:10px">${p.by?.club ? `<span class="av av--club av--sm"><img src="${esc(D.club.crest)}" alt=""></span>` : avatar(p.by, 'av--sm')}<p style="margin:0;font-size:15px"><b>${esc(p.by?.name)}</b> <span class="muted small">${ago(p.ts)}</span><br>${esc(p.text.length > 140 ? p.text.slice(0, 140) + '…' : p.text)}</p></div>`).join('')}</section>`;
+  ${posts.map((p) => `<div style="display:flex;gap:10px;margin-top:10px">${p.by?.club ? `<span class="av av--club av--sm"><img src="${esc(D.club.crest)}" alt=""></span>` : avatar(p.by, 'av--sm')}<p style="margin:0;font-size:15px"><b>${esc(p.by?.name)}</b> <span class="muted small">${ago(p.ts)}</span><br>${esc(p.text.length > 140 ? p.text.slice(0, 140) + '…' : p.text)}</p></div>`).join('')}</section>
+${feeCard(k, { compact: true })}
+</div></div>`;
 }
+// kalendár mesiaca na Prehľade: dnes = tmavomodrý štvorec, zápas = červená bodka, harmonogram = sivá; klik → týždeň v harmonograme
+function calendarCard(slug) {
+  const base = dt(TODAY); base.setDate(1); base.setMonth(base.getMonth() + (UI.cal || 0));
+  const y = base.getFullYear(), mo = base.getMonth();
+  const first = iso(new Date(y, mo, 1)), start = monday(first);
+  const last = iso(new Date(y, mo + 1, 0));
+  const end = addDays(monday(last), 6);
+  const mDays = new Set(D.matches.filter((m) => m.team === slug && m.date >= start && m.date <= end).map((m) => m.date));
+  const eDays = new Set(S.entries.filter((e) => e.team === slug && e.date >= start && e.date <= end).map((e) => e.date));
+  const cells = [];
+  for (let d = start; d <= end; d = addDays(d, 1)) {
+    const out = dt(d).getMonth() !== mo, m = mDays.has(d), e = eDays.has(d);
+    const what = [m && 'zápas', e && 'harmonogram'].filter(Boolean).join(' a ');
+    cells.push(`<button class="cal-d${out ? ' out' : ''}${d === TODAY ? ' today' : ''}${m ? ' m' : ''}${e ? ' e' : ''}" type="button" data-act="week-of" data-d="${d}" data-t="${slug}" aria-label="${fmtDL(d)}${what ? ' – ' + what : ''}"${d === TODAY ? ' aria-current="date"' : ''}>${dt(d).getDate()}<i></i></button>`);
+  }
+  return `<section class="card" aria-labelledby="cal-h"><div class="cal-head"><h2 class="h3" id="cal-h">${MES[mo][0].toUpperCase() + MES[mo].slice(1)} ${y}</h2>
+  <span><button class="icon-btn" type="button" data-act="cal" data-d="-1" aria-label="Predchádzajúci mesiac">${ic('left')}</button><button class="icon-btn" type="button" data-act="cal" data-d="1" aria-label="Ďalší mesiac">${ic('right')}</button></span></div>
+  <div class="cal" role="group" aria-label="Kalendár ${esc(tShort(slug))}">${['Po', 'Ut', 'St', 'Št', 'Pi', 'So', 'Ne'].map((x) => `<span class="cal-dow" aria-hidden="true">${x}</span>`).join('')}${cells.join('')}</div>
+  <p class="cal-legend"><span>zápas</span><span>harmonogram</span></p></section>`;
+}
+
 
 // ---- Kanál ----
 function viewChannel() {
@@ -562,17 +589,18 @@ ${g ? `<section class="card"><p class="kicker">O mieste · ${esc(g.obec)}</p>
 }
 
 // mapa: jeden trvalý prvok, ktorý sa po každom prekreslení vloží späť (MapLibre sa neštartuje znova)
-let MAP = null, mapEl = null, mapInit = null, ROUTES = null, mapState = '';
+let MAP = null, mapEl = null, mapInit = null, ROUTES = null, mapState = '', mapTeam = null;
 async function mountMap(t, key) {
   const slot = app.querySelector('#map-slot');
   if (!slot) return;
   if (!mapEl) { mapEl = document.createElement('div'); mapEl.className = 'map-gl'; mapEl.setAttribute('role', 'region'); mapEl.setAttribute('aria-label', '3D mapa výjazdov'); }
   slot.replaceWith(mapEl);
+  mapTeam = t;
   try {
     if (!mapInit) mapInit = (async () => {
       ROUTES = await fetch('trasy.json').then((r) => r.json()).catch(() => ({}));
       const { createMap } = await import('./mapa.js');
-      MAP = await createMap(mapEl, { home: D.club.home || [17.7836, 48.688], crest: D.club.crest, onSelect: (k) => { location.hash = `#/superi/${encodeURIComponent(k)}?t=${t}`; } });
+      MAP = await createMap(mapEl, { home: D.club.home || [17.7836, 48.688], crest: D.club.crest, onSelect: (k) => { location.hash = `#/superi/${encodeURIComponent(k)}?t=${mapTeam}`; } });
     })();
     await mapInit;
   } catch {
@@ -787,7 +815,7 @@ document.addEventListener('click', async (e) => {
   if (a === 'kid-del') { const f = el.closest('form'); UI.draftKids = readKids(f); UI.draftKids.splice(Number(el.dataset.i), 1); rerenderKids(f); return; }
   if (a === 'photo-del') { UI.photo = null; replaceProfileForm(el.closest('form')); return; }
   if (a === 'kid') { S.kid = Number(el.dataset.i); UI.team = null; save(); return render(); }
-  if (a === 'team') { UI.team = el.dataset.t; return render(); }
+  if (a === 'team') { UI.team = el.dataset.t; if (route().path.startsWith('/superi')) { location.hash = '#/superi?t=' + el.dataset.t; return; } return render(); }
   if (a === 'week') { UI.week += Number(el.dataset.d); return render(); }
   if (a === 'date') { UI.date = el.dataset.d; history.replaceState(null, '', '#/areal?d=' + el.dataset.d); render(); app.querySelector(`.date[data-d="${el.dataset.d}"]`)?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: reduced.matches ? 'auto' : 'smooth' }); return; }
   if (a === 'pitch') return openPitch(el.dataset.id);
@@ -796,6 +824,7 @@ document.addEventListener('click', async (e) => {
   if (a === 'entry-del') { S.entries = S.entries.filter((z) => z.id !== el.dataset.id); save(); closeSheet(); toast('Udalosť odstránená'); return render(); }
   if (a === 'copy') { try { await navigator.clipboard.writeText(el.dataset.v); toast('Skopírované'); } catch { toast(el.dataset.v); } return; }
   if (a === 'pay' || a === 'unpay') { if (a === 'pay') S.paid[el.dataset.k] = Date.now(); else delete S.paid[el.dataset.k]; save(); toast(a === 'pay' ? 'Označené ako zaplatené – v ostrej verzii to potvrdí klub podľa výpisu' : 'Označenie zrušené'); return render(); }
+  if (a === 'cal') { UI.cal = (UI.cal || 0) + Number(el.dataset.d); return render(); }
   if (a === 'week-of') { UI.team = el.dataset.t; UI.week = Math.round((dt(monday(el.dataset.d)) - dt(monday(TODAY))) / (7 * 864e5)); location.hash = '#/harmonogram'; return; }
   if (a === 'share-pack') {
     const x = packs(el.dataset.t).find((p) => p.key === el.dataset.key); if (!x) return;
@@ -819,7 +848,7 @@ document.addEventListener('change', async (e) => {
   const act = el.dataset.actChange;
   if (act === 'date-any' && el.value) { UI.date = el.value; history.replaceState(null, '', '#/areal?d=' + el.value); return render(); }
   if (act === 'sort') { UI.sort = el.value; return render(); }
-  if (act === 'team-other' && el.value) { UI.team = el.value; return render(); }
+  if (act === 'team-other' && el.value) { UI.team = el.value; if (route().path.startsWith('/superi')) { location.hash = '#/superi?t=' + el.value; return; } return render(); }
   if (act === 'notif') { S.user.notif = { ...(S.user.notif || {}), [el.dataset.k]: el.checked }; save(); toast(el.checked ? 'Zapnuté' : 'Vypnuté'); }
 });
 document.addEventListener('submit', (e) => {

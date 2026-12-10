@@ -4,7 +4,7 @@
 // (© GKÚ Bratislava, NLC, CC BY 4.0). Kameru môže používateľ kedykoľvek chytiť – let sa preruší (MapLibre to robí sám).
 let ml = null;
 const STYLE = 'https://tiles.openfreemap.org/styles/positron';
-const ORTO = 'https://zbgisws.skgeodesy.sk/zbgis_ortofoto_wms/service.svc/get?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=1&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=256&HEIGHT=256&FORMAT=image/jpeg';
+const ORTO = 'https://zbgisws.skgeodesy.sk/zbgis_ortofoto_wms/service.svc/get?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=1&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=512&HEIGHT=512&FORMAT=image/jpeg';
 const DEM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
 const COLORS = { next: '#d2231a', future: '#262b74', past: '#8a8d94' };
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -23,6 +23,8 @@ export async function createMap(el, { home, crest, onSelect }) {
   if (!webgl()) throw new Error('webgl');
   cssOnce();
   ml = ml || (await import('./vendor/maplibre-gl.mjs'));
+  // server ortofota ZBGIS odmieta veľa súbežných požiadaviek (HTTP/2 chyba) – menej naraz
+  ml.setMaxParallelImageRequests?.(8);
   const touch = matchMedia('(pointer: coarse)').matches;
   const map = new ml.Map({
     container: el, style: STYLE, center: [18.9, 48.55], zoom: 6.4, pitch: 50, bearing: -12, maxPitch: 75,
@@ -36,6 +38,8 @@ export async function createMap(el, { home, crest, onSelect }) {
     },
   });
   map.addControl(new ml.NavigationControl({ visualizePitch: true }), 'top-right');
+  // dlaždica ortofota občas zlyhá na strane servera – načíta sa pri ďalšom pohybe mapy, nie je to chyba stránky
+  map.on('error', (e) => { if (e?.sourceId === 'orto' || /zbgisws.skgeodesy.sk/.test(e?.error?.url || e?.error?.message || '')) return; console.error(e?.error || e); });
 
   let markers = [], flight = 0, ready = false, selected = null;
   const loaded = new Promise((ok) => map.on('load', ok));
@@ -55,7 +59,7 @@ export async function createMap(el, { home, crest, onSelect }) {
     map.addSource('dem-hs', { type: 'raster-dem', tiles: [DEM], encoding: 'terrarium', tileSize: 256, maxzoom: 14 });
     map.addLayer({ id: 'tienovanie', type: 'hillshade', source: 'dem-hs', paint: { 'hillshade-exaggeration': 0.7, 'hillshade-shadow-color': '#3e4350', 'hillshade-highlight-color': '#ffffff', 'hillshade-accent-color': '#8a8d94' } }, firstSymbol);
     map.setTerrain({ source: 'dem', exaggeration: 1.8 });
-    map.addSource('orto', { type: 'raster', tiles: [ORTO], tileSize: 256, minzoom: 11, maxzoom: 19, attribution: 'Ortofoto © <a href="https://www.geoportal.sk/sk/zbgis/ortofotomozaika/" target="_blank" rel="noopener">GKÚ Bratislava, NLC</a> (CC BY 4.0)' });
+    map.addSource('orto', { type: 'raster', tiles: [ORTO], tileSize: 512, minzoom: 11, maxzoom: 19, attribution: 'Ortofoto © <a href="https://www.geoportal.sk/sk/zbgis/ortofotomozaika/" target="_blank" rel="noopener">GKÚ Bratislava, NLC</a> (CC BY 4.0)' });
     map.addLayer({ id: 'orto', type: 'raster', source: 'orto', minzoom: 12.5, paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 12.5, 0, 14.5, 1], 'raster-fade-duration': 200 } }, firstSymbol);
     map.addSource('trasy', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     map.addLayer({ id: 'trasy-obrys', type: 'line', source: 'trasy', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 4, 12, 9], 'line-opacity': ['case', ['get', 'dim'], 0.35, 0.95] } }, firstSymbol);
