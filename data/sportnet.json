@@ -1,7 +1,7 @@
 {
  "source": "Sportnet / Futbalnet",
  "season": "2026/2027",
- "updated": "2026-11-17T15:32:51.200Z",
+ "updated": "2026-12-10T12:35:06.273Z",
  "teams": {
   "a-muzstvo": "6a293936225470a9be3bbc40",
   "u19-starsi-dorast": "6a2e66f8e4bf121524404b4d",
@@ -6709,12 +6709,57 @@
    "competition": "II. LSD - U19",
    "part": "II. liga starší dorast - Západ",
    "round": "15",
-   "played": false,
-   "score": null,
-   "goals": [],
-   "cards": [],
-   "venue": "",
-   "url": "https://sportnet.sme.sk/futbalnet/z/6a42e947e5a4847e6256f6e0/"
+   "played": true,
+   "score": "1:3",
+   "goals": [
+    {
+     "min": "27",
+     "player": "Filip Csermák",
+     "side": "opp",
+     "kind": "goal"
+    },
+    {
+     "min": "30",
+     "player": "Dániel Katona",
+     "side": "opp",
+     "kind": "goal"
+    },
+    {
+     "min": "56",
+     "player": "Adam Hajnala",
+     "side": "opp",
+     "kind": "own"
+    },
+    {
+     "min": "85",
+     "player": "Kristóf Lukáč",
+     "side": "opp",
+     "kind": "goal"
+    }
+   ],
+   "cards": [
+    {
+     "min": "42",
+     "player": "Daniel Páleník",
+     "side": "our",
+     "kind": "yellow"
+    },
+    {
+     "min": "74",
+     "player": "Áron Kovács",
+     "side": "opp",
+     "kind": "yellow"
+    },
+    {
+     "min": "88",
+     "player": "Áron Kovács",
+     "side": "opp",
+     "kind": "yellow-red"
+    }
+   ],
+   "venue": "Futbalový štadión Častkovce - UT",
+   "url": "https://sportnet.sme.sk/futbalnet/z/1/zapas/929722",
+   "detail": true
   },
   {
    "id": "6a441467e5a4847e623bc164",
@@ -6726,12 +6771,57 @@
    "competition": "II. LMD - U17",
    "part": "II. liga mladší dorast - Západ",
    "round": "15",
-   "played": false,
-   "score": null,
-   "goals": [],
-   "cards": [],
-   "venue": "",
-   "url": "https://sportnet.sme.sk/futbalnet/z/6a441467e5a4847e623bc164/"
+   "played": true,
+   "score": "2:1",
+   "goals": [
+    {
+     "min": "37",
+     "player": "Filip Chalupka",
+     "side": "our",
+     "kind": "penalty"
+    },
+    {
+     "min": "72",
+     "player": "Benedek Süll",
+     "side": "opp",
+     "kind": "goal"
+    },
+    {
+     "min": "77",
+     "player": "Marek Janega",
+     "side": "our",
+     "kind": "goal"
+    }
+   ],
+   "cards": [
+    {
+     "min": "33",
+     "player": "Viktor Vicena",
+     "side": "opp",
+     "kind": "yellow"
+    },
+    {
+     "min": "48",
+     "player": "Tobias Škrabák",
+     "side": "our",
+     "kind": "yellow"
+    },
+    {
+     "min": "51",
+     "player": "Tomáš Somogyi",
+     "side": "opp",
+     "kind": "yellow"
+    },
+    {
+     "min": "80",
+     "player": "Filip Chalupka",
+     "side": "our",
+     "kind": "yellow"
+    }
+   ],
+   "venue": "Futbalový štadión Častkovce - UT",
+   "url": "https://sportnet.sme.sk/futbalnet/z/1/zapas/930856",
+   "detail": true
   },
   {
    "id": "6a4f44e9d14e91f303354768",
