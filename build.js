@@ -963,6 +963,80 @@ function writeAdminDemo() {
   fs.writeFileSync(path.join(OUT, 'admin', 'demo.json'), JSON.stringify(demo));
 }
 
+// ---- kanál pre rodičov (dist/rodicia/): dáta pre src/rodicia/rodicia.js -----------------------
+// zápasy zo Sportnetu + ihriská súperov (data/stadiony.json, scripts/stadiony.mjs) + zaujímavosti (data/mesta.json)
+// + 5 ihrísk areálu (data/ihriska.json) + členské (data/rodicia.json); maily = šablóny src/rodicia/maily/ a ich vyplnené ukážky
+function writeParents() {
+  const sn = rd('sportnet.json', { matches: [] });
+  const st = rd('stadiony.json', { zapasy: {}, ihriska: {}, kluby: {} });
+  const mesta = rd('mesta.json', { obce: {} }).obce;
+  const ar = rd('ihriska.json', { ihriska: [] });
+  const cfg = rd('rodicia.json', { clenske: {} });
+  const R = '../';
+  const crestOf = (kid) => {
+    if (!kid) return null;
+    const f = kid.replace('.futbalnet.sk', '').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-|-$/g, '');
+    return fs.existsSync(path.join(SRC, 'img', 'kluby', f + '.webp')) ? `${R}img/kluby/${f}.webp` : null;
+  };
+  const venueToPitch = {};
+  for (const p of ar.ihriska) for (const v of p.sportnet || []) venueToPitch[v] = p.id;
+  const matchesOut = sn.matches.map((m) => {
+    const z = st.zapasy[m.id] || {};
+    return {
+      id: m.id, team: m.team, date: m.date, time: m.time, home: m.home, opp: m.opponent, comp: m.competition || '', round: m.round || '',
+      score: m.score || null, played: !!m.played, url: m.url || '',
+      pitch: m.home ? venueToPitch[m.venue || z.doma] || null : undefined,
+      ground: m.home ? undefined : z.ihrisko || null, crest: crestOf(z.klub), club: z.klub || null,
+    };
+  });
+  // erb súpera aj pre domáce zápasy (rovnaký názov súpera = rovnaký klub)
+  const crestByOpp = {};
+  for (const m of matchesOut) if (m.crest) crestByOpp[m.opp] = m.crest;
+  for (const m of matchesOut) if (!m.crest && crestByOpp[m.opp]) m.crest = crestByOpp[m.opp];
+  const grounds = {};
+  for (const [id, g] of Object.entries(st.ihriska)) {
+    const f = mesta[g.obec] || {};
+    grounds[id] = { ...g, kapacita: g.kapacita && g.kapacita < 15000 ? g.kapacita : null, fakt: f.fakt || '', tip: f.tip || '' };
+  }
+  const data = {
+    updated: sn.updated || null, season: sn.season || '',
+    club: { name: 'OK Častkovce', email: info.email, crest: `${R}img/logo.svg`, home: st.domov || null },
+    teams: teams.map((t) => ({ slug: t.slug, short: t.short, sub: t.sub || '', photo: hasPic('tim-' + t.slug) ? `${R}foto/tim-${t.slug}-${foto.obrazky['tim-' + t.slug].widths[0]}.webp` : null })),
+    matches: matchesOut, grounds, areal: ar, fees: cfg.clenske || {},
+    mails: [
+      { id: 'clenske-pripomienka', title: '5 dní pred splatnosťou', when: `${(cfg.clenske?.denSplatnosti || 15) - (cfg.clenske?.pripomienkaDniVopred || 5)}. v mesiaci ráno`, subject: 'Členské za {mesiac} – splatné {splatnost}' },
+      { id: 'clenske-splatnost', title: 'V deň splatnosti', when: `${cfg.clenske?.denSplatnosti || 15}. v mesiaci ráno, len ak platba ešte nie je potvrdená`, subject: 'Dnes je splatné členské za {mesiac}' },
+      { id: 'prihlasenie', title: 'Prihlásenie bez hesla', when: 'keď rodič zadá svoj e-mail', subject: 'Prihlásenie do kanála rodičov OK Častkovce' },
+    ],
+  };
+  const dir = path.join(OUT, 'rodicia');
+  fs.writeFileSync(path.join(dir, 'data.json'), JSON.stringify(data));
+  // vyplnené ukážky mailov (vymyslený rodič a dieťa; IBAN a suma, kým ich klub nedodá, ako zvýraznený zástupný text)
+  const ph = (t) => `<span style="background:#fdf3dc;color:#9a6400;border-radius:4px;padding:0 4px;">${t}</span>`;
+  const c = cfg.clenske || {};
+  const now = new Date(), y = now.getFullYear(), mo = now.getMonth();
+  const due = new Date(y, mo, c.denSplatnosti || 15);
+  const MES_G = ['január', 'február', 'marec', 'apríl', 'máj', 'jún', 'júl', 'august', 'september', 'október', 'november', 'december'];
+  const DEN = ['v nedeľu', 'v pondelok', 'v utorok', 'v stredu', 'vo štvrtok', 'v piatok', 'v sobotu'];
+  const sample = {
+    meno: 'Jana', dieta: 'Tomáš Ukážkový', kategoria: 'U11 – prípravka', mesiac: `${MES_G[mo]} ${y}`,
+    splatnost: `${due.getDate()}. ${mo + 1}. ${y}`, den: DEN[due.getDay()],
+    suma: c.sumy?.['u11-pripravka'] != null ? `${c.sumy['u11-pripravka']} €` : ph('suma podľa kategórie'),
+    iban: c.iban || ph('IBAN doplní klub'), prijemca: c.prijemca || 'Obecný klub Častkovce',
+    vs: `${String(y).slice(2)}${String(mo + 1).padStart(2, '0')}0042`,
+    sprava: (c.sprava || 'Clenske {dieta} {mesiac}').replace('{dieta}', 'Tomas Ukazkovy').replace('{mesiac}', `${String(mo + 1).padStart(2, '0')}/${y}`),
+    erb: `${R}${R}img/erb-mail.png`, kanal: '../', nastavenia: '../#/profil', email_klubu: info.email, email: 'jana@example.com', odkaz: '../',
+  };
+  fs.mkdirSync(path.join(dir, 'maily'), { recursive: true });
+  for (const m of data.mails) {
+    const tpl = fs.readFileSync(path.join(SRC, 'rodicia', 'maily', m.id + '.html'), 'utf8');
+    const RAW = new Set(['erb', 'kanal', 'nastavenia', 'odkaz']);
+    const escH = (v) => String(v).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
+    const filled = tpl.replace(/\{\{(\w+)\}\}/g, (_, k) => (k in sample ? (RAW.has(k) || String(sample[k]).startsWith('<span') ? sample[k] : escH(sample[k])) : _));
+    fs.writeFileSync(path.join(dir, 'maily', 'ukazka-' + m.id + '.html'), filled);
+  }
+}
+
 // ---- zápis -------------------------------------------------------------------------------------
 fs.rmSync(OUT, { recursive: true, force: true });
 const copy = (from, to) => { if (fs.existsSync(from)) fs.cpSync(from, to, { recursive: true }); };
@@ -970,6 +1044,7 @@ copy(path.join(SRC, 'img'), path.join(OUT, 'img'));
 copy(path.join(SRC, 'fonts'), path.join(OUT, 'fonts'));
 copy(path.join(SRC, 'js'), path.join(OUT, 'js'));
 if (config.adminDemo !== false) { copy(path.join(SRC, 'admin'), path.join(OUT, 'admin')); writeAdminDemo(); }
+if (config.rodicia !== false) { copy(path.join(SRC, 'rodicia'), path.join(OUT, 'rodicia')); writeParents(); }
 copy(path.join(ROOT, 'media', 'foto-web'), path.join(OUT, 'foto'));
 if (G.mode === 'local') copy(path.join(ROOT, 'media', 'galerie-web'), path.join(OUT, 'galerie'));
 fs.rmSync(path.join(OUT, 'fonts', 'fonts.css'), { force: true });

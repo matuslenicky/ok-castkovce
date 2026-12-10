@@ -1,0 +1,90 @@
+{
+  "_pozn": "5 ihrísk areálu v Častkovciach pre kanál rodičov (Areál). Názvy sú pracovné podľa dronovej fotky stadion-dron – upresniť podľa záberu od Čava. Plán má súradnice 0–1000 × 0–680 (x, y = stred, w, h, rot = otočenie v stupňoch). Keď príde záber z dronu: dať ho do src/img/areal-dron.webp, vyplniť 'podklad' a každému ihrisku 'body' = obrys ako zoznam [x, y] v tých istých súradniciach (plán sa potom kreslí na fotke).",
+  "podklad": null,
+  "ihriska": [
+    {
+      "id": "hlavne",
+      "cislo": 1,
+      "nazov": "Hlavné ihrisko",
+      "povrch": "tráva",
+      "popis": "s tribúnou",
+      "x": 600,
+      "y": 135,
+      "w": 320,
+      "h": 165,
+      "rot": -3,
+      "sportnet": [
+        "Futbalový štadión Častkovce"
+      ]
+    },
+    {
+      "id": "vedlajsie",
+      "cislo": 2,
+      "nazov": "Vedľajšie ihrisko",
+      "popis": "tréningová plocha",
+      "povrch": "tráva",
+      "x": 805,
+      "y": 370,
+      "w": 300,
+      "h": 160,
+      "rot": 12
+    },
+    {
+      "id": "umela",
+      "cislo": 3,
+      "nazov": "Umelá tráva",
+      "povrch": "umelá tráva",
+      "popis": "s osvetlením",
+      "x": 420,
+      "y": 485,
+      "w": 400,
+      "h": 210,
+      "rot": 18,
+      "sportnet": [
+        "Futbalový štadión Častkovce - UT"
+      ]
+    },
+    {
+      "id": "multifunkcne",
+      "cislo": 4,
+      "nazov": "Multifunkčné ihrisko",
+      "povrch": "umelá tráva",
+      "popis": "s mantinelmi",
+      "x": 340,
+      "y": 225,
+      "w": 150,
+      "h": 90,
+      "rot": -8
+    },
+    {
+      "id": "ihrisko5",
+      "cislo": 5,
+      "nazov": "Ihrisko 5",
+      "povrch": "upresní sa",
+      "popis": "upresní záber z dronu",
+      "x": 130,
+      "y": 405,
+      "w": 160,
+      "h": 100,
+      "rot": 15
+    }
+  ],
+  "budovy": [
+    {
+      "nazov": "Hala",
+      "x": 140,
+      "y": 245,
+      "w": 170,
+      "h": 70,
+      "rot": -10
+    },
+    {
+      "nazov": "Šatne",
+      "x": 330,
+      "y": 85,
+      "w": 150,
+      "h": 50,
+      "rot": 0
+    }
+  ]
+}

@@ -1,0 +1,1428 @@
+{
+ "a-muzstvo": {
+  "sutaz": "skupina Západ",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "FC Nitra",
+    "klub": "issf_club_13503",
+    "z": 15,
+    "v": 14,
+    "r": 1,
+    "p": 0,
+    "skore": "55:12",
+    "body": 43
+   },
+   {
+    "poz": 2,
+    "tim": "MŠK Púchov",
+    "klub": "msk-puchov.futbalnet.sk",
+    "z": 15,
+    "v": 8,
+    "r": 5,
+    "p": 2,
+    "skore": "36:10",
+    "body": 29
+   },
+   {
+    "poz": 3,
+    "tim": "OFK Dunajská Lužná",
+    "klub": "ofk-dunajska-luzna.futbalnet.sk",
+    "z": 15,
+    "v": 8,
+    "r": 4,
+    "p": 3,
+    "skore": "19:11",
+    "body": 28
+   },
+   {
+    "poz": 4,
+    "tim": "FK Beluša",
+    "klub": "tj-kovo-belusa.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 6,
+    "p": 3,
+    "skore": "32:24",
+    "body": 24
+   },
+   {
+    "poz": 5,
+    "tim": "FK DAC 1904 Dunajská Streda B",
+    "klub": "fk-dac-1904-dunajska-streda.futbalnet.sk",
+    "z": 15,
+    "v": 7,
+    "r": 3,
+    "p": 5,
+    "skore": "29:21",
+    "body": 24
+   },
+   {
+    "poz": 6,
+    "tim": "FKM Nové Zámky",
+    "klub": "fkm-nove-zamky.futbalnet.sk",
+    "z": 15,
+    "v": 7,
+    "r": 3,
+    "p": 5,
+    "skore": "21:19",
+    "body": 24
+   },
+   {
+    "poz": 7,
+    "tim": "Spartak Myjava",
+    "klub": "spartak-myjava.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 4,
+    "p": 5,
+    "skore": "26:21",
+    "body": 22
+   },
+   {
+    "poz": 8,
+    "tim": "ŠK 1923 Gabčíkovo",
+    "klub": "sk-senec.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 2,
+    "p": 7,
+    "skore": "26:29",
+    "body": 20
+   },
+   {
+    "poz": 9,
+    "tim": "MŠK Senec",
+    "klub": "msk-senec.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 1,
+    "p": 8,
+    "skore": "15:28",
+    "body": 19
+   },
+   {
+    "poz": 10,
+    "tim": "OK Častkovce",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 15,
+    "v": 5,
+    "r": 2,
+    "p": 8,
+    "skore": "25:31",
+    "body": 17
+   },
+   {
+    "poz": 11,
+    "tim": "AS Trenčín B",
+    "klub": "as-trencin.futbalnet.sk",
+    "z": 15,
+    "v": 5,
+    "r": 2,
+    "p": 8,
+    "skore": "27:29",
+    "body": 17
+   },
+   {
+    "poz": 12,
+    "tim": "KFC Komárno futbal B",
+    "klub": "issf_club_12858",
+    "z": 15,
+    "v": 5,
+    "r": 2,
+    "p": 8,
+    "skore": "19:36",
+    "body": 17
+   },
+   {
+    "poz": 13,
+    "tim": "TJ Družstevník Veľké Ludince",
+    "klub": "tj-druzstevnik-velke-ludince.futbalnet.sk",
+    "z": 15,
+    "v": 4,
+    "r": 4,
+    "p": 7,
+    "skore": "23:32",
+    "body": 16
+   },
+   {
+    "poz": 14,
+    "tim": "FC Baník Prievidza",
+    "klub": "fc-banik-hn-prievidza-handlova.futbalnet.sk",
+    "z": 15,
+    "v": 5,
+    "r": 1,
+    "p": 9,
+    "skore": "21:27",
+    "body": 16
+   },
+   {
+    "poz": 15,
+    "tim": "FK Rača Bratislava",
+    "klub": "fk-raca-bratislava.futbalnet.sk",
+    "z": 15,
+    "v": 2,
+    "r": 5,
+    "p": 8,
+    "skore": "17:38",
+    "body": 11
+   },
+   {
+    "poz": 16,
+    "tim": "FK Slovan Duslo Šaľa",
+    "klub": "fk-slovan-duslo-sala.futbalnet.sk",
+    "z": 15,
+    "v": 2,
+    "r": 3,
+    "p": 10,
+    "skore": "10:33",
+    "body": 9
+   }
+  ]
+ },
+ "u19-starsi-dorast": {
+  "sutaz": "II. liga starší dorast - Západ",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "FK Inter Bratislava",
+    "klub": "issf_club_11687",
+    "z": 15,
+    "v": 11,
+    "r": 1,
+    "p": 3,
+    "skore": "41:16",
+    "body": 34
+   },
+   {
+    "poz": 2,
+    "tim": "FC ViOn Zlaté Moravce - Vráble",
+    "klub": "fc-vion-zlate-moravce.futbalnet.sk",
+    "z": 15,
+    "v": 11,
+    "r": 1,
+    "p": 3,
+    "skore": "34:16",
+    "body": 34
+   },
+   {
+    "poz": 3,
+    "tim": "MŠK FOMAT Martin",
+    "klub": "msk-fomat-martin.futbalnet.sk",
+    "z": 15,
+    "v": 9,
+    "r": 3,
+    "p": 3,
+    "skore": "44:20",
+    "body": 30
+   },
+   {
+    "poz": 4,
+    "tim": "FKM Karlova Ves Bratislava",
+    "klub": "fkm-karlova-ves-bratislava.futbalnet.sk",
+    "z": 15,
+    "v": 8,
+    "r": 2,
+    "p": 5,
+    "skore": "41:24",
+    "body": 26
+   },
+   {
+    "poz": 5,
+    "tim": "FK Nitra",
+    "klub": "cermansky-fk-nitra.futbalnet.sk",
+    "z": 15,
+    "v": 8,
+    "r": 2,
+    "p": 5,
+    "skore": "34:23",
+    "body": 26
+   },
+   {
+    "poz": 6,
+    "tim": "FK Spartak Dubnica nad Váhom",
+    "klub": "issf_club_12860",
+    "z": 15,
+    "v": 7,
+    "r": 3,
+    "p": 5,
+    "skore": "29:21",
+    "body": 24
+   },
+   {
+    "poz": 7,
+    "tim": "KFC Komárno futbal",
+    "klub": "issf_club_12858",
+    "z": 15,
+    "v": 7,
+    "r": 1,
+    "p": 7,
+    "skore": "24:35",
+    "body": 22
+   },
+   {
+    "poz": 8,
+    "tim": "MŠK Kysucké Nové Mesto",
+    "klub": "msk-kysucke-nove-mesto.futbalnet.sk",
+    "z": 15,
+    "v": 5,
+    "r": 5,
+    "p": 5,
+    "skore": "29:24",
+    "body": 20
+   },
+   {
+    "poz": 9,
+    "tim": "FC ŠTK 1914 Šamorín",
+    "klub": "fc-stk-1914-samorin.futbalnet.sk",
+    "z": 15,
+    "v": 4,
+    "r": 7,
+    "p": 4,
+    "skore": "25:20",
+    "body": 19
+   },
+   {
+    "poz": 10,
+    "tim": "MŠK Púchov",
+    "klub": "msk-puchov.futbalnet.sk",
+    "z": 15,
+    "v": 5,
+    "r": 3,
+    "p": 7,
+    "skore": "33:35",
+    "body": 18
+   },
+   {
+    "poz": 11,
+    "tim": "OFK Dynamo Malženice",
+    "klub": "issf_club_12850",
+    "z": 15,
+    "v": 4,
+    "r": 6,
+    "p": 5,
+    "skore": "22:18",
+    "body": 18
+   },
+   {
+    "poz": 12,
+    "tim": "PŠC Pezinok",
+    "klub": "psc-pezinok.futbalnet.sk",
+    "z": 15,
+    "v": 4,
+    "r": 5,
+    "p": 6,
+    "skore": "17:34",
+    "body": 17
+   },
+   {
+    "poz": 13,
+    "tim": "MŠK Senec",
+    "klub": "msk-senec.futbalnet.sk",
+    "z": 15,
+    "v": 4,
+    "r": 3,
+    "p": 8,
+    "skore": "22:45",
+    "body": 15
+   },
+   {
+    "poz": 14,
+    "tim": "OK Častkovce",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 15,
+    "v": 4,
+    "r": 2,
+    "p": 9,
+    "skore": "34:45",
+    "body": 14
+   },
+   {
+    "poz": 15,
+    "tim": "FK Lokomotíva Trnava",
+    "klub": "fk-lokomotiva-trnava.futbalnet.sk",
+    "z": 15,
+    "v": 2,
+    "r": 3,
+    "p": 10,
+    "skore": "17:51",
+    "body": 9
+   },
+   {
+    "poz": 16,
+    "tim": "FK POHRONIE Žiar nad Hronom Dolná Ždaňa",
+    "klub": "fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk",
+    "z": 15,
+    "v": 2,
+    "r": 3,
+    "p": 10,
+    "skore": "23:42",
+    "body": 9
+   }
+  ]
+ },
+ "u17-mladsi-dorast": {
+  "sutaz": "II. liga mladší dorast - Západ",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "MŠK FOMAT Martin",
+    "klub": "msk-fomat-martin.futbalnet.sk",
+    "z": 15,
+    "v": 11,
+    "r": 2,
+    "p": 2,
+    "skore": "57:23",
+    "body": 35
+   },
+   {
+    "poz": 2,
+    "tim": "MŠK Púchov",
+    "klub": "msk-puchov.futbalnet.sk",
+    "z": 15,
+    "v": 11,
+    "r": 2,
+    "p": 2,
+    "skore": "32:16",
+    "body": 35
+   },
+   {
+    "poz": 3,
+    "tim": "FC ViOn Zlaté Moravce - Vráble",
+    "klub": "fc-vion-zlate-moravce.futbalnet.sk",
+    "z": 15,
+    "v": 10,
+    "r": 2,
+    "p": 3,
+    "skore": "42:26",
+    "body": 32
+   },
+   {
+    "poz": 4,
+    "tim": "FK Spartak Dubnica nad Váhom",
+    "klub": "issf_club_12860",
+    "z": 15,
+    "v": 9,
+    "r": 4,
+    "p": 2,
+    "skore": "30:18",
+    "body": 31
+   },
+   {
+    "poz": 5,
+    "tim": "FKM Karlova Ves Bratislava",
+    "klub": "fkm-karlova-ves-bratislava.futbalnet.sk",
+    "z": 15,
+    "v": 10,
+    "r": 1,
+    "p": 4,
+    "skore": "49:24",
+    "body": 31
+   },
+   {
+    "poz": 6,
+    "tim": "FC ŠTK 1914 Šamorín",
+    "klub": "fc-stk-1914-samorin.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 5,
+    "p": 4,
+    "skore": "27:22",
+    "body": 23
+   },
+   {
+    "poz": 7,
+    "tim": "KFC Komárno futbal",
+    "klub": "issf_club_12858",
+    "z": 15,
+    "v": 6,
+    "r": 3,
+    "p": 6,
+    "skore": "27:27",
+    "body": 21
+   },
+   {
+    "poz": 8,
+    "tim": "MŠK Kysucké Nové Mesto",
+    "klub": "msk-kysucke-nove-mesto.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 3,
+    "p": 6,
+    "skore": "24:28",
+    "body": 21
+   },
+   {
+    "poz": 9,
+    "tim": "FK Lokomotíva Trnava",
+    "klub": "fk-lokomotiva-trnava.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 3,
+    "p": 6,
+    "skore": "28:23",
+    "body": 21
+   },
+   {
+    "poz": 10,
+    "tim": "FK Nitra",
+    "klub": "cermansky-fk-nitra.futbalnet.sk",
+    "z": 15,
+    "v": 5,
+    "r": 4,
+    "p": 6,
+    "skore": "20:24",
+    "body": 19
+   },
+   {
+    "poz": 11,
+    "tim": "FK Inter Bratislava",
+    "klub": "issf_club_11687",
+    "z": 15,
+    "v": 4,
+    "r": 5,
+    "p": 6,
+    "skore": "36:31",
+    "body": 17
+   },
+   {
+    "poz": 12,
+    "tim": "OK Častkovce",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 15,
+    "v": 3,
+    "r": 4,
+    "p": 8,
+    "skore": "25:38",
+    "body": 13
+   },
+   {
+    "poz": 13,
+    "tim": "FK POHRONIE Žiar nad Hronom Dolná Ždaňa",
+    "klub": "fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk",
+    "z": 15,
+    "v": 3,
+    "r": 3,
+    "p": 9,
+    "skore": "21:30",
+    "body": 12
+   },
+   {
+    "poz": 14,
+    "tim": "OFK Dynamo Malženice",
+    "klub": "issf_club_12850",
+    "z": 15,
+    "v": 3,
+    "r": 3,
+    "p": 9,
+    "skore": "19:44",
+    "body": 12
+   },
+   {
+    "poz": 15,
+    "tim": "PŠC Pezinok",
+    "klub": "psc-pezinok.futbalnet.sk",
+    "z": 15,
+    "v": 3,
+    "r": 1,
+    "p": 11,
+    "skore": "12:37",
+    "body": 10
+   },
+   {
+    "poz": 16,
+    "tim": "MŠK Senec",
+    "klub": "msk-senec.futbalnet.sk",
+    "z": 15,
+    "v": 0,
+    "r": 3,
+    "p": 12,
+    "skore": "6:44",
+    "body": 3
+   }
+  ]
+ },
+ "u15-starsi-ziaci": {
+  "sutaz": "II. liga  U15 Macron | yoursport  ZsFZ",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "FK Lokomotíva Trnava",
+    "klub": "fk-lokomotiva-trnava.futbalnet.sk",
+    "z": 15,
+    "v": 13,
+    "r": 1,
+    "p": 1,
+    "skore": "59:8",
+    "body": 40
+   },
+   {
+    "poz": 2,
+    "tim": "Futbalový klub Senica",
+    "klub": "issf_club_12264",
+    "z": 15,
+    "v": 13,
+    "r": 1,
+    "p": 1,
+    "skore": "52:7",
+    "body": 40
+   },
+   {
+    "poz": 3,
+    "tim": "OK Častkovce",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 15,
+    "v": 12,
+    "r": 3,
+    "p": 0,
+    "skore": "85:7",
+    "body": 39
+   },
+   {
+    "poz": 4,
+    "tim": "FK Nitra",
+    "klub": "cermansky-fk-nitra.futbalnet.sk",
+    "z": 15,
+    "v": 11,
+    "r": 0,
+    "p": 4,
+    "skore": "51:20",
+    "body": 33
+   },
+   {
+    "poz": 5,
+    "tim": "FKM Nové Zámky",
+    "klub": "fkm-nove-zamky.futbalnet.sk",
+    "z": 15,
+    "v": 9,
+    "r": 2,
+    "p": 4,
+    "skore": "68:14",
+    "body": 29
+   },
+   {
+    "poz": 6,
+    "tim": "ŠKF Sereď",
+    "klub": "skf-sered.futbalnet.sk",
+    "z": 15,
+    "v": 9,
+    "r": 1,
+    "p": 5,
+    "skore": "32:22",
+    "body": 28
+   },
+   {
+    "poz": 7,
+    "tim": "PFK Piešťany",
+    "klub": "pfk-piestany.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 4,
+    "p": 5,
+    "skore": "28:32",
+    "body": 22
+   },
+   {
+    "poz": 8,
+    "tim": "FC Nitra B",
+    "klub": "issf_club_13503",
+    "z": 15,
+    "v": 6,
+    "r": 2,
+    "p": 7,
+    "skore": "21:19",
+    "body": 20
+   },
+   {
+    "poz": 9,
+    "tim": "FK TEMPO Partizánske",
+    "klub": "fk-tempo-partizanske.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 2,
+    "p": 7,
+    "skore": "22:29",
+    "body": 20
+   },
+   {
+    "poz": 10,
+    "tim": "Futbalová Akadémia Matúšova zem Horné Saliby/Tomášikovo",
+    "klub": "tj-horne-saliby.futbalnet.sk",
+    "z": 15,
+    "v": 5,
+    "r": 5,
+    "p": 5,
+    "skore": "30:18",
+    "body": 20
+   },
+   {
+    "poz": 11,
+    "tim": "ZFC 1939 Trenčín",
+    "klub": "tj-druzstevnik-zablatie.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 1,
+    "p": 8,
+    "skore": "25:23",
+    "body": 19
+   },
+   {
+    "poz": 12,
+    "tim": "AFC Nové Mesto nad Váhom",
+    "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk",
+    "z": 15,
+    "v": 4,
+    "r": 1,
+    "p": 10,
+    "skore": "21:33",
+    "body": 13
+   },
+   {
+    "poz": 13,
+    "tim": "MFC SPARTAK Bánovce nad Bebravou",
+    "klub": "issf_club_10094",
+    "z": 15,
+    "v": 3,
+    "r": 2,
+    "p": 10,
+    "skore": "19:51",
+    "body": 11
+   },
+   {
+    "poz": 14,
+    "tim": "FK Beluša",
+    "klub": "tj-kovo-belusa.futbalnet.sk",
+    "z": 15,
+    "v": 1,
+    "r": 3,
+    "p": 11,
+    "skore": "14:71",
+    "body": 6
+   },
+   {
+    "poz": 15,
+    "tim": "TJ Slovan Nitra-Chrenová",
+    "klub": "tj-slovan-nitra-chrenova.futbalnet.sk",
+    "z": 15,
+    "v": 1,
+    "r": 2,
+    "p": 12,
+    "skore": "18:80",
+    "body": 5
+   },
+   {
+    "poz": 16,
+    "tim": "MŠK - Thermál Veľký Meder",
+    "klub": "msk-thermal-velky-meder.futbalnet.sk",
+    "z": 15,
+    "v": 0,
+    "r": 0,
+    "p": 15,
+    "skore": "9:120",
+    "body": 0
+   }
+  ]
+ },
+ "u15-starsi-ziaci-b": {
+  "sutaz": "III. liga U15 skupina \"B\"",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "FK Lokomotíva Trnava B",
+    "klub": "fk-lokomotiva-trnava.futbalnet.sk",
+    "z": 11,
+    "v": 9,
+    "r": 2,
+    "p": 0,
+    "skore": "48:5",
+    "body": 29
+   },
+   {
+    "poz": 2,
+    "tim": "Futbalová Akadémia Matúšova zem Horné Saliby/Tomášikovo B",
+    "klub": "tj-horne-saliby.futbalnet.sk",
+    "z": 11,
+    "v": 8,
+    "r": 0,
+    "p": 3,
+    "skore": "22:16",
+    "body": 24
+   },
+   {
+    "poz": 3,
+    "tim": "ŠKF Sereď B",
+    "klub": "skf-sered.futbalnet.sk",
+    "z": 11,
+    "v": 6,
+    "r": 4,
+    "p": 1,
+    "skore": "35:8",
+    "body": 22
+   },
+   {
+    "poz": 4,
+    "tim": "Futbalový klub Senica B",
+    "klub": "issf_club_12264",
+    "z": 11,
+    "v": 6,
+    "r": 1,
+    "p": 4,
+    "skore": "39:21",
+    "body": 19
+   },
+   {
+    "poz": 5,
+    "tim": "OK Častkovce B",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 11,
+    "v": 5,
+    "r": 2,
+    "p": 4,
+    "skore": "32:16",
+    "body": 17
+   },
+   {
+    "poz": 6,
+    "tim": "PFK Piešťany B",
+    "klub": "pfk-piestany.futbalnet.sk",
+    "z": 11,
+    "v": 5,
+    "r": 2,
+    "p": 4,
+    "skore": "27:36",
+    "body": 17
+   },
+   {
+    "poz": 7,
+    "tim": "FC ViOn Zlaté Moravce - Vráble B",
+    "klub": "fc-vion-zlate-moravce.futbalnet.sk",
+    "z": 11,
+    "v": 5,
+    "r": 1,
+    "p": 5,
+    "skore": "27:25",
+    "body": 16
+   },
+   {
+    "poz": 8,
+    "tim": "FK Nitra B",
+    "klub": "cermansky-fk-nitra.futbalnet.sk",
+    "z": 11,
+    "v": 5,
+    "r": 1,
+    "p": 5,
+    "skore": "38:35",
+    "body": 16
+   },
+   {
+    "poz": 9,
+    "tim": "OFK Dynamo Malženice B",
+    "klub": "issf_club_12850",
+    "z": 11,
+    "v": 3,
+    "r": 0,
+    "p": 8,
+    "skore": "14:41",
+    "body": 9
+   },
+   {
+    "poz": 10,
+    "tim": "AFC Nové Mesto nad Váhom B",
+    "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk",
+    "z": 11,
+    "v": 3,
+    "r": 0,
+    "p": 8,
+    "skore": "19:46",
+    "body": 9
+   },
+   {
+    "poz": 11,
+    "tim": "FKM Nové Zámky B",
+    "klub": "fkm-nove-zamky.futbalnet.sk",
+    "z": 11,
+    "v": 2,
+    "r": 1,
+    "p": 8,
+    "skore": "23:43",
+    "body": 7
+   },
+   {
+    "poz": 12,
+    "tim": "FC Nitra C",
+    "klub": "issf_club_13503",
+    "z": 11,
+    "v": 2,
+    "r": 0,
+    "p": 9,
+    "skore": "9:41",
+    "body": 6
+   }
+  ]
+ },
+ "u13-mladsi-ziaci": {
+  "sutaz": "II. liga  U13 macron | y*oursport  ZsFZ",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "PFK Piešťany",
+    "klub": "pfk-piestany.futbalnet.sk",
+    "z": 15,
+    "v": 14,
+    "r": 0,
+    "p": 1,
+    "skore": "78:18",
+    "body": 42
+   },
+   {
+    "poz": 2,
+    "tim": "AFC Nové Mesto nad Váhom",
+    "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk",
+    "z": 15,
+    "v": 13,
+    "r": 1,
+    "p": 1,
+    "skore": "89:13",
+    "body": 40
+   },
+   {
+    "poz": 3,
+    "tim": "Futbalový klub Senica",
+    "klub": "issf_club_12264",
+    "z": 15,
+    "v": 13,
+    "r": 1,
+    "p": 1,
+    "skore": "84:17",
+    "body": 40
+   },
+   {
+    "poz": 4,
+    "tim": "FK Lokomotíva Trnava",
+    "klub": "fk-lokomotiva-trnava.futbalnet.sk",
+    "z": 15,
+    "v": 13,
+    "r": 0,
+    "p": 2,
+    "skore": "92:12",
+    "body": 39
+   },
+   {
+    "poz": 5,
+    "tim": "OK Častkovce",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 15,
+    "v": 8,
+    "r": 2,
+    "p": 5,
+    "skore": "61:66",
+    "body": 26
+   },
+   {
+    "poz": 6,
+    "tim": "FC Nitra B",
+    "klub": "issf_club_13503",
+    "z": 15,
+    "v": 7,
+    "r": 2,
+    "p": 6,
+    "skore": "56:35",
+    "body": 23
+   },
+   {
+    "poz": 7,
+    "tim": "MFC SPARTAK Bánovce nad Bebravou",
+    "klub": "issf_club_10094",
+    "z": 15,
+    "v": 7,
+    "r": 1,
+    "p": 7,
+    "skore": "54:31",
+    "body": 22
+   },
+   {
+    "poz": 8,
+    "tim": "ŠKF Sereď",
+    "klub": "skf-sered.futbalnet.sk",
+    "z": 15,
+    "v": 7,
+    "r": 0,
+    "p": 8,
+    "skore": "43:48",
+    "body": 21
+   },
+   {
+    "poz": 9,
+    "tim": "FKM Nové Zámky",
+    "klub": "fkm-nove-zamky.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 2,
+    "p": 7,
+    "skore": "46:37",
+    "body": 20
+   },
+   {
+    "poz": 10,
+    "tim": "ZFC 1939 Trenčín",
+    "klub": "tj-druzstevnik-zablatie.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 2,
+    "p": 7,
+    "skore": "54:36",
+    "body": 20
+   },
+   {
+    "poz": 11,
+    "tim": "Futbalová Akadémia Matúšova zem Horné Saliby/Tomášikovo",
+    "klub": "tj-horne-saliby.futbalnet.sk",
+    "z": 15,
+    "v": 6,
+    "r": 0,
+    "p": 9,
+    "skore": "48:41",
+    "body": 18
+   },
+   {
+    "poz": 12,
+    "tim": "FK Nitra",
+    "klub": "cermansky-fk-nitra.futbalnet.sk",
+    "z": 15,
+    "v": 5,
+    "r": 1,
+    "p": 9,
+    "skore": "46:34",
+    "body": 16
+   },
+   {
+    "poz": 13,
+    "tim": "FK TEMPO Partizánske",
+    "klub": "fk-tempo-partizanske.futbalnet.sk",
+    "z": 15,
+    "v": 3,
+    "r": 3,
+    "p": 9,
+    "skore": "21:45",
+    "body": 12
+   },
+   {
+    "poz": 14,
+    "tim": "FK Beluša",
+    "klub": "tj-kovo-belusa.futbalnet.sk",
+    "z": 15,
+    "v": 3,
+    "r": 0,
+    "p": 12,
+    "skore": "28:91",
+    "body": 9
+   },
+   {
+    "poz": 15,
+    "tim": "MŠK - Thermál Veľký Meder",
+    "klub": "msk-thermal-velky-meder.futbalnet.sk",
+    "z": 15,
+    "v": 1,
+    "r": 0,
+    "p": 14,
+    "skore": "19:163",
+    "body": 3
+   },
+   {
+    "poz": 16,
+    "tim": "TJ Slovan Nitra-Chrenová",
+    "klub": "tj-slovan-nitra-chrenova.futbalnet.sk",
+    "z": 15,
+    "v": 0,
+    "r": 1,
+    "p": 14,
+    "skore": "17:149",
+    "body": 1
+   }
+  ]
+ },
+ "u13-mladsi-ziaci-b": {
+  "sutaz": "III. liga U13 skupina \"B\"",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "FK Lokomotíva Trnava B",
+    "klub": "fk-lokomotiva-trnava.futbalnet.sk",
+    "z": 11,
+    "v": 10,
+    "r": 1,
+    "p": 0,
+    "skore": "60:7",
+    "body": 31
+   },
+   {
+    "poz": 2,
+    "tim": "PFK Piešťany B",
+    "klub": "pfk-piestany.futbalnet.sk",
+    "z": 11,
+    "v": 9,
+    "r": 1,
+    "p": 1,
+    "skore": "49:14",
+    "body": 28
+   },
+   {
+    "poz": 3,
+    "tim": "Futbalová Akadémia Matúšova zem Horné Saliby/Tomášikovo B",
+    "klub": "tj-horne-saliby.futbalnet.sk",
+    "z": 11,
+    "v": 6,
+    "r": 1,
+    "p": 4,
+    "skore": "30:30",
+    "body": 19
+   },
+   {
+    "poz": 4,
+    "tim": "FC Nitra C",
+    "klub": "issf_club_13503",
+    "z": 11,
+    "v": 6,
+    "r": 0,
+    "p": 5,
+    "skore": "34:30",
+    "body": 18
+   },
+   {
+    "poz": 5,
+    "tim": "ŠKF Sereď B",
+    "klub": "skf-sered.futbalnet.sk",
+    "z": 11,
+    "v": 5,
+    "r": 2,
+    "p": 4,
+    "skore": "43:16",
+    "body": 17
+   },
+   {
+    "poz": 6,
+    "tim": "AFC Nové Mesto nad Váhom B",
+    "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk",
+    "z": 11,
+    "v": 5,
+    "r": 1,
+    "p": 5,
+    "skore": "27:30",
+    "body": 16
+   },
+   {
+    "poz": 7,
+    "tim": "FKM Nové Zámky B",
+    "klub": "fkm-nove-zamky.futbalnet.sk",
+    "z": 11,
+    "v": 5,
+    "r": 1,
+    "p": 5,
+    "skore": "36:38",
+    "body": 16
+   },
+   {
+    "poz": 8,
+    "tim": "Futbalový klub Senica B",
+    "klub": "issf_club_12264",
+    "z": 11,
+    "v": 4,
+    "r": 2,
+    "p": 5,
+    "skore": "28:41",
+    "body": 14
+   },
+   {
+    "poz": 9,
+    "tim": "OK Častkovce B",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 11,
+    "v": 4,
+    "r": 0,
+    "p": 7,
+    "skore": "27:41",
+    "body": 12
+   },
+   {
+    "poz": 10,
+    "tim": "FK Nitra B",
+    "klub": "cermansky-fk-nitra.futbalnet.sk",
+    "z": 11,
+    "v": 3,
+    "r": 3,
+    "p": 5,
+    "skore": "28:35",
+    "body": 12
+   },
+   {
+    "poz": 11,
+    "tim": "OFK Dynamo Malženice B",
+    "klub": "issf_club_12850",
+    "z": 11,
+    "v": 3,
+    "r": 0,
+    "p": 8,
+    "skore": "17:44",
+    "body": 9
+   },
+   {
+    "poz": 12,
+    "tim": "FC ViOn Zlaté Moravce - Vráble B",
+    "klub": "fc-vion-zlate-moravce.futbalnet.sk",
+    "z": 11,
+    "v": 0,
+    "r": 0,
+    "p": 11,
+    "skore": "11:64",
+    "body": 0
+   }
+  ]
+ },
+ "u11-pripravka": {
+  "sutaz": "Prípravka  U11 macron | yoursport  ZsFZ skupina \"B\"",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "FUTBAL - TTS TRENČÍN",
+    "klub": "futbal-tts-trencin.futbalnet.sk",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 2,
+    "tim": "Futbalová škola Róberta Hanka",
+    "klub": "issf_club_8537",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 3,
+    "tim": "ŠK LR CRYSTAL",
+    "klub": "sk-lr-crystal.futbalnet.sk",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 4,
+    "tim": "Futbalový klub Nová Dubnica",
+    "klub": "issf_club_9490",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 5,
+    "tim": "FC Slovan Hlohovec",
+    "klub": "fc-slovan-hlohovec.futbalnet.sk",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 6,
+    "tim": "OK Častkovce",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 7,
+    "v": 0,
+    "r": 7,
+    "p": 0,
+    "skore": "0:0",
+    "body": 7
+   },
+   {
+    "poz": 7,
+    "tim": "ŠK Borovce",
+    "klub": "sk-borovce.futbalnet.sk",
+    "z": 7,
+    "v": 0,
+    "r": 7,
+    "p": 0,
+    "skore": "0:0",
+    "body": 7
+   }
+  ]
+ },
+ "u10-pripravka": {
+  "sutaz": "Prípravka  U10 Macron | yoursport  ZsFZ skupina \"B\"",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "FUTBAL - TTS TRENČÍN",
+    "klub": "futbal-tts-trencin.futbalnet.sk",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 2,
+    "tim": "Futbalová škola Róberta Hanka",
+    "klub": "issf_club_8537",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 3,
+    "tim": "ŠK LR CRYSTAL",
+    "klub": "sk-lr-crystal.futbalnet.sk",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 4,
+    "tim": "FC Slovan Hlohovec",
+    "klub": "fc-slovan-hlohovec.futbalnet.sk",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 5,
+    "tim": "Futbalový klub Nová Dubnica",
+    "klub": "issf_club_9490",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 6,
+    "tim": "OK Častkovce",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 7,
+    "v": 0,
+    "r": 7,
+    "p": 0,
+    "skore": "0:0",
+    "body": 7
+   },
+   {
+    "poz": 7,
+    "tim": "ŠK Borovce",
+    "klub": "sk-borovce.futbalnet.sk",
+    "z": 7,
+    "v": 0,
+    "r": 7,
+    "p": 0,
+    "skore": "0:0",
+    "body": 7
+   }
+  ]
+ },
+ "u9-pripravka": {
+  "sutaz": "Prípravka  U09 Macron | yoursport  ZsFZ skupina \"B\"",
+  "rows": [
+   {
+    "poz": 1,
+    "tim": "FUTBAL - TTS TRENČÍN",
+    "klub": "futbal-tts-trencin.futbalnet.sk",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 2,
+    "tim": "Futbalová škola Róberta Hanka",
+    "klub": "issf_club_8537",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 3,
+    "tim": "ŠK LR CRYSTAL",
+    "klub": "sk-lr-crystal.futbalnet.sk",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 4,
+    "tim": "Futbalový klub Nová Dubnica",
+    "klub": "issf_club_9490",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 5,
+    "tim": "FC Slovan Hlohovec",
+    "klub": "fc-slovan-hlohovec.futbalnet.sk",
+    "z": 8,
+    "v": 0,
+    "r": 8,
+    "p": 0,
+    "skore": "0:0",
+    "body": 8
+   },
+   {
+    "poz": 6,
+    "tim": "OK Častkovce",
+    "klub": "ok-castkovce.futbalnet.sk",
+    "z": 7,
+    "v": 0,
+    "r": 7,
+    "p": 0,
+    "skore": "0:0",
+    "body": 7
+   },
+   {
+    "poz": 7,
+    "tim": "ŠK Borovce",
+    "klub": "sk-borovce.futbalnet.sk",
+    "z": 7,
+    "v": 0,
+    "r": 7,
+    "p": 0,
+    "skore": "0:0",
+    "body": 7
+   }
+  ]
+ },
+ "_stiahnute": "2026-12-10T12:32:33.572Z"
+}

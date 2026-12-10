@@ -1,0 +1,30 @@
+{
+  "_pozn": "Kanál pre rodičov – nastavenie členského a automatických mailov. IBAN a sumy doplní klub (null = v mailoch a aplikácii sa ukáže zástupný text).",
+  "clenske": {
+    "prijemca": "Obecný klub Častkovce",
+    "iban": null,
+    "swift": null,
+    "denSplatnosti": 15,
+    "pripomienkaDniVopred": 5,
+    "_vs": "variabilný symbol = 'rok mesiac' + poradové číslo dieťaťa v klube (napr. 2701 0042) – upraví sa podľa zvyklostí klubu",
+    "sprava": "Clenske {dieta} {mesiac}",
+    "sumy": {
+      "a-muzstvo": null,
+      "u19-starsi-dorast": null,
+      "u17-mladsi-dorast": null,
+      "u15-starsi-ziaci": null,
+      "u15-starsi-ziaci-b": null,
+      "u13-mladsi-ziaci": null,
+      "u13-mladsi-ziaci-b": null,
+      "u11-pripravka": null,
+      "u10-pripravka": null,
+      "u9-pripravka": null,
+      "u7-pripravka": null
+    },
+    "mesiace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  },
+  "maily": {
+    "odosielatel": "OK Častkovce <clenske@okcastkovce.sk>",
+    "odpovedNa": "okcastkovce@okcastkovce.sk"
+  }
+}

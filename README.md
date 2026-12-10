@@ -25,3 +25,19 @@ node scripts/deploy.mjs                 # nasadenie dist/ na vetvu gh-pages (Git
 ```
 
 `config.json`: `ukazka` zapína pás „Návrh webu“, `noindex` zakazuje indexovanie, `galerie.mode` určuje, odkiaľ sa berú fotky galérií.
+
+## Kanál pre rodičov (vetva `rodicia`, `/rodicia/`)
+
+Samostatná aplikácia pre rodičov: prihlásenie e-mailom bez hesla, účet (meno, fotka, dieťa a kategória), kanál správ
+a harmonogram každej kategórie, **Areál** (2D plán 5 ihrísk – klik na ihrisko ukáže jeho program v zvolený deň),
+**Súperi** (balík štadióna každého súpera: vzdialenosť a čas autom, kedy sa hrá, kedy vyraziť, zaujímavosť o mieste)
+a **členské** (platobné údaje, maily 5 dní pred 15. a v deň splatnosti). Zatiaľ ukážka – údaje len v prehliadači.
+
+- Zdroj: `src/rodicia/` (index.html, rodicia.css, rodicia.js, maily/*.html), dáta skladá `writeParents()` v build.js do `dist/rodicia/data.json`.
+- `node scripts/stadiony.mjs` → `data/stadiony.json`: ihriská súperov (adresa, GPS, kapacita) a naše ihrisko pri domácich
+  zápasoch zo Sportnetu, vzdialenosť autom cez OSRM. Erby: `python -I scripts/erby.py` → `src/img/kluby/`.
+- Ručne: `data/ihriska.json` (5 ihrísk – pracovné názvy a poloha na pláne; po zábere z dronu vyplniť `podklad` a `body`),
+  `data/mesta.json` (zaujímavosti o obciach), `data/rodicia.json` (IBAN, sumy podľa kategórie – zatiaľ `null`).
+- Ostrá verzia: `supabase/rodicia.sql` (tabuľky + RLS + Storage + pg_cron), `supabase/functions/clenske-pripomienky`
+  (nasadiť s `--no-verify-jwt`, tajomstvá RESEND_API_KEY, MAIL_FROM, SITE_URL, CRON_SECRET). Maily idú len keď sú vyplnené IBAN aj suma.
+- Test iného dňa: `/rodicia/?dnes=2027-03-06`.

@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- Mail v deň splatnosti členského (15. v mesiaci ráno), len keď platba ešte nie je potvrdená. Predmet: Dnes je splatné členské za {{mesiac}} -->
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex">
+<title>Dnes je splatné členské za {{mesiac}}</title>
+<style>
+  @media (max-width: 620px) { .px { padding-left: 20px !important; padding-right: 20px !important; } .h1 { font-size: 30px !important; } .pay td { display: block !important; width: 100% !important; } }
+  a { color: #a8190f; }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#f3f2ee;-webkit-text-size-adjust:100%;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Dnes je posledný deň splatnosti – {{suma}} za {{dieta}}. Platobné údaje nájdete v maile.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f2ee;">
+<tr><td align="center" style="padding:24px 12px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-radius:16px;overflow:hidden;font-family:Barlow,Arial,Helvetica,sans-serif;color:#121317;">
+    <tr><td style="height:6px;background:#d2231a;font-size:0;line-height:0;">&nbsp;</td></tr>
+    <tr><td class="px" style="background:#121317;padding:28px 36px 26px;">
+      <table role="presentation" cellpadding="0" cellspacing="0"><tr>
+        <td style="vertical-align:middle;padding-right:14px;"><img src="{{erb}}" width="48" height="48" alt="OK Častkovce" style="display:block;border:0;"></td>
+        <td style="vertical-align:middle;font:700 13px/1.3 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#a9cbff;">OK Častkovce<br><span style="color:#ffffff;letter-spacing:1px;">Kanál pre rodičov</span></td>
+      </tr></table>
+      <p class="h1" style="margin:22px 0 0;font:italic 800 36px/1 'Barlow Condensed','Arial Narrow',Arial,sans-serif;text-transform:uppercase;color:#ffffff;">Dnes je splatné členské</p>
+      <p style="margin:10px 0 0;font:500 17px/1.45 Arial,sans-serif;color:#b3b5bb;">{{mesiac}} · {{dieta}} · {{kategoria}}</p>
+    </td></tr>
+    <tr><td class="px" style="padding:30px 36px 8px;font:400 17px/1.6 Arial,sans-serif;">
+      <p style="margin:0 0 14px;">Dobrý deň, {{meno}},</p>
+      <p style="margin:0 0 22px;">dnes, {{splatnost}}, je deň splatnosti členského za <strong>{{mesiac}}</strong> – <strong>{{dieta}}</strong>, {{kategoria}}. Platbu ešte nevidíme na účte klubu – prosíme o úhradu ešte dnes.</p>
+    </td></tr>
+    <tr><td class="px" style="padding:0 36px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f2ee;border-radius:12px;">
+        <tr><td style="padding:20px 22px 6px;font:700 13px/1 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#d2231a;">Platobné údaje</td></tr>
+        <tr><td style="padding:6px 22px 20px;">
+          <table role="presentation" class="pay" width="100%" cellpadding="0" cellspacing="0" style="font:400 16px/1.4 Arial,sans-serif;">
+            <tr><td style="padding:8px 0;color:#5b5e66;width:42%;">Suma</td><td style="padding:8px 0;font-weight:700;font-size:20px;">{{suma}}</td></tr>
+            <tr><td style="padding:8px 0;color:#5b5e66;border-top:1px solid #dedbd4;">IBAN</td><td style="padding:8px 0;font-weight:700;border-top:1px solid #dedbd4;font-family:'Courier New',monospace;letter-spacing:.5px;">{{iban}}</td></tr>
+            <tr><td style="padding:8px 0;color:#5b5e66;border-top:1px solid #dedbd4;">Príjemca</td><td style="padding:8px 0;font-weight:700;border-top:1px solid #dedbd4;">{{prijemca}}</td></tr>
+            <tr><td style="padding:8px 0;color:#5b5e66;border-top:1px solid #dedbd4;">Variabilný symbol</td><td style="padding:8px 0;font-weight:700;border-top:1px solid #dedbd4;font-family:'Courier New',monospace;">{{vs}}</td></tr>
+            <tr><td style="padding:8px 0;color:#5b5e66;border-top:1px solid #dedbd4;">Správa pre príjemcu</td><td style="padding:8px 0;font-weight:700;border-top:1px solid #dedbd4;">{{sprava}}</td></tr>
+            <tr><td style="padding:8px 0;color:#5b5e66;border-top:1px solid #dedbd4;">Splatnosť</td><td style="padding:8px 0;font-weight:700;border-top:1px solid #dedbd4;">{{splatnost}}</td></tr>
+          </table>
+        </td></tr>
+      </table>
+    </td></tr>
+    <tr><td class="px" style="padding:26px 36px 8px;font:400 16px/1.6 Arial,sans-serif;">
+      <p style="margin:0 0 22px;">Ak ste platbu poslali v posledných dňoch, ďakujeme – na účet klubu môže prísť s oneskorením 1 – 2 pracovné dni. Pri ťažkostiach s platbou nám pokojne napíšte, dohodneme sa.</p>
+      <table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="background:#d2231a;border-radius:999px;">
+        <a href="{{kanal}}" style="display:inline-block;padding:14px 26px;font:700 16px/1 Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#ffffff;text-decoration:none;">Otvoriť kanál rodičov</a>
+      </td></tr></table>
+    </td></tr>
+    <tr><td class="px" style="padding:28px 36px 30px;font:400 13px/1.55 Arial,sans-serif;color:#5b5e66;border-top:1px solid #e9e7e1;">
+      Tento mail dostávate ako rodič v kanáli rodičov OK Častkovce ({{dieta}}, {{kategoria}}). Pripomienky chodia 5 dní pred splatnosťou a v deň splatnosti (15. v mesiaci).
+      <a href="{{nastavenia}}">Nastavenie upozornení</a> · Otázky k platbám: <a href="mailto:{{email_klubu}}">{{email_klubu}}</a><br>
+      Obecný klub Častkovce, Častkovce č. 355, 916 27 Častkovce
+    </td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,2070 @@
+{
+ "zdroj": "Sportnet (ihriská, erby) + OSRM (vzdialenosť autom)",
+ "domov": [
+  17.7835948,
+  48.6880059
+ ],
+ "zapasy": {
+  "6a3c3bede5a4847e626b41c4": {
+   "ihrisko": "5e4198654522ef74eb9a07c8",
+   "klub": "tj-slavoj-boleraz.futbalnet.sk"
+  },
+  "6a3c4378e5a4847e6278dc37": {
+   "ihrisko": "5dcd280eb1b161244aa1b8d8",
+   "klub": "msk-senec.futbalnet.sk"
+  },
+  "6a4f44e6d14e91f303353949": {
+   "ihrisko": "5dcd17d8b1b161244aa1b74d",
+   "klub": "tj-kovo-belusa.futbalnet.sk"
+  },
+  "6a4f461dd14e91f303377060": {
+   "ihrisko": "5dcd17d8b1b161244aa1b74d",
+   "klub": "tj-kovo-belusa.futbalnet.sk"
+  },
+  "6a42e944e5a4847e6256eb8c": {
+   "ihrisko": "5dcd16cbb1b161244aa1b730",
+   "klub": "fkm-karlova-ves-bratislava.futbalnet.sk"
+  },
+  "6a441463e5a4847e623baba5": {
+   "ihrisko": "5dcd16cbb1b161244aa1b730",
+   "klub": "fkm-karlova-ves-bratislava.futbalnet.sk"
+  },
+  "6a3c4378e5a4847e6278d988": {
+   "ihrisko": "5dd53d98a45e7c49daa75399",
+   "klub": "issf_club_13503"
+  },
+  "6a3c4379e5a4847e6278de21": {
+   "ihrisko": "5dcbc3f8bc462e394c38a146",
+   "klub": "fc-banik-hn-prievidza-handlova.futbalnet.sk"
+  },
+  "6a4f44e6d14e91f303353b3f": {
+   "ihrisko": "5dd53d36a45e7c49daa75398",
+   "klub": "issf_club_12264"
+  },
+  "6a4bd34c5b0f57d4f481e78b": {
+   "ihrisko": "5dcd17f1b1b161244aa1b750",
+   "klub": "issf_club_12264"
+  },
+  "6a4f461ed14e91f3033771b1": {
+   "ihrisko": "5dd53d36a45e7c49daa75398",
+   "klub": "issf_club_12264"
+  },
+  "6a4bd3745b0f57d4f48289b2": {
+   "ihrisko": "5dcd17f1b1b161244aa1b750",
+   "klub": "issf_club_12264"
+  },
+  "6a3c4378e5a4847e6278db8a": {
+   "ihrisko": "5dd53b40a45e7c49daa75391",
+   "klub": "fk-dac-1904-dunajska-streda.futbalnet.sk"
+  },
+  "6a42e944e5a4847e6256ed4b": {
+   "ihrisko": "5dcbc3f6bc462e394c38a143",
+   "klub": "issf_club_12860"
+  },
+  "6a441464e5a4847e623bb1e4": {
+   "ihrisko": "5dcbc3f6bc462e394c38a143",
+   "klub": "issf_club_12860"
+  },
+  "6a4f44e6d14e91f303353d27": {
+   "ihrisko": "5dcd1cb4b1b161244aa1b7ac",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a4bd34c5b0f57d4f481eadd": {
+   "ihrisko": "5dcbc3f6bc462e394c38a145",
+   "klub": "issf_club_13503"
+  },
+  "6a4f461ed14e91f30337732f": {
+   "ihrisko": "5dcd1cb4b1b161244aa1b7ac",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a4bd35f5b0f57d4f4823a59": {
+   "ihrisko": "5dcbc3f6bc462e394c38a145",
+   "klub": "issf_club_13503"
+  },
+  "6a4f44e7d14e91f303353fcc": {
+   "ihrisko": "5dcd17d6b1b161244aa1b74b",
+   "klub": "issf_club_10094"
+  },
+  "6a42e945e5a4847e6256eeee": {
+   "ihrisko": "5e710210969a301fbbbf7524",
+   "klub": "issf_club_11687"
+  },
+  "6a4f461ed14e91f3033774ce": {
+   "ihrisko": "5dcd17d6b1b161244aa1b74b",
+   "klub": "issf_club_10094"
+  },
+  "6a441464e5a4847e623bb3ea": {
+   "ihrisko": "5e710210969a301fbbbf7524",
+   "klub": "issf_club_11687"
+  },
+  "6a4e294fd14e91f30379cd81": {
+   "ihrisko": "5e41a0da4522ef74eb9b68b7",
+   "klub": "issf_club_8537"
+  },
+  "6a4e353ed14e91f3038f4303": {
+   "ihrisko": "5e41a0da4522ef74eb9b68b7",
+   "klub": "issf_club_8537"
+  },
+  "6a4e2892d14e91f303787a8d": {
+   "ihrisko": "5e41a0da4522ef74eb9b68b7",
+   "klub": "issf_club_8537"
+  },
+  "6a4bd34d5b0f57d4f481ed85": {
+   "ihrisko": "5dcd27dfb1b161244aa1b8a6",
+   "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk"
+  },
+  "6a4bd35f5b0f57d4f4823c00": {
+   "ihrisko": "5dcd27dfb1b161244aa1b8a6",
+   "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk"
+  },
+  "6a4e2950d14e91f30379ce5c": {
+   "ihrisko": "5e41949f4522ef74eb99c4f0",
+   "klub": "sk-borovce.futbalnet.sk"
+  },
+  "6a4e353ed14e91f3038f44f5": {
+   "ihrisko": "5e41949f4522ef74eb99c4f0",
+   "klub": "sk-borovce.futbalnet.sk"
+  },
+  "6a4bd3515b0f57d4f482010f": {
+   "ihrisko": "5dcd254cb1b161244aa1b83c",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a4e2892d14e91f303787b9b": {
+   "ihrisko": "5e41949f4522ef74eb99c4f0",
+   "klub": "sk-borovce.futbalnet.sk"
+  },
+  "6a4bd3655b0f57d4f4825400": {
+   "ihrisko": "5dcd254cb1b161244aa1b83c",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a3c4379e5a4847e6278e255": {
+   "ihrisko": "5dcd1d84b1b161244aa1b7b4",
+   "klub": "ofk-dunajska-luzna.futbalnet.sk"
+  },
+  "6a4f44e6d14e91f303353d73": {
+   "ihrisko": "5dcbc3f6bc462e394c38a145",
+   "klub": "issf_club_13503"
+  },
+  "6a42e945e5a4847e6256f1cc": {
+   "ihrisko": "5f466ba7d2e2d501b526f73f",
+   "klub": "fc-stk-1914-samorin.futbalnet.sk"
+  },
+  "6a4f461fd14e91f3033775b2": {
+   "ihrisko": "5dcbc3f6bc462e394c38a145",
+   "klub": "issf_club_13503"
+  },
+  "6a441464e5a4847e623bb3cf": {
+   "ihrisko": "5f466ba7d2e2d501b526f73f",
+   "klub": "fc-stk-1914-samorin.futbalnet.sk"
+  },
+  "6a42e945e5a4847e6256f24d": {
+   "ihrisko": "5dcbc3edbc462e394c38a0e2",
+   "klub": "msk-kysucke-nove-mesto.futbalnet.sk"
+  },
+  "6a441465e5a4847e623bb4af": {
+   "ihrisko": "5dcbc3edbc462e394c38a0e2",
+   "klub": "msk-kysucke-nove-mesto.futbalnet.sk"
+  },
+  "6a3c437ae5a4847e6278e2b3": {
+   "ihrisko": "5d7775175e9b1b022ba4de0f",
+   "klub": "spartak-myjava.futbalnet.sk"
+  },
+  "6a4e2950d14e91f30379cecf": {
+   "ihrisko": "5e418d7e4522ef74eb98ec08",
+   "klub": "sk-lr-crystal.futbalnet.sk"
+  },
+  "6a4e353fd14e91f3038f46e5": {
+   "ihrisko": "5e418d7e4522ef74eb98ec08",
+   "klub": "sk-lr-crystal.futbalnet.sk"
+  },
+  "6a4f44e7d14e91f30335403b": {
+   "ihrisko": "5e417fe34522ef74eb97de5b",
+   "klub": "fk-tempo-partizanske.futbalnet.sk"
+  },
+  "6a4e2892d14e91f303787d34": {
+   "ihrisko": "5e418d7e4522ef74eb98ec08",
+   "klub": "sk-lr-crystal.futbalnet.sk"
+  },
+  "6a4f461fd14e91f303377801": {
+   "ihrisko": "5e417fe34522ef74eb97de5b",
+   "klub": "fk-tempo-partizanske.futbalnet.sk"
+  },
+  "6a4bd34d5b0f57d4f481eb7b": {
+   "ihrisko": "5e417f9d4522ef74eb97dad6",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a4bd36a5b0f57d4f4826550": {
+   "ihrisko": "5e417f9d4522ef74eb97dad6",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a42e946e5a4847e6256f41f": {
+   "ihrisko": "5dcd2664b1b161244aa1b87d",
+   "klub": "psc-pezinok.futbalnet.sk"
+  },
+  "6a441465e5a4847e623bb6e2": {
+   "ihrisko": "5dcd2664b1b161244aa1b87d",
+   "klub": "psc-pezinok.futbalnet.sk"
+  },
+  "6a4bd34c5b0f57d4f481eaec": {
+   "ihrisko": "5e418c1f4522ef74eb98a418",
+   "klub": "tj-horne-saliby.futbalnet.sk"
+  },
+  "6a4e2950d14e91f30379cf96": {
+   "ihrisko": "5e4199d04522ef74eb9a4d48",
+   "klub": "fc-slovan-hlohovec.futbalnet.sk"
+  },
+  "6a4e354ed14e91f3038f7578": {
+   "ihrisko": "5e4199d04522ef74eb9a4d48",
+   "klub": "fc-slovan-hlohovec.futbalnet.sk"
+  },
+  "6a4e2892d14e91f303787bc6": {
+   "ihrisko": "5e4199d04522ef74eb9a4d48",
+   "klub": "fc-slovan-hlohovec.futbalnet.sk"
+  },
+  "6a4bd3705b0f57d4f4827b8f": {
+   "ihrisko": "5e418c1f4522ef74eb98a418",
+   "klub": "tj-horne-saliby.futbalnet.sk"
+  },
+  "6a3c437ae5a4847e6278e3e7": {
+   "ihrisko": "5e30082894f2303d560e7dca",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a4f44e8d14e91f303354245": {
+   "ihrisko": "5e41fa654522ef74eba05fda",
+   "klub": "tj-druzstevnik-zablatie.futbalnet.sk"
+  },
+  "6a4f461fd14e91f3033779d3": {
+   "ihrisko": "5e41fa654522ef74eba05fda",
+   "klub": "tj-druzstevnik-zablatie.futbalnet.sk"
+  },
+  "6a42e946e5a4847e6256f3c0": {
+   "ihrisko": "5e79f062cce1240eda40e18d",
+   "klub": "msk-fomat-martin.futbalnet.sk"
+  },
+  "6a441465e5a4847e623bb9ae": {
+   "ihrisko": "5e79f062cce1240eda40e18d",
+   "klub": "msk-fomat-martin.futbalnet.sk"
+  },
+  "6a4f44e8d14e91f3033543d6": {
+   "ihrisko": "5dcd17fcb1b161244aa1b752",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a4f4620d14e91f303377cf9": {
+   "ihrisko": "5dcd17fcb1b161244aa1b752",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a3c437be5a4847e6278e8ae": {
+   "ihrisko": "5dcd17d8b1b161244aa1b74d",
+   "klub": "tj-kovo-belusa.futbalnet.sk"
+  },
+  "6a42e946e5a4847e6256f575": {
+   "ihrisko": "5dcd16c6b1b161244aa1b72e",
+   "klub": "fc-vion-zlate-moravce.futbalnet.sk"
+  },
+  "6a441467e5a4847e623bc3a3": {
+   "ihrisko": "5dcd16c6b1b161244aa1b72e",
+   "klub": "fc-vion-zlate-moravce.futbalnet.sk"
+  },
+  "6a4f44f1d14e91f303355b94": {
+   "ihrisko": "5dcd27dfb1b161244aa1b8a6",
+   "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk"
+  },
+  "6a42e947e5a4847e6256f8ca": {
+   "ihrisko": "5dcd1cb4b1b161244aa1b7ac",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a4f4621d14e91f30337814b": {
+   "ihrisko": "5dcd27dfb1b161244aa1b8a6",
+   "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk"
+  },
+  "6a441467e5a4847e623bc35b": {
+   "ihrisko": "5dcd1cb4b1b161244aa1b7ac",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a42e947e5a4847e6256f89c": {
+   "ihrisko": "6273749311cb17f9af4cf96b",
+   "klub": "msk-puchov.futbalnet.sk"
+  },
+  "6a441467e5a4847e623bc0d1": {
+   "ihrisko": "6273749311cb17f9af4cf96b",
+   "klub": "msk-puchov.futbalnet.sk"
+  },
+  "6a4f44eed14e91f303355704": {
+   "ihrisko": "5dcd1c55b1b161244aa1b7a3",
+   "klub": "pfk-piestany.futbalnet.sk"
+  },
+  "6a4f4622d14e91f30337843b": {
+   "ihrisko": "5dcd1c55b1b161244aa1b7a3",
+   "klub": "pfk-piestany.futbalnet.sk"
+  },
+  "6a4e2950d14e91f30379d060": {
+   "ihrisko": "67d9545bff066fbb411690cd",
+   "klub": "issf_club_9490"
+  },
+  "6a4e353fd14e91f3038f469d": {
+   "ihrisko": "67d9545bff066fbb411690cd",
+   "klub": "issf_club_9490"
+  },
+  "6a4e2893d14e91f303787efc": {
+   "ihrisko": "67d9545bff066fbb411690cd",
+   "klub": "issf_club_9490"
+  },
+  "6a3c437ce5a4847e6278edef": {
+   "ihrisko": "5e3d4fb44522ef74eb8ea521",
+   "klub": "fk-slovan-duslo-sala.futbalnet.sk"
+  },
+  "6a4bd34e5b0f57d4f481f095": {
+   "ihrisko": "5e419c544522ef74eb9a9b7c",
+   "klub": "fc-vion-zlate-moravce.futbalnet.sk"
+  },
+  "6a42e949e5a4847e6256fe1a": {
+   "ihrisko": "5dcd1cb2b1b161244aa1b7a8",
+   "klub": "msk-senec.futbalnet.sk"
+  },
+  "6a4bd3705b0f57d4f4827e07": {
+   "ihrisko": "5e419c544522ef74eb9a9b7c",
+   "klub": "fc-vion-zlate-moravce.futbalnet.sk"
+  },
+  "6a441468e5a4847e623bc615": {
+   "ihrisko": "5dcd1cb2b1b161244aa1b7a8",
+   "klub": "msk-senec.futbalnet.sk"
+  },
+  "6a3c437ce5a4847e6278f09e": {
+   "ihrisko": "5dcbc400bc462e394c38a1da",
+   "klub": "fk-raca-bratislava.futbalnet.sk"
+  },
+  "6a4e2950d14e91f30379d27c": {
+   "ihrisko": "5e41fa654522ef74eba05fda",
+   "klub": "futbal-tts-trencin.futbalnet.sk"
+  },
+  "6a4e353fd14e91f3038f47c8": {
+   "ihrisko": "5e41fa654522ef74eba05fda",
+   "klub": "futbal-tts-trencin.futbalnet.sk"
+  },
+  "6a4f44ead14e91f303354bbd": {
+   "ihrisko": "5e41a4f04522ef74eb9c1819",
+   "klub": "tj-slovan-nitra-chrenova.futbalnet.sk"
+  },
+  "6a4e2892d14e91f303787cfc": {
+   "ihrisko": "5e41fa654522ef74eba05fda",
+   "klub": "futbal-tts-trencin.futbalnet.sk"
+  },
+  "6a4f4622d14e91f3033783dc": {
+   "ihrisko": "5e41a4f04522ef74eb9c1819",
+   "klub": "tj-slovan-nitra-chrenova.futbalnet.sk"
+  },
+  "6a3c437ce5a4847e6278ed56": {
+   "ihrisko": "5dcd1cb5b1b161244aa1b7ae",
+   "klub": "issf_club_12858"
+  },
+  "6a4bd34e5b0f57d4f481f175": {
+   "ihrisko": "5dcd25dcb1b161244aa1b85f",
+   "klub": "issf_club_12850"
+  },
+  "6a4bd3745b0f57d4f482893e": {
+   "ihrisko": "5dcd25dcb1b161244aa1b85f",
+   "klub": "issf_club_12850"
+  },
+  "6a4f44ead14e91f303354e2a": {
+   "ihrisko": "5e417f9d4522ef74eb97dad6",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a42e948e5a4847e6256fc00": {
+   "ihrisko": "5e417f9d4522ef74eb97dad6",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a4f4623d14e91f303378842": {
+   "ihrisko": "5e417f9d4522ef74eb97dad6",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a441468e5a4847e623bc7f4": {
+   "ihrisko": "5e417f9d4522ef74eb97dad6",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a3c437ce5a4847e6278f0aa": {
+   "ihrisko": "5dcbc3f6bc462e394c38a141",
+   "klub": "msk-puchov.futbalnet.sk"
+  },
+  "6a4f44ebd14e91f30335503a": {
+   "ihrisko": "5dcd25a5b1b161244aa1b851",
+   "klub": "skf-sered.futbalnet.sk"
+  },
+  "6a4bd34f5b0f57d4f481f7c0": {
+   "ihrisko": "63eccb73b460a141af8b373f",
+   "klub": "pfk-piestany.futbalnet.sk"
+  },
+  "6a42e949e5a4847e6256fe1f": {
+   "ihrisko": "5dcd25dcb1b161244aa1b85f",
+   "klub": "issf_club_12850"
+  },
+  "6a4f4623d14e91f303378939": {
+   "ihrisko": "5dcd25a5b1b161244aa1b851",
+   "klub": "skf-sered.futbalnet.sk"
+  },
+  "6a4bd37b5b0f57d4f4829c0d": {
+   "ihrisko": "63eccb73b460a141af8b373f",
+   "klub": "pfk-piestany.futbalnet.sk"
+  },
+  "6a441468e5a4847e623bc82b": {
+   "ihrisko": "5dcd25dcb1b161244aa1b85f",
+   "klub": "issf_club_12850"
+  },
+  "6a4e2951d14e91f30379d418": {
+   "ihrisko": "5e41a0da4522ef74eb9b68b7",
+   "klub": "issf_club_8537"
+  },
+  "6a4e353fd14e91f3038f4974": {
+   "ihrisko": "5e41a0da4522ef74eb9b68b7",
+   "klub": "issf_club_8537"
+  },
+  "6a4e2893d14e91f303787ea1": {
+   "ihrisko": "5e41a0da4522ef74eb9b68b7",
+   "klub": "issf_club_8537"
+  },
+  "6a3c437de5a4847e6278f58a": {
+   "ihrisko": "5e41af104522ef74eb9c621e",
+   "klub": "tj-druzstevnik-velke-ludince.futbalnet.sk"
+  },
+  "6a3c437de5a4847e6278f313": {
+   "ihrisko": "5dcd17d8b1b161244aa1b74e",
+   "klub": "as-trencin.futbalnet.sk"
+  },
+  "6a4e2951d14e91f30379d41b": {
+   "ihrisko": "5e41949f4522ef74eb99c4f0",
+   "klub": "sk-borovce.futbalnet.sk"
+  },
+  "6a4e353fd14e91f3038f49b6": {
+   "ihrisko": "5e41949f4522ef74eb99c4f0",
+   "klub": "sk-borovce.futbalnet.sk"
+  },
+  "6a4f44ebd14e91f303354fb7": {
+   "ihrisko": "5e417c914522ef74eb977e40",
+   "klub": "msk-thermal-velky-meder.futbalnet.sk"
+  },
+  "6a4bd3535b0f57d4f4820735": {
+   "ihrisko": "5dcd1cb4b1b161244aa1b7ac",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a42e949e5a4847e6256ff7a": {
+   "ihrisko": "5dcd2854b1b161244aa1b8ef",
+   "klub": "fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk"
+  },
+  "6a4e2893d14e91f303788174": {
+   "ihrisko": "5e41949f4522ef74eb99c4f0",
+   "klub": "sk-borovce.futbalnet.sk"
+  },
+  "6a4f4623d14e91f303378a93": {
+   "ihrisko": "5e417c914522ef74eb977e40",
+   "klub": "msk-thermal-velky-meder.futbalnet.sk"
+  },
+  "6a4bd37e5b0f57d4f482a4d5": {
+   "ihrisko": "5dcd1cb4b1b161244aa1b7ac",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a44146ae5a4847e623bd2f7": {
+   "ihrisko": "5dcd2854b1b161244aa1b8ef",
+   "klub": "fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk"
+  },
+  "6a3c437de5a4847e6278f49e": {
+   "ihrisko": "5dcd1cb2b1b161244aa1b7a9",
+   "klub": "sk-senec.futbalnet.sk"
+  },
+  "6a4e2951d14e91f30379d4ec": {
+   "ihrisko": "5e418d7e4522ef74eb98ec08",
+   "klub": "sk-lr-crystal.futbalnet.sk"
+  },
+  "6a4e354fd14e91f3038f7805": {
+   "ihrisko": "5e418d7e4522ef74eb98ec08",
+   "klub": "sk-lr-crystal.futbalnet.sk"
+  },
+  "6a4f44ebd14e91f30335511a": {
+   "ihrisko": "5e418c1f4522ef74eb98a418",
+   "klub": "tj-horne-saliby.futbalnet.sk"
+  },
+  "6a4bd34f5b0f57d4f481f819": {
+   "ihrisko": "5e4190344522ef74eb994202",
+   "klub": "skf-sered.futbalnet.sk"
+  },
+  "6a42e94ae5a4847e62570343": {
+   "ihrisko": "5dcd1cb5b1b161244aa1b7ae",
+   "klub": "issf_club_12858"
+  },
+  "6a4e2893d14e91f30378808c": {
+   "ihrisko": "5e418d7e4522ef74eb98ec08",
+   "klub": "sk-lr-crystal.futbalnet.sk"
+  },
+  "6a4f4623d14e91f303378aae": {
+   "ihrisko": "5e418c1f4522ef74eb98a418",
+   "klub": "tj-horne-saliby.futbalnet.sk"
+  },
+  "6a4bd3815b0f57d4f482aaf0": {
+   "ihrisko": "5e4190344522ef74eb994202",
+   "klub": "skf-sered.futbalnet.sk"
+  },
+  "6a44146ae5a4847e623bd037": {
+   "ihrisko": "5dcd1cb5b1b161244aa1b7ae",
+   "klub": "issf_club_12858"
+  },
+  "6a4bd34c5b0f57d4f481e750": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fc-vion-zlate-moravce.futbalnet.sk"
+  },
+  "6a4bd3715b0f57d4f48282b4": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fc-vion-zlate-moravce.futbalnet.sk"
+  },
+  "6a42e944e5a4847e6256eb87": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a441463e5a4847e623bab12": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a4f44e6d14e91f303353a25": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "pfk-piestany.futbalnet.sk"
+  },
+  "6a4f461ed14e91f30337722a": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "pfk-piestany.futbalnet.sk"
+  },
+  "6a4bd34c5b0f57d4f481e972": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_12850"
+  },
+  "6a4bd35b5b0f57d4f482275d": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_12850"
+  },
+  "6a3c4379e5a4847e6278dfc1": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fk-slovan-duslo-sala.futbalnet.sk"
+  },
+  "6a4e294fd14e91f30379cd27": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-slovan-hlohovec.futbalnet.sk"
+  },
+  "6a4e353ed14e91f3038f43fc": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-slovan-hlohovec.futbalnet.sk"
+  },
+  "6a42e944e5a4847e6256ecba": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "msk-puchov.futbalnet.sk"
+  },
+  "6a4e2891d14e91f30378792a": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-slovan-hlohovec.futbalnet.sk"
+  },
+  "6a441465e5a4847e623bb6e4": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "msk-puchov.futbalnet.sk"
+  },
+  "6a4f44e5d14e91f3033538a1": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk"
+  },
+  "6a4f461ed14e91f303377124": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk"
+  },
+  "6a3c4379e5a4847e6278ddc1": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fk-raca-bratislava.futbalnet.sk"
+  },
+  "6a4f44e7d14e91f303354045": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "tj-slovan-nitra-chrenova.futbalnet.sk"
+  },
+  "6a4f461ed14e91f3033774ec": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "tj-slovan-nitra-chrenova.futbalnet.sk"
+  },
+  "6a3c4379e5a4847e6278e1f0": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_12858"
+  },
+  "6a4e2950d14e91f30379cef9": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_9490"
+  },
+  "6a4e353ed14e91f3038f4540": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_9490"
+  },
+  "6a4bd34c5b0f57d4f481e980": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "pfk-piestany.futbalnet.sk"
+  },
+  "6a42e945e5a4847e6256f09c": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "msk-senec.futbalnet.sk"
+  },
+  "6a4e2891d14e91f3037878b6": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_9490"
+  },
+  "6a4bd3655b0f57d4f4825142": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "pfk-piestany.futbalnet.sk"
+  },
+  "6a441464e5a4847e623bb1e8": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "msk-senec.futbalnet.sk"
+  },
+  "6a4f44e8d14e91f303354174": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a4f461fd14e91f3033776ef": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a3c437ae5a4847e6278e3dc": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "msk-puchov.futbalnet.sk"
+  },
+  "6a4e2957d14e91f30379de21": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "futbal-tts-trencin.futbalnet.sk"
+  },
+  "6a4e353ed14e91f3038f447f": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "futbal-tts-trencin.futbalnet.sk"
+  },
+  "6a4bd34c5b0f57d4f481e990": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a4e2892d14e91f303787bad": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "futbal-tts-trencin.futbalnet.sk"
+  },
+  "6a4bd3685b0f57d4f4825fa6": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a42e946e5a4847e6256f3c2": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a441465e5a4847e623bb669": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a4f44e8d14e91f3033542e7": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "skf-sered.futbalnet.sk"
+  },
+  "6a4f461fd14e91f303377840": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "skf-sered.futbalnet.sk"
+  },
+  "6a3c437ae5a4847e6278e50a": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "tj-druzstevnik-velke-ludince.futbalnet.sk"
+  },
+  "6a4bd34e5b0f57d4f481f2ea": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "skf-sered.futbalnet.sk"
+  },
+  "6a4bd36c5b0f57d4f4826deb": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "skf-sered.futbalnet.sk"
+  },
+  "6a42e946e5a4847e6256f3db": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_12850"
+  },
+  "6a441466e5a4847e623bbcd0": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_12850"
+  },
+  "6a4f44e8d14e91f303354418": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "msk-thermal-velky-meder.futbalnet.sk"
+  },
+  "6a4f4620d14e91f303377e86": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "msk-thermal-velky-meder.futbalnet.sk"
+  },
+  "6a3c437be5a4847e6278e8fc": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "as-trencin.futbalnet.sk"
+  },
+  "6a42e946e5a4847e6256f5a3": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk"
+  },
+  "6a441465e5a4847e623bb902": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk"
+  },
+  "6a4f44e9d14e91f3033545ba": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "tj-horne-saliby.futbalnet.sk"
+  },
+  "6a4f4621d14e91f303378057": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "tj-horne-saliby.futbalnet.sk"
+  },
+  "6a3c437be5a4847e6278eaa1": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "sk-senec.futbalnet.sk"
+  },
+  "6a42e947e5a4847e6256f6e0": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_12858"
+  },
+  "6a441467e5a4847e623bc164": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_12858"
+  },
+  "6a4f44e9d14e91f303354768": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "tj-kovo-belusa.futbalnet.sk"
+  },
+  "6a42e947e5a4847e6256f831": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fkm-karlova-ves-bratislava.futbalnet.sk"
+  },
+  "6a4f4620d14e91f303377ed3": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "tj-kovo-belusa.futbalnet.sk"
+  },
+  "6a441466e5a4847e623bbc9d": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fkm-karlova-ves-bratislava.futbalnet.sk"
+  },
+  "6a3c437be5a4847e6278eb29": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "msk-senec.futbalnet.sk"
+  },
+  "6a3c437be5a4847e6278eb27": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_13503"
+  },
+  "6a4f44e9d14e91f30335495d": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_12264"
+  },
+  "6a42e947e5a4847e6256f81f": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_12860"
+  },
+  "6a4f4622d14e91f3033782aa": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_12264"
+  },
+  "6a441468e5a4847e623bc7c2": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_12860"
+  },
+  "6a3c437ce5a4847e6278ecee": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-banik-hn-prievidza-handlova.futbalnet.sk"
+  },
+  "6a3c437ce5a4847e6278ee4d": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fk-dac-1904-dunajska-streda.futbalnet.sk"
+  },
+  "6a4e2957d14e91f30379deae": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_8537"
+  },
+  "6a4e353ed14e91f3038f4600": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_8537"
+  },
+  "6a4e2892d14e91f303787d7f": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_8537"
+  },
+  "6a4f44e9d14e91f303354a2f": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a4bd34d5b0f57d4f481ef8a": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "tj-horne-saliby.futbalnet.sk"
+  },
+  "6a42e947e5a4847e6256f9de": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_11687"
+  },
+  "6a4f4621d14e91f30337816a": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fk-lokomotiva-trnava.futbalnet.sk"
+  },
+  "6a4bd36e5b0f57d4f4827652": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "tj-horne-saliby.futbalnet.sk"
+  },
+  "6a441467e5a4847e623bc1cb": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_11687"
+  },
+  "6a4f44ead14e91f303354ab3": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_10094"
+  },
+  "6a4f4623d14e91f303378750": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_10094"
+  },
+  "6a4e2951d14e91f30379d29e": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "sk-borovce.futbalnet.sk"
+  },
+  "6a4e353fd14e91f3038f4847": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "sk-borovce.futbalnet.sk"
+  },
+  "6a4e2892d14e91f303787bd3": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "sk-borovce.futbalnet.sk"
+  },
+  "6a4bd34d5b0f57d4f481ed6d": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_12264"
+  },
+  "6a42e948e5a4847e6256fa64": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-stk-1914-samorin.futbalnet.sk"
+  },
+  "6a4bd3735b0f57d4f48286f7": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_12264"
+  },
+  "6a441468e5a4847e623bc5c6": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-stk-1914-samorin.futbalnet.sk"
+  },
+  "6a4f44eed14e91f30335580b": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_13503"
+  },
+  "6a42e948e5a4847e6256fbdd": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "msk-kysucke-nove-mesto.futbalnet.sk"
+  },
+  "6a4f4623d14e91f3033787e8": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_13503"
+  },
+  "6a441468e5a4847e623bc627": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "msk-kysucke-nove-mesto.futbalnet.sk"
+  },
+  "6a3c437ce5a4847e6278f0ae": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "ofk-dunajska-luzna.futbalnet.sk"
+  },
+  "6a4e2951d14e91f30379d2bf": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "sk-lr-crystal.futbalnet.sk"
+  },
+  "6a4e353fd14e91f3038f4864": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "sk-lr-crystal.futbalnet.sk"
+  },
+  "6a4e2892d14e91f303787e19": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "sk-lr-crystal.futbalnet.sk"
+  },
+  "6a4bd34e5b0f57d4f481f365": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_13503"
+  },
+  "6a4bd3775b0f57d4f482911d": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "issf_club_13503"
+  },
+  "6a4f44f2d14e91f303355e16": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fk-tempo-partizanske.futbalnet.sk"
+  },
+  "6a4bd34f5b0f57d4f481f591": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk"
+  },
+  "6a42e949e5a4847e6257011b": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "psc-pezinok.futbalnet.sk"
+  },
+  "6a4f4623d14e91f3033789aa": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fk-tempo-partizanske.futbalnet.sk"
+  },
+  "6a4bd3775b0f57d4f4829200": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "afc-nove-mesto-nad-vahom.futbalnet.sk"
+  },
+  "6a441469e5a4847e623bcb62": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "psc-pezinok.futbalnet.sk"
+  },
+  "6a3c437de5a4847e6278f2f9": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "spartak-myjava.futbalnet.sk"
+  },
+  "6a4e2952d14e91f30379d6ea": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-slovan-hlohovec.futbalnet.sk"
+  },
+  "6a4e353fd14e91f3038f4b17": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-slovan-hlohovec.futbalnet.sk"
+  },
+  "6a4e2892d14e91f303787cde": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-slovan-hlohovec.futbalnet.sk"
+  },
+  "6a3c437de5a4847e6278f4f8": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a4f44ebd14e91f303354fa1": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "tj-druzstevnik-zablatie.futbalnet.sk"
+  },
+  "6a4bd34f5b0f57d4f481f597": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a42e949e5a4847e6256fe70": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "msk-fomat-martin.futbalnet.sk"
+  },
+  "6a4f4623d14e91f303378b4e": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "tj-druzstevnik-zablatie.futbalnet.sk"
+  },
+  "6a4bd37b5b0f57d4f4829d9d": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a441469e5a4847e623bca66": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "msk-fomat-martin.futbalnet.sk"
+  },
+  "6a4e2951d14e91f30379d3e0": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_9490"
+  },
+  "6a4e353fd14e91f3038f49a6": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_9490"
+  },
+  "6a4e2893d14e91f3037880de": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "issf_club_9490"
+  },
+  "6a3c437ee5a4847e6278f6a8": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "tj-kovo-belusa.futbalnet.sk"
+  },
+  "6a4f44ebd14e91f3033551a8": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a4bd34f5b0f57d4f481f970": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a42e949e5a4847e625701ba": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-vion-zlate-moravce.futbalnet.sk"
+  },
+  "6a4f4624d14e91f303378c6a": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fkm-nove-zamky.futbalnet.sk"
+  },
+  "6a4bd37f5b0f57d4f482a72f": {
+   "doma": "Futbalový štadión Častkovce - UT",
+   "klub": "cermansky-fk-nitra.futbalnet.sk"
+  },
+  "6a44146ae5a4847e623bd180": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "fc-vion-zlate-moravce.futbalnet.sk"
+  },
+  "6a4e2951d14e91f30379d4f8": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "futbal-tts-trencin.futbalnet.sk"
+  },
+  "6a4e353fd14e91f3038f4b18": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "futbal-tts-trencin.futbalnet.sk"
+  },
+  "6a4e2893d14e91f303787ea2": {
+   "doma": "Futbalový štadión Častkovce",
+   "klub": "futbal-tts-trencin.futbalnet.sk"
+  }
+ },
+ "ihriska": {
+  "5e4198654522ef74eb9a07c8": {
+   "nazov": "Slavoj Boleráz",
+   "obec": "Boleráz",
+   "ulica": "Boleráz",
+   "psc": "919 08",
+   "geo": [
+    17.4907556,
+    48.4636714
+   ],
+   "typ": "playground",
+   "kapacita": null,
+   "sedenie": null,
+   "rozmer": "",
+   "umela": false,
+   "km": 43.2,
+   "min": 48
+  },
+  "5dcd280eb1b161244aa1b8d8": {
+   "nazov": "NTC Senec",
+   "obec": "Senec",
+   "ulica": "Vodná",
+   "psc": "903 01",
+   "geo": [
+    17.4104968,
+    48.217422
+   ],
+   "typ": "playground",
+   "kapacita": 3261,
+   "sedenie": 3261,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 73,
+   "min": 55
+  },
+  "5dcd17d8b1b161244aa1b74d": {
+   "nazov": "TJ Kovo Beluša",
+   "obec": "Beluša",
+   "ulica": "Slatinská",
+   "psc": "018 61",
+   "geo": [
+    18.33371,
+    49.0551794
+   ],
+   "typ": "playground",
+   "kapacita": 350,
+   "sedenie": null,
+   "rozmer": "102 × 68 m",
+   "umela": false,
+   "km": 69,
+   "min": 55
+  },
+  "5dcd16cbb1b161244aa1b730": {
+   "nazov": "FK Lamač Bratislava",
+   "obec": "Bratislava - Lamač",
+   "ulica": "Na Barine",
+   "psc": "84103",
+   "geo": [
+    17.0483113,
+    48.2004064
+   ],
+   "typ": "playground",
+   "kapacita": 500,
+   "sedenie": 150,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 110.1,
+   "min": 76
+  },
+  "5dd53d98a45e7c49daa75399": {
+   "nazov": "FC Nitra",
+   "obec": "Nitra",
+   "ulica": "Jesenského",
+   "psc": "949 01",
+   "geo": [
+    18.0875223,
+    48.3218535
+   ],
+   "typ": "playground",
+   "kapacita": 7246,
+   "sedenie": 7246,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 67.1,
+   "min": 66
+  },
+  "5dcbc3f8bc462e394c38a146": {
+   "nazov": "Mestský futbalový štadión Prievidza",
+   "obec": "Prievidza",
+   "ulica": "Športová",
+   "psc": "971 01",
+   "geo": [
+    18.604723,
+    48.7772516
+   ],
+   "typ": "playground",
+   "kapacita": 9454,
+   "sedenie": 2454,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 91.4,
+   "min": 90
+  },
+  "5dd53d36a45e7c49daa75398": {
+   "nazov": "FK Senica",
+   "obec": "Senica",
+   "ulica": "Sadová",
+   "psc": "905 01",
+   "geo": [
+    17.3767458,
+    48.6841534
+   ],
+   "typ": "playground",
+   "kapacita": 4500,
+   "sedenie": 4500,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 45.6,
+   "min": 53
+  },
+  "5dcd17f1b1b161244aa1b750": {
+   "nazov": "Čáčov",
+   "obec": "Senica",
+   "ulica": "Športová",
+   "psc": "90501",
+   "geo": [
+    17.3310516,
+    48.67373680000001
+   ],
+   "typ": "playground",
+   "kapacita": 1000,
+   "sedenie": 500,
+   "rozmer": "97 × 67 m",
+   "umela": false,
+   "km": 48,
+   "min": 56
+  },
+  "5dd53b40a45e7c49daa75391": {
+   "nazov": "DAC Academy - ihrisko č.1",
+   "obec": "Dunajská Streda",
+   "ulica": "Viedenská cesta",
+   "psc": "929 01",
+   "geo": [
+    17.5885965,
+    47.99363229999999
+   ],
+   "typ": "playground",
+   "kapacita": 500,
+   "sedenie": null,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 133.9,
+   "min": 93
+  },
+  "5dcbc3f6bc462e394c38a143": {
+   "nazov": "Mestský športový areál Dubnica nad Váhom",
+   "obec": "Dubnica nad Váhom",
+   "ulica": "Športovcov",
+   "psc": "018 41",
+   "geo": [
+    18.1633383,
+    48.96374720000001
+   ],
+   "typ": "playground",
+   "kapacita": 2125,
+   "sedenie": 1700,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 49.6,
+   "min": 44
+  },
+  "5dcd1cb4b1b161244aa1b7ac": {
+   "nazov": "FK Lokomotíva Trnava",
+   "obec": "Trnava",
+   "ulica": "J.Slottu",
+   "psc": "917 01",
+   "geo": [
+    17.6033838,
+    48.3767208
+   ],
+   "typ": "playground",
+   "kapacita": 1500,
+   "sedenie": null,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 54.6,
+   "min": 44
+  },
+  "5dcbc3f6bc462e394c38a145": {
+   "nazov": "FC Nitra - náhradná hracia plocha-ihrisko č.1",
+   "obec": "Nitra",
+   "ulica": "Jesenského",
+   "psc": "949 01",
+   "geo": [
+    18.0877615,
+    48.3213905
+   ],
+   "typ": "playground",
+   "kapacita": 200,
+   "sedenie": 50,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 66.9,
+   "min": 65
+  },
+  "5dcd17d6b1b161244aa1b74b": {
+   "nazov": "Futbalový štadión MFC Spartak",
+   "obec": "Bánovce nad Bebravou",
+   "ulica": "J.Kačku",
+   "psc": "957 01",
+   "geo": [
+    18.2584905,
+    48.7156765
+   ],
+   "typ": "playground",
+   "kapacita": 1400,
+   "sedenie": 1200,
+   "rozmer": "102 × 67 m",
+   "umela": false,
+   "km": 56.7,
+   "min": 57
+  },
+  "5e710210969a301fbbbf7524": {
+   "nazov": "ZŠ Kalinčiakova - UT",
+   "obec": "Bratislava - Nové Mesto",
+   "ulica": "Kalinčiakova",
+   "psc": "831 04",
+   "geo": [
+    17.1390628,
+    48.16264169999999
+   ],
+   "typ": "playground",
+   "kapacita": null,
+   "sedenie": null,
+   "rozmer": "105 × 68 m",
+   "umela": true,
+   "km": 92.6,
+   "min": 68
+  },
+  "5e41a0da4522ef74eb9b68b7": {
+   "nazov": "Ihrisko za kostolom",
+   "obec": "Veľké Orvište",
+   "ulica": "Športová",
+   "psc": "92201",
+   "geo": [
+    17.7915189,
+    48.6212755
+   ],
+   "typ": "playground",
+   "kapacita": null,
+   "sedenie": null,
+   "rozmer": "",
+   "umela": false,
+   "km": 11.3,
+   "min": 14
+  },
+  "5dcd27dfb1b161244aa1b8a6": {
+   "nazov": "Mestký štadión Nové mesto nad Váhom",
+   "obec": "Nové Mesto nad Váhom",
+   "ulica": "Športová",
+   "psc": "915 01",
+   "geo": [
+    17.8172113,
+    48.7586702
+   ],
+   "typ": "playground",
+   "kapacita": 600,
+   "sedenie": 600,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 9.9,
+   "min": 15
+  },
+  "5e41949f4522ef74eb99c4f0": {
+   "nazov": "ŠK Borovce",
+   "obec": "Borovce",
+   "ulica": "Borovce",
+   "psc": "922 09",
+   "geo": [
+    17.7445219,
+    48.5772424
+   ],
+   "typ": "playground",
+   "kapacita": null,
+   "sedenie": null,
+   "rozmer": "",
+   "umela": false,
+   "km": 13.9,
+   "min": 16
+  },
+  "5dcd254cb1b161244aa1b83c": {
+   "nazov": "TJ Imeľ",
+   "obec": "Imeľ",
+   "ulica": "Športová",
+   "psc": "946 52",
+   "geo": [
+    18.1448504,
+    47.8954651
+   ],
+   "typ": "playground",
+   "kapacita": 1500,
+   "sedenie": 300,
+   "rozmer": "103 × 68 m",
+   "umela": false,
+   "km": 125.6,
+   "min": 114
+  },
+  "5dcd1d84b1b161244aa1b7b4": {
+   "nazov": "Štadión Jozefa Straku Dunajská Lužná",
+   "obec": "Dunajská Lužná",
+   "ulica": "Športová",
+   "psc": "900 42",
+   "geo": [
+    17.2630126,
+    48.0796193
+   ],
+   "typ": "playground",
+   "kapacita": 2000,
+   "sedenie": 800,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 100.8,
+   "min": 72
+  },
+  "5f466ba7d2e2d501b526f73f": {
+   "nazov": "FC ŠTK 1914 Šamorín - plocha č.1",
+   "obec": "Šamorín",
+   "ulica": "Športová",
+   "psc": "931 01",
+   "geo": [
+    17.3204519,
+    48.040648
+   ],
+   "typ": "playground",
+   "kapacita": null,
+   "sedenie": null,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 113.8,
+   "min": 80
+  },
+  "5dcbc3edbc462e394c38a0e2": {
+   "nazov": "MŠK Kysucké Nové Mesto - UT",
+   "obec": "Kysucké Nové Mesto",
+   "ulica": "Športová",
+   "psc": "024 01",
+   "geo": [
+    18.7768252,
+    49.3010617
+   ],
+   "typ": "playground",
+   "kapacita": 300,
+   "sedenie": null,
+   "rozmer": "105 × 68 m",
+   "umela": true,
+   "km": 116.1,
+   "min": 84
+  },
+  "5d7775175e9b1b022ba4de0f": {
+   "nazov": "Spartak  Myjava",
+   "obec": "Myjava",
+   "ulica": "Hodžova",
+   "psc": "907 01",
+   "geo": [
+    17.5665341,
+    48.7602866
+   ],
+   "typ": "playground",
+   "kapacita": 2700,
+   "sedenie": 2700,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 25.1,
+   "min": 32
+  },
+  "5e418d7e4522ef74eb98ec08": {
+   "nazov": "ŠK LR Crystal",
+   "obec": "Lednické Rovne",
+   "ulica": "Športová",
+   "psc": "02061",
+   "geo": [
+    18.2820218,
+    49.06825389999999
+   ],
+   "typ": "playground",
+   "kapacita": 250,
+   "sedenie": null,
+   "rozmer": "100 × 65 m",
+   "umela": false,
+   "km": 64.7,
+   "min": 56
+  },
+  "5e417fe34522ef74eb97de5b": {
+   "nazov": "Karola Jokla - náhradná hracia plocha",
+   "obec": "Partizánske",
+   "ulica": "Rudolfa Jašíka",
+   "psc": "958 01",
+   "geo": [
+    18.3729205,
+    48.6208757
+   ],
+   "typ": "playground",
+   "kapacita": 100,
+   "sedenie": null,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 77.2,
+   "min": 76
+  },
+  "5e417f9d4522ef74eb97dad6": {
+   "nazov": "FK Nitra",
+   "obec": "Nitra",
+   "ulica": "Golianova",
+   "psc": "949 01",
+   "geo": [
+    18.0673066,
+    48.29636379999999
+   ],
+   "typ": "playground",
+   "kapacita": 1000,
+   "sedenie": 300,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 93,
+   "min": 65
+  },
+  "5dcd2664b1b161244aa1b87d": {
+   "nazov": "Štadión PŠC Pezinok",
+   "obec": "Pezinok",
+   "ulica": "Komenského",
+   "psc": "90201",
+   "geo": [
+    17.2564782,
+    48.2852666
+   ],
+   "typ": "playground",
+   "kapacita": 3000,
+   "sedenie": 800,
+   "rozmer": "108 × 68 m",
+   "umela": false,
+   "km": 83.4,
+   "min": 66
+  },
+  "5e418c1f4522ef74eb98a418": {
+   "nazov": "TJ Horné Saliby",
+   "obec": "Horné Saliby",
+   "ulica": "Hlavná",
+   "psc": "92503",
+   "geo": [
+    17.756964,
+    48.1278017
+   ],
+   "typ": "playground",
+   "kapacita": 500,
+   "sedenie": 250,
+   "rozmer": "",
+   "umela": false,
+   "km": 80,
+   "min": 63
+  },
+  "5e4199d04522ef74eb9a4d48": {
+   "nazov": "FC Slovan",
+   "obec": "Hlohovec",
+   "ulica": "Nábrežie A. Hlinku",
+   "psc": "92001",
+   "geo": [
+    17.7989726,
+    48.4355228
+   ],
+   "typ": "playground",
+   "kapacita": null,
+   "sedenie": null,
+   "rozmer": "",
+   "umela": false,
+   "km": 39.2,
+   "min": 35
+  },
+  "5e30082894f2303d560e7dca": {
+   "nazov": "Štadión Ladislava Gancznera",
+   "obec": "Nové Zámky",
+   "ulica": "Námestie hrdinov",
+   "psc": "94001",
+   "geo": [
+    18.1566091,
+    47.9848178
+   ],
+   "typ": "playground",
+   "kapacita": 3500,
+   "sedenie": null,
+   "rozmer": "104 × 70 m",
+   "umela": false,
+   "km": 112.6,
+   "min": 97
+  },
+  "5e41fa654522ef74eba05fda": {
+   "nazov": "ihrisko Záblatie",
+   "obec": "Trenčín",
+   "ulica": "Bratislavská",
+   "psc": "911 06",
+   "geo": [
+    18.0004611,
+    48.89048700000001
+   ],
+   "typ": "playground",
+   "kapacita": 250,
+   "sedenie": 50,
+   "rozmer": "110 × 60 m",
+   "umela": false,
+   "km": 32.8,
+   "min": 34
+  },
+  "5e79f062cce1240eda40e18d": {
+   "nazov": "Športový park Pltníky - UT",
+   "obec": "Martin",
+   "ulica": "Pltníky",
+   "psc": "036 01",
+   "geo": [
+    18.9248313,
+    49.0889288
+   ],
+   "typ": "playground",
+   "kapacita": 200,
+   "sedenie": null,
+   "rozmer": "105 × 68 m",
+   "umela": true,
+   "km": 130.4,
+   "min": 92
+  },
+  "5dcd17fcb1b161244aa1b752": {
+   "nazov": "štadión na Sihoti Nové Zámky",
+   "obec": "Nové Zámky",
+   "ulica": "Mostná",
+   "psc": "940 01",
+   "geo": [
+    18.1819,
+    47.9893036
+   ],
+   "typ": "playground",
+   "kapacita": 20000,
+   "sedenie": 3000,
+   "rozmer": "",
+   "umela": false,
+   "km": 113.9,
+   "min": 99
+  },
+  "5dcd16c6b1b161244aa1b72e": {
+   "nazov": "FC ViOn Zlaté Moravce - UT",
+   "obec": "Zlaté Moravce",
+   "ulica": "Hoňovecká ul.",
+   "psc": "953 01",
+   "geo": [
+    18.4043075,
+    48.398706
+   ],
+   "typ": "playground",
+   "kapacita": null,
+   "sedenie": null,
+   "rozmer": "105 × 60 m",
+   "umela": true,
+   "km": 123.8,
+   "min": 85
+  },
+  "6273749311cb17f9af4cf96b": {
+   "nazov": "MŠK Púchov - Nosice - UT",
+   "obec": "Púchov",
+   "ulica": "Nosice",
+   "psc": "020 01",
+   "geo": [
+    18.3491322,
+    49.1318582
+   ],
+   "typ": "playground",
+   "kapacita": 250,
+   "sedenie": null,
+   "rozmer": "105 × 68 m",
+   "umela": true,
+   "km": 75.3,
+   "min": 62
+  },
+  "5dcd1c55b1b161244aa1b7a3": {
+   "nazov": "PFK Piešťany",
+   "obec": "Piešťany",
+   "ulica": "Kuzmányho",
+   "psc": "92101",
+   "geo": [
+    17.8378387,
+    48.5959036
+   ],
+   "typ": "playground",
+   "kapacita": 1200,
+   "sedenie": 890,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 16.2,
+   "min": 20
+  },
+  "67d9545bff066fbb411690cd": {
+   "nazov": "FK Nová Dubnica - futbalový štadión - náhradná plocha",
+   "obec": "Nová Dubnica",
+   "ulica": "Hviezdoslavova",
+   "psc": "018 51",
+   "geo": [
+    18.1459,
+    48.9348
+   ],
+   "typ": "playground",
+   "kapacita": 300,
+   "sedenie": null,
+   "rozmer": "104 × 67 m",
+   "umela": false,
+   "geoObec": true,
+   "km": 50.8,
+   "min": 44
+  },
+  "5e3d4fb44522ef74eb8ea521": {
+   "nazov": "FK Slovan Duslo Šaľa",
+   "obec": "Šaľa",
+   "ulica": "Nitrianska",
+   "psc": "927 05",
+   "geo": [
+    17.8806467,
+    48.164406
+   ],
+   "typ": "playground",
+   "kapacita": 1108,
+   "sedenie": 1108,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 81.5,
+   "min": 66
+  },
+  "5e419c544522ef74eb9a9b7c": {
+   "nazov": "Futbalový štadión Horný Ohaj",
+   "obec": "Vráble",
+   "ulica": "Ohajská",
+   "psc": "95201",
+   "geo": [
+    18.3152283,
+    48.2555538
+   ],
+   "typ": "playground",
+   "kapacita": 500,
+   "sedenie": 250,
+   "rozmer": "110 × 70 m",
+   "umela": false,
+   "km": 114.3,
+   "min": 84
+  },
+  "5dcd1cb2b1b161244aa1b7a8": {
+   "nazov": "NTC Senec - UT",
+   "obec": "Senec",
+   "ulica": "Vodná",
+   "psc": "903 01",
+   "geo": [
+    17.4104968,
+    48.217422
+   ],
+   "typ": "playground",
+   "kapacita": 150,
+   "sedenie": 150,
+   "rozmer": "105 × 68 m",
+   "umela": true,
+   "km": 73,
+   "min": 55
+  },
+  "5dcbc400bc462e394c38a1da": {
+   "nazov": "Štadión FK Rača",
+   "obec": "Bratislava - Rača",
+   "ulica": "Černockého",
+   "psc": "831 53",
+   "geo": [
+    17.1466664,
+    48.20175039999999
+   ],
+   "typ": "playground",
+   "kapacita": 1000,
+   "sedenie": 280,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 93.3,
+   "min": 68
+  },
+  "5e41a4f04522ef74eb9c1819": {
+   "nazov": "TJ Slovan Nitra - Chrenová",
+   "obec": "Nitra",
+   "ulica": "Pri Strelnici",
+   "psc": "949 01",
+   "geo": [
+    18.1145303,
+    48.3117008
+   ],
+   "typ": "playground",
+   "kapacita": 500,
+   "sedenie": 80,
+   "rozmer": "100 × 65 m",
+   "umela": false,
+   "km": 68,
+   "min": 66
+  },
+  "5dcd1cb5b1b161244aa1b7ae": {
+   "nazov": "KFC Komárno",
+   "obec": "Komárno",
+   "ulica": "Športová",
+   "psc": "945 01",
+   "geo": [
+    18.1357948,
+    47.757774
+   ],
+   "typ": "playground",
+   "kapacita": 938,
+   "sedenie": 750,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 137.2,
+   "min": 129
+  },
+  "5dcd25dcb1b161244aa1b85f": {
+   "nazov": "Obecný futbalový štadión Malženice",
+   "obec": "Malženice",
+   "ulica": "Malženice",
+   "psc": "919 29",
+   "geo": [
+    17.6717079,
+    48.4518797
+   ],
+   "typ": "playground",
+   "kapacita": 993,
+   "sedenie": 793,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 29.9,
+   "min": 35
+  },
+  "5dcbc3f6bc462e394c38a141": {
+   "nazov": "Mestský štadión Púchov",
+   "obec": "Púchov",
+   "ulica": "Športovcov",
+   "psc": "020 01",
+   "geo": [
+    18.3187432,
+    49.11745029999999
+   ],
+   "typ": "playground",
+   "kapacita": 2600,
+   "sedenie": 2100,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 73,
+   "min": 57
+  },
+  "5dcd25a5b1b161244aa1b851": {
+   "nazov": "Športový futbalový štadión Sereď",
+   "obec": "Sereď",
+   "ulica": "Športová",
+   "psc": "926 01",
+   "geo": [
+    17.7430257,
+    48.2910663
+   ],
+   "typ": "playground",
+   "kapacita": 600,
+   "sedenie": 300,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 61.5,
+   "min": 49
+  },
+  "63eccb73b460a141af8b373f": {
+   "nazov": "PFK Piešťany - ihrisko č.2",
+   "obec": "Piešťany",
+   "ulica": "Kuzmányho",
+   "psc": "92101",
+   "geo": [
+    17.8378387,
+    48.5959036
+   ],
+   "typ": "playground",
+   "kapacita": 100,
+   "sedenie": 40,
+   "rozmer": "92 × 50 m",
+   "umela": false,
+   "km": 16.2,
+   "min": 20
+  },
+  "5e41af104522ef74eb9c621e": {
+   "nazov": "TJ Družstevník Veľké Ludince",
+   "obec": "Veľké Ludince",
+   "ulica": "Veľké Ludince",
+   "psc": "935 65",
+   "geo": [
+    18.5061906,
+    47.9661748
+   ],
+   "typ": "playground",
+   "kapacita": 800,
+   "sedenie": 300,
+   "rozmer": "105 × 64 m",
+   "umela": false,
+   "km": 165.6,
+   "min": 136
+  },
+  "5dcd17d8b1b161244aa1b74e": {
+   "nazov": "Mestský futbalový štadión na Sihoti Trenčín",
+   "obec": "Trenčín",
+   "ulica": "Mládežnícka",
+   "psc": "911 01",
+   "geo": [
+    18.0445099,
+    48.8986425
+   ],
+   "typ": "playground",
+   "kapacita": 5000,
+   "sedenie": 4200,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 39.3,
+   "min": 39
+  },
+  "5e417c914522ef74eb977e40": {
+   "nazov": "Štadion Veľký Meder",
+   "obec": "Veľký Meder",
+   "ulica": "Štadionová",
+   "psc": "932 01",
+   "geo": [
+    17.7703875,
+    47.8563614
+   ],
+   "typ": "playground",
+   "kapacita": 1500,
+   "sedenie": null,
+   "rozmer": "",
+   "umela": false,
+   "km": 117.8,
+   "min": 102
+  },
+  "5dcd2854b1b161244aa1b8ef": {
+   "nazov": "FK Pohronie - Dolná Ždaňa",
+   "obec": "Dolná Ždaňa",
+   "ulica": "Dolná Ždaňa",
+   "psc": "96601",
+   "geo": [
+    18.7671402,
+    48.5407913
+   ],
+   "typ": "playground",
+   "kapacita": null,
+   "sedenie": null,
+   "rozmer": "105 × 68 m",
+   "umela": false,
+   "km": 163.2,
+   "min": 108
+  },
+  "5dcd1cb2b1b161244aa1b7a9": {
+   "nazov": "Štadión Gabčíkovo",
+   "obec": "Gabčíkovo",
+   "ulica": "Športová",
+   "psc": "930 05",
+   "geo": [
+    17.5843961,
+    47.89545880000001
+   ],
+   "typ": "playground",
+   "kapacita": null,
+   "sedenie": null,
+   "rozmer": "",
+   "umela": false,
+   "km": 113.7,
+   "min": 102
+  },
+  "5e4190344522ef74eb994202": {
+   "nazov": "Horný Čepeň",
+   "obec": "Sereď",
+   "ulica": "Hornočepeňská",
+   "psc": "926 01",
+   "geo": [
+    17.7372628,
+    48.3115636
+   ],
+   "typ": "playground",
+   "kapacita": 300,
+   "sedenie": 100,
+   "rozmer": "100 × 65 m",
+   "umela": false,
+   "km": 51.4,
+   "min": 52
+  }
+ },
+ "kluby": {
+  "tj-slavoj-boleraz.futbalnet.sk": {
+   "nazov": "TJ Slavoj Boleráz",
+   "erb": "https://api.sportnet.online/data/ppo/tj-slavoj-boleraz.futbalnet.sk/ef3a4de0-4ce7-4b7a-a63b-7ac41e481860.jpeg"
+  },
+  "msk-senec.futbalnet.sk": {
+   "nazov": "MŠK Senec",
+   "erb": "https://api.sportnet.online/data/ppo/msk-senec.futbalnet.sk/42a6ca03-f633-4bd1-9d2a-2e9ad6bbc546.jpeg"
+  },
+  "tj-kovo-belusa.futbalnet.sk": {
+   "nazov": "FK Beluša",
+   "erb": "https://api.sportnet.online/data/ppo/tj-kovo-belusa.futbalnet.sk/34904579-dbb7-4325-a35a-29714bcbe68e.jpeg"
+  },
+  "fkm-karlova-ves-bratislava.futbalnet.sk": {
+   "nazov": "FKM Karlova Ves Bratislava",
+   "erb": "https://api.sportnet.online/data/ppo/fkm-karlova-ves-bratislava.futbalnet.sk/b8bd3fd2-7755-4dc8-bbe3-82ff35cbc055.jpeg"
+  },
+  "issf_club_13503": {
+   "nazov": "FC Nitra",
+   "erb": "https://api.sportnet.online/data/ppo/issf_club_13503/1328af74-d018-4833-932f-cf04074294d0.jpeg"
+  },
+  "fc-banik-hn-prievidza-handlova.futbalnet.sk": {
+   "nazov": "FC Baník Prievidza",
+   "erb": "https://api.sportnet.online/data/ppo/fc-banik-hn-prievidza-handlova.futbalnet.sk/622dc2c0-ea00-4322-b175-f0bb36c4a7ca.jpeg"
+  },
+  "issf_club_12264": {
+   "nazov": "Futbalový klub Senica",
+   "erb": "https://api.sportnet.online/data/ppo/issf_club_12264/1d3a99b6-1a4a-4d7e-9b1b-0b07b9814070.jpeg"
+  },
+  "fk-dac-1904-dunajska-streda.futbalnet.sk": {
+   "nazov": "FK DAC 1904 Dunajská Streda",
+   "erb": "https://api.sportnet.online/data/ppo/fk-dac-1904-dunajska-streda.futbalnet.sk/f38a9a26-7831-4c63-85fa-162f92ffa27f.jpeg"
+  },
+  "issf_club_12860": {
+   "nazov": "FK Spartak Dubnica nad Váhom",
+   "erb": "https://api.sportnet.online/data/ppo/issf_club_12860/79f936b3-2209-4212-87b1-72bcae5fd482.jpeg"
+  },
+  "fk-lokomotiva-trnava.futbalnet.sk": {
+   "nazov": "FK Lokomotíva Trnava",
+   "erb": "https://api.sportnet.online/data/ppo/fk-lokomotiva-trnava.futbalnet.sk/71208699-2176-4dfa-af87-e78cf40a8473.jpeg"
+  },
+  "issf_club_10094": {
+   "nazov": "MFC SPARTAK Bánovce nad Bebravou",
+   "erb": "https://api.sportnet.online/data/ppo/issf_club_10094/59fb413d-88e9-47e9-9399-b5d9df3784b5.jpeg"
+  },
+  "issf_club_11687": {
+   "nazov": "FK Inter Bratislava",
+   "erb": "https://api.sportnet.online/data/ppo/issf_club_11687/4e71de83-63d4-488b-82d0-a39a719217e1.jpeg"
+  },
+  "issf_club_8537": {
+   "nazov": "Futbalová škola Róberta Hanka",
+   "erb": "https://api.sportnet.online/data/ppo/issf_club_8537/5fba6b64-f311-46c5-9761-80137e272ed8.jpeg"
+  },
+  "afc-nove-mesto-nad-vahom.futbalnet.sk": {
+   "nazov": "AFC Nové Mesto nad Váhom",
+   "erb": "https://api.sportnet.online/data/ppo/afc-nove-mesto-nad-vahom.futbalnet.sk/38ed9e95-b885-49f4-bf45-ffa1ab995cb6.jpeg"
+  },
+  "sk-borovce.futbalnet.sk": {
+   "nazov": "ŠK Borovce",
+   "erb": "https://api.sportnet.online/data/ppo/sk-borovce.futbalnet.sk/eab7bb14-c44f-4c10-8bce-9b128487b5b7.jpeg"
+  },
+  "fkm-nove-zamky.futbalnet.sk": {
+   "nazov": "FKM Nové Zámky",
+   "erb": "https://api.sportnet.online/data/ppo/fkm-nove-zamky.futbalnet.sk/9b513f16-bf0c-475f-b68d-62ee4add1748.png"
+  },
+  "ofk-dunajska-luzna.futbalnet.sk": {
+   "nazov": "OFK Dunajská Lužná",
+   "erb": "https://api.sportnet.online/data/ppo/ofk-dunajska-luzna.futbalnet.sk/0c4b4a1e-29d2-4b58-8ce6-277cb7f72dda.png"
+  },
+  "fc-stk-1914-samorin.futbalnet.sk": {
+   "nazov": "FC ŠTK 1914 Šamorín",
+   "erb": "https://api.sportnet.online/data/ppo/fc-stk-1914-samorin.futbalnet.sk/c6fc9273-bc40-4566-9ff7-11c629a8d04c.jpeg"
+  },
+  "msk-kysucke-nove-mesto.futbalnet.sk": {
+   "nazov": "MŠK Kysucké Nové Mesto",
+   "erb": "https://api.sportnet.online/data/ppo/msk-kysucke-nove-mesto.futbalnet.sk/1bb66a73-f143-4484-bd6c-fc691e9a27af.jpeg"
+  },
+  "spartak-myjava.futbalnet.sk": {
+   "nazov": "Spartak Myjava",
+   "erb": "https://api.sportnet.online/data/ppo/spartak-myjava.futbalnet.sk/cc979f6c-e7cf-48e8-97e5-c12eea1cdee5.jpeg"
+  },
+  "sk-lr-crystal.futbalnet.sk": {
+   "nazov": "ŠK LR CRYSTAL",
+   "erb": "https://api.sportnet.online/data/ppo/sk-lr-crystal.futbalnet.sk/75facf1d-e0d6-4b04-aab3-b7387a6e81c2.jpeg"
+  },
+  "fk-tempo-partizanske.futbalnet.sk": {
+   "nazov": "FK TEMPO Partizánske",
+   "erb": "https://api.sportnet.online/data/ppo/fk-tempo-partizanske.futbalnet.sk/8fe0b7c6-61c9-4502-af14-e22047663bba.jpeg"
+  },
+  "cermansky-fk-nitra.futbalnet.sk": {
+   "nazov": "FK Nitra",
+   "erb": "https://api.sportnet.online/data/ppo/cermansky-fk-nitra.futbalnet.sk/0be6715a-0f10-4fbe-86a3-af343517c79a.jpeg"
+  },
+  "psc-pezinok.futbalnet.sk": {
+   "nazov": "PŠC Pezinok",
+   "erb": "https://api.sportnet.online/data/ppo/psc-pezinok.futbalnet.sk/4d48d30c-b476-45bc-bf59-a56133c472b0.jpeg"
+  },
+  "tj-horne-saliby.futbalnet.sk": {
+   "nazov": "Futbalová Akadémia Matúšova zem Horné Saliby/Tomášikovo",
+   "erb": "https://api.sportnet.online/data/ppo/tj-horne-saliby.futbalnet.sk/d7afbd60-2d66-439b-a99a-695460052043.jpeg"
+  },
+  "fc-slovan-hlohovec.futbalnet.sk": {
+   "nazov": "FC Slovan Hlohovec",
+   "erb": "https://api.sportnet.online/data/ppo/fc-slovan-hlohovec.futbalnet.sk/7c0d5b18-3f83-4dad-ba58-c67685a63411.jpeg"
+  },
+  "tj-druzstevnik-zablatie.futbalnet.sk": {
+   "nazov": "ZFC 1939 Trenčín",
+   "erb": "https://api.sportnet.online/data/ppo/tj-druzstevnik-zablatie.futbalnet.sk/d0d14651-6777-4302-8617-60e6de764361.jpeg"
+  },
+  "msk-fomat-martin.futbalnet.sk": {
+   "nazov": "MŠK FOMAT Martin",
+   "erb": "https://api.sportnet.online/data/ppo/msk-fomat-martin.futbalnet.sk/6e50198b-123c-47ae-a0b6-58cfd58cc756.jpeg"
+  },
+  "fc-vion-zlate-moravce.futbalnet.sk": {
+   "nazov": "FC ViOn Zlaté Moravce - Vráble",
+   "erb": "https://api.sportnet.online/data/ppo/fc-vion-zlate-moravce.futbalnet.sk/eb54b5b9-8ef1-4c5e-b09d-1e2774bcb34e.png"
+  },
+  "msk-puchov.futbalnet.sk": {
+   "nazov": "MŠK Púchov",
+   "erb": "https://api.sportnet.online/data/ppo/msk-puchov.futbalnet.sk/0b7f64a8-b50f-4d02-bed3-f91cd4ba882c.jpeg"
+  },
+  "pfk-piestany.futbalnet.sk": {
+   "nazov": "PFK Piešťany",
+   "erb": "https://api.sportnet.online/data/ppo/pfk-piestany.futbalnet.sk/55769b90-d6fc-4072-a1e5-c148c5ff8691.jpeg"
+  },
+  "issf_club_9490": {
+   "nazov": "Futbalový klub Nová Dubnica",
+   "erb": "https://api.sportnet.online/data/ppo/issf_club_9490/939209c8-1e4e-414a-b895-26e7616b7f63.jpeg"
+  },
+  "fk-slovan-duslo-sala.futbalnet.sk": {
+   "nazov": "FK Slovan Duslo Šaľa",
+   "erb": "https://api.sportnet.online/data/ppo/fk-slovan-duslo-sala.futbalnet.sk/555682b4-a629-42b6-beeb-e8c07909c173.png"
+  },
+  "fk-raca-bratislava.futbalnet.sk": {
+   "nazov": "FK Rača Bratislava",
+   "erb": "https://api.sportnet.online/data/ppo/fk-raca-bratislava.futbalnet.sk/1abcac27-3ab7-40d9-8ff5-3cbb665e33da.jpeg"
+  },
+  "futbal-tts-trencin.futbalnet.sk": {
+   "nazov": "FUTBAL - TTS TRENČÍN",
+   "erb": "https://api.sportnet.online/data/ppo/futbal-tts-trencin.futbalnet.sk/501d8cdb-01c8-42d1-9bc5-75edd79aeda4.jpeg"
+  },
+  "tj-slovan-nitra-chrenova.futbalnet.sk": {
+   "nazov": "TJ Slovan Nitra-Chrenová",
+   "erb": "https://api.sportnet.online/data/ppo/tj-slovan-nitra-chrenova.futbalnet.sk/13f76658-166b-465c-bfd3-d9c34c9c4956.jpeg"
+  },
+  "issf_club_12858": {
+   "nazov": "KFC Komárno futbal",
+   "erb": "https://api.sportnet.online/data/ppo/issf_club_12858/fda3f851-c340-4cc9-9b7d-b84543417e03.jpeg"
+  },
+  "issf_club_12850": {
+   "nazov": "OFK Dynamo Malženice",
+   "erb": "https://api.sportnet.online/data/ppo/issf_club_12850/2ee7077c-4335-4323-bf6c-2eb1d71951ad.jpeg"
+  },
+  "skf-sered.futbalnet.sk": {
+   "nazov": "ŠKF Sereď",
+   "erb": "https://api.sportnet.online/data/ppo/skf-sered.futbalnet.sk/2422e620-630a-41cf-a089-a401cd738609.jpeg"
+  },
+  "tj-druzstevnik-velke-ludince.futbalnet.sk": {
+   "nazov": "TJ Družstevník Veľké Ludince",
+   "erb": "https://api.sportnet.online/data/ppo/tj-druzstevnik-velke-ludince.futbalnet.sk/f1fdfef8-5fda-4400-be54-1173734abcb1.jpeg"
+  },
+  "as-trencin.futbalnet.sk": {
+   "nazov": "AS Trenčín",
+   "erb": "https://api.sportnet.online/data/ppo/as-trencin.futbalnet.sk/e5872e9c-d80e-440b-b277-cc24cd681bba.jpeg"
+  },
+  "msk-thermal-velky-meder.futbalnet.sk": {
+   "nazov": "MŠK - Thermál Veľký Meder",
+   "erb": "https://api.sportnet.online/data/ppo/msk-thermal-velky-meder.futbalnet.sk/bd61065e-cdae-403d-aeae-112b956dfc41.jpeg"
+  },
+  "fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk": {
+   "nazov": "FK POHRONIE Žiar nad Hronom Dolná Ždaňa",
+   "erb": "https://api.sportnet.online/data/ppo/fk-pohronie-ziar-nad-hronom-dolna-zdana.futbalnet.sk/19bc1217-5fc0-467c-b591-e3cf3b34188d.png"
+  },
+  "sk-senec.futbalnet.sk": {
+   "nazov": "ŠK 1923 Gabčíkovo",
+   "erb": "https://api.sportnet.online/data/ppo/sk-senec.futbalnet.sk/17e90738-f1b9-4439-8c46-5f73c2e50b8d.jpeg"
+  }
+ }
+}
