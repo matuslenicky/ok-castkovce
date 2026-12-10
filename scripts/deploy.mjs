@@ -36,8 +36,11 @@ if (!fs.existsSync(path.join(PAGES, '.git'))) {
 run('git', ['fetch', '-q', ...(process.env.CI ? ['--depth', '1'] : []), 'origin', 'gh-pages'], { cwd: PAGES });
 run('git', ['reset', '-q', '--hard', 'FETCH_HEAD'], { cwd: PAGES });
 
-// 3. obsah = presne dist/
-for (const f of fs.readdirSync(PAGES)) if (f !== '.git') fs.rmSync(path.join(PAGES, f), { recursive: true, force: true });
+// 3. obsah = presne dist/; priečinky, ktoré nasadzuje iná vetva (kanál pre rodičov z vetvy rodicia), ostanú,
+//    keď ich tento build nevyrobí – inak by ich nočná automatická aktualizácia z main zmazala
+const OTHER_BRANCH = ['rodicia'];
+const keep = (f) => f === '.git' || (OTHER_BRANCH.includes(f) && !fs.existsSync(path.join(ROOT, 'dist', f)));
+for (const f of fs.readdirSync(PAGES)) if (!keep(f)) fs.rmSync(path.join(PAGES, f), { recursive: true, force: true });
 fs.cpSync(path.join(ROOT, 'dist'), PAGES, { recursive: true });
 fs.writeFileSync(path.join(PAGES, '.nojekyll'), '');
 
